@@ -1,5 +1,6 @@
 # CelLIA: first evidence
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24759679.svg)](https://doi.org/10.5281/zenodo.24759679)
 
 Protocol, code, and complete results of the first experimental tests of CelLIA, a cellular organization of federated learning for the Internet of Things (devices as molecules, Local Knowledge Cells, tissue, organs, functional synapses, immune-like control, and organism).
 
