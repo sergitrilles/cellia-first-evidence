@@ -1,0 +1,190 @@
+organo,conj,modelo,pliegue,mae,filas,region,corte,fin
+kmeans_firma_k16,S1 sensor+IDW,hgb,UBA-DEBB021,1.61346086312118,9426,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S1 sensor+IDW,hgb,UBA-DEBB073,1.5993702551300997,42364,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S1 sensor+IDW,hgb,UBA-DEBE010,1.619245481198596,21327,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S1 sensor+IDW,hgb,UBA-DEBE034,2.0046241749112217,49269,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S1 sensor+IDW,hgb,UBA-DEBE061,1.1781628692429662,54390,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S1 sensor+IDW,hgb,UBA-DEBE063,1.941479036365512,58485,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S1 sensor+IDW,hgb,UBA-DEBE064,1.9463227082646193,36889,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S1 sensor+IDW,hgb,UBA-DEBE065,1.5181854920182478,84076,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S1 sensor+IDW,hgb,UBA-DEBE068,1.9028029072125552,45800,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S1 sensor+IDW,et,UBA-DEBB021,1.449263139010039,9426,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S1 sensor+IDW,et,UBA-DEBB073,1.5880862241301283,42364,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S1 sensor+IDW,et,UBA-DEBE010,1.662345485809918,21327,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S1 sensor+IDW,et,UBA-DEBE034,1.8980189170079693,49269,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S1 sensor+IDW,et,UBA-DEBE061,1.2149259085938382,54390,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S1 sensor+IDW,et,UBA-DEBE063,2.2482666584737436,58485,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S1 sensor+IDW,et,UBA-DEBE064,2.115917553142625,36889,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S1 sensor+IDW,et,UBA-DEBE065,1.6857876149598925,84076,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S1 sensor+IDW,et,UBA-DEBE068,1.860416372145564,45800,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S2 +región,hgb,UBA-DEBB021,1.6240534720829622,9426,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S2 +región,hgb,UBA-DEBB073,1.5403792857676986,42364,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S2 +región,hgb,UBA-DEBE010,1.6247320844949427,21327,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S2 +región,hgb,UBA-DEBE034,1.997936009482517,49269,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S2 +región,hgb,UBA-DEBE061,1.2165325756224035,54390,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S2 +región,hgb,UBA-DEBE063,1.937516018180336,58485,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S2 +región,hgb,UBA-DEBE064,1.915371877881034,36889,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S2 +región,hgb,UBA-DEBE065,1.5148944472426062,84076,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S2 +región,hgb,UBA-DEBE068,1.9664585228223843,45800,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S2 +región,et,UBA-DEBB021,1.678896025868331,9426,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S2 +región,et,UBA-DEBB073,1.6765047522265673,42364,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S2 +región,et,UBA-DEBE010,1.6465411550310085,21327,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S2 +región,et,UBA-DEBE034,1.9456071356206717,49269,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S2 +región,et,UBA-DEBE061,1.152961387989478,54390,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S2 +región,et,UBA-DEBE063,2.0086648373695803,58485,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S2 +región,et,UBA-DEBE064,1.9330328999660178,36889,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S2 +región,et,UBA-DEBE065,1.5214684845833601,84076,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S2 +región,et,UBA-DEBE068,1.9250544860136545,45800,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S3 +vecinos,hgb,UBA-DEBB021,1.6143883919734032,9426,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S3 +vecinos,hgb,UBA-DEBB073,1.5828583437404666,42364,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S3 +vecinos,hgb,UBA-DEBE010,1.7074269320134239,21327,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S3 +vecinos,hgb,UBA-DEBE034,2.0170964467080363,49269,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S3 +vecinos,hgb,UBA-DEBE061,1.180225190286714,54390,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S3 +vecinos,hgb,UBA-DEBE063,1.9342752583757723,58485,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S3 +vecinos,hgb,UBA-DEBE064,1.92582521440688,36889,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S3 +vecinos,hgb,UBA-DEBE065,1.5225573058095603,84076,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S3 +vecinos,hgb,UBA-DEBE068,1.889533178815567,45800,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S3 +vecinos,et,UBA-DEBB021,1.5131326316290932,9426,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S3 +vecinos,et,UBA-DEBB073,1.5385793058568074,42364,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S3 +vecinos,et,UBA-DEBE010,1.7731079493392237,21327,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S3 +vecinos,et,UBA-DEBE034,1.9307779789374804,49269,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S3 +vecinos,et,UBA-DEBE061,1.1943368978513476,54390,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S3 +vecinos,et,UBA-DEBE063,2.1058768742376754,58485,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S3 +vecinos,et,UBA-DEBE064,2.1788221072442218,36889,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S3 +vecinos,et,UBA-DEBE065,1.622832576501191,84076,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S3 +vecinos,et,UBA-DEBE068,1.8792396062681234,45800,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S4 +órgano,hgb,UBA-DEBB021,1.4884024568988434,9426,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S4 +órgano,hgb,UBA-DEBB073,1.570995284332493,42364,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S4 +órgano,hgb,UBA-DEBE010,1.6724506764703966,21327,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S4 +órgano,hgb,UBA-DEBE034,2.029550860257554,49269,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S4 +órgano,hgb,UBA-DEBE061,1.1934550022816164,54390,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S4 +órgano,hgb,UBA-DEBE063,1.9990038211086376,58485,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S4 +órgano,hgb,UBA-DEBE064,1.8931574282836519,36889,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S4 +órgano,hgb,UBA-DEBE065,1.5075343098977012,84076,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S4 +órgano,hgb,UBA-DEBE068,1.8570680346845068,45800,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S4 +órgano,et,UBA-DEBB021,1.5180604698706046,9426,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S4 +órgano,et,UBA-DEBB073,1.6252440425763652,42364,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S4 +órgano,et,UBA-DEBE010,1.6648915668312891,21327,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S4 +órgano,et,UBA-DEBE034,1.9257507853543,49269,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S4 +órgano,et,UBA-DEBE061,1.2198159257239858,54390,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S4 +órgano,et,UBA-DEBE063,2.2082265497512528,58485,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S4 +órgano,et,UBA-DEBE064,2.021120430096018,36889,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S4 +órgano,et,UBA-DEBE065,1.6257411020822188,84076,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S4 +órgano,et,UBA-DEBE068,1.8883220124732856,45800,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,UBA-DEBB021,1.4533109455689515,9426,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,UBA-DEBB073,1.4916654932677529,42364,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,UBA-DEBE010,1.8806824972188643,21327,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,UBA-DEBE034,1.9953036116812983,49269,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,UBA-DEBE061,1.1554012465558159,54390,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,UBA-DEBE063,2.027186318392416,58485,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,UBA-DEBE064,1.873967681142411,36889,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,UBA-DEBE065,1.49298865509753,84076,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,UBA-DEBE068,1.8714127276137067,45800,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,et,UBA-DEBB021,1.4626575452562462,9426,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,et,UBA-DEBB073,1.4865279533314888,42364,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,et,UBA-DEBE010,1.763679364400052,21327,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,et,UBA-DEBE034,1.9272159485516847,49269,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,et,UBA-DEBE061,1.1477001184170514,54390,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,et,UBA-DEBE063,2.0595836327430197,58485,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,et,UBA-DEBE064,2.0259937629187945,36889,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,et,UBA-DEBE065,1.5793292671461983,84076,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,et,UBA-DEBE068,1.8770771157557555,45800,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S6 +vecinos+región,hgb,UBA-DEBB021,1.5631880749715683,9426,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S6 +vecinos+región,hgb,UBA-DEBB073,1.435170043026032,42364,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S6 +vecinos+región,hgb,UBA-DEBE010,1.8419598572598364,21327,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S6 +vecinos+región,hgb,UBA-DEBE034,2.0263762990871315,49269,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S6 +vecinos+región,hgb,UBA-DEBE061,1.178636358552361,54390,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S6 +vecinos+región,hgb,UBA-DEBE063,1.907779125831374,58485,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S6 +vecinos+región,hgb,UBA-DEBE064,1.8619169386527108,36889,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S6 +vecinos+región,hgb,UBA-DEBE065,1.4777134744425984,84076,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S6 +vecinos+región,hgb,UBA-DEBE068,1.8713873367491594,45800,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S6 +vecinos+región,et,UBA-DEBB021,1.5879378898256067,9426,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S6 +vecinos+región,et,UBA-DEBB073,1.514484855329214,42364,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S6 +vecinos+región,et,UBA-DEBE010,1.7786292534898982,21327,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S6 +vecinos+región,et,UBA-DEBE034,1.9359729543461388,49269,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S6 +vecinos+región,et,UBA-DEBE061,1.140190349904899,54390,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S6 +vecinos+región,et,UBA-DEBE063,1.9567725853414153,58485,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S6 +vecinos+región,et,UBA-DEBE064,1.8896868516204326,36889,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S6 +vecinos+región,et,UBA-DEBE065,1.5263544489311929,84076,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S6 +vecinos+región,et,UBA-DEBE068,1.9440212902200746,45800,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S7 +vecinos+celda,hgb,UBA-DEBB021,1.6199081064758032,9426,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S7 +vecinos+celda,hgb,UBA-DEBB073,1.5658114880002847,42364,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S7 +vecinos+celda,hgb,UBA-DEBE010,1.6825374694130864,21327,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S7 +vecinos+celda,hgb,UBA-DEBE034,2.001039368410378,49269,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S7 +vecinos+celda,hgb,UBA-DEBE061,1.136413743371057,54390,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S7 +vecinos+celda,hgb,UBA-DEBE063,1.9582311823914456,58485,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S7 +vecinos+celda,hgb,UBA-DEBE064,1.9429103460830284,36889,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S7 +vecinos+celda,hgb,UBA-DEBE065,1.4849697548983032,84076,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S7 +vecinos+celda,hgb,UBA-DEBE068,1.9289213127108515,45800,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S7 +vecinos+celda,et,UBA-DEBB021,1.5055522217973691,9426,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S7 +vecinos+celda,et,UBA-DEBB073,1.5284805138689548,42364,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S7 +vecinos+celda,et,UBA-DEBE010,1.7820580999252407,21327,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S7 +vecinos+celda,et,UBA-DEBE034,1.941465096848081,49269,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S7 +vecinos+celda,et,UBA-DEBE061,1.1833537864954333,54390,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S7 +vecinos+celda,et,UBA-DEBE063,2.063965863756177,58485,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S7 +vecinos+celda,et,UBA-DEBE064,2.1164830250388955,36889,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S7 +vecinos+celda,et,UBA-DEBE065,1.5881008583480887,84076,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S7 +vecinos+celda,et,UBA-DEBE068,1.8631976246299071,45800,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEBB021,1.4259440495478086,9426,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEBB073,1.475426963080239,42364,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEBE010,1.896764210205162,21327,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEBE034,1.9992407289356915,49269,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEBE061,1.1803579045323542,54390,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEBE063,2.0395531443187496,58485,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEBE064,1.8911624980995558,36889,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEBE065,1.4585734680510425,84076,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEBE068,1.857527918376186,45800,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,UBA-DEBB021,1.4386248604652612,9426,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,UBA-DEBB073,1.4897700214063907,42364,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,UBA-DEBE010,1.7913473985227588,21327,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,UBA-DEBE034,1.9401189467626823,49269,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,UBA-DEBE061,1.1608461191447852,54390,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,UBA-DEBE063,2.0575852218187216,58485,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,UBA-DEBE064,2.0104372042599725,36889,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,UBA-DEBE065,1.5549891604331045,84076,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,UBA-DEBE068,1.8619407363372429,45800,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S9 +celda,hgb,UBA-DEBB021,1.5729772080918756,9426,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S9 +celda,hgb,UBA-DEBB073,1.5770005481212495,42364,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S9 +celda,hgb,UBA-DEBE010,1.658602770852629,21327,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S9 +celda,hgb,UBA-DEBE034,2.0098714039582037,49269,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S9 +celda,hgb,UBA-DEBE061,1.169948147252772,54390,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S9 +celda,hgb,UBA-DEBE063,1.9618397344940763,58485,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S9 +celda,hgb,UBA-DEBE064,1.9623836885543287,36889,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S9 +celda,hgb,UBA-DEBE065,1.5000101661611749,84076,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S9 +celda,hgb,UBA-DEBE068,1.9326093464155187,45800,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S9 +celda,et,UBA-DEBB021,1.457355933397044,9426,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S9 +celda,et,UBA-DEBB073,1.5582465441607665,42364,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S9 +celda,et,UBA-DEBE010,1.7848502239749464,21327,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S9 +celda,et,UBA-DEBE034,1.9334973633425203,49269,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S9 +celda,et,UBA-DEBE061,1.1830546287818573,54390,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S9 +celda,et,UBA-DEBE063,2.127096935520884,58485,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S9 +celda,et,UBA-DEBE064,2.0366327842990413,36889,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S9 +celda,et,UBA-DEBE065,1.5811098578907683,84076,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S9 +celda,et,UBA-DEBE068,1.824890435797324,45800,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,UBA-DEBB021,1.6144258038557635,9426,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,UBA-DEBB073,1.6234824806110753,42364,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,UBA-DEBE010,1.7022589195783808,21327,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,UBA-DEBE034,2.001702617374004,49269,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,UBA-DEBE061,1.1082956619331499,54390,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,UBA-DEBE063,2.046214393184114,58485,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,UBA-DEBE064,1.903762970160254,36889,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,UBA-DEBE065,1.5171088656442828,84076,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,UBA-DEBE068,1.9551084905388798,45800,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,UBA-DEBB021,1.5085416432840435,9426,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,UBA-DEBB073,1.7985898214340774,42364,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,UBA-DEBE010,1.54585737558324,21327,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,UBA-DEBE034,1.7905465905672504,49269,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,UBA-DEBE061,1.2627241309476018,54390,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,UBA-DEBE063,2.656349307592932,58485,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,UBA-DEBE064,2.3446357594546385,36889,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,UBA-DEBE065,1.6768850606136048,84076,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,UBA-DEBE068,1.8376035483184379,45800,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,IDW_referencias,idw,UBA-DEBB021,1.6837036150062816,9426,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,IDW_referencias,idw,UBA-DEBB073,1.6634516427634591,42364,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,IDW_referencias,idw,UBA-DEBE010,1.270953740632925,21327,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,IDW_referencias,idw,UBA-DEBE034,1.2184815714526822,49269,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,IDW_referencias,idw,UBA-DEBE061,1.1836878159902369,54390,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,IDW_referencias,idw,UBA-DEBE063,2.853813696208993,58485,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,IDW_referencias,idw,UBA-DEBE064,2.768773038698156,36889,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,IDW_referencias,idw,UBA-DEBE065,1.8232067584760896,84076,atras_berlin,2019-01-01,2022-01-01
+kmeans_firma_k16,IDW_referencias,idw,UBA-DEBE068,1.6203652708657614,45800,atras_berlin,2019-01-01,2022-01-01

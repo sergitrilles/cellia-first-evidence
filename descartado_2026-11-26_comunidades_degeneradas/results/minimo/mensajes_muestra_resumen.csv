@@ -1,0 +1,8 @@
+origen_tipo,destino_tipo,artefacto,mensajes,bytes_medios,kB_total
+celula,celula,correccion,8460,152.0,1255.8
+celula,dispositivo,correccion,2071,152.0,307.4
+celula,dispositivo,modelo,2071,3176.0,6423.3
+celula,organo,actualizacion,1120,3176.0,3473.8
+dispositivo,celula,actualizacion,1512,3176.0,4689.6
+dispositivo,celula,correccion,1512,152.0,224.4
+organo,celula,modelo,2547,3176.0,7899.7

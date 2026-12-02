@@ -1,0 +1,11 @@
+{
+ "prueba": 2,
+ "congelado": "2026-11-29T10:18:54",
+ "sha256_configuraciones": "7cc327ce6ffbb580ce88307194d6a18214a0ff0c22e34ba63cf1b0d7914b3b48",
+ "sha256_documento": "7bf53790a9192a3ca09316b052c2de6290be66da586ef88f0a27d421bbd09359",
+ "documento": "docs/protocolo_prueba2.md",
+ "configuraciones": "config/protocolo_p2_congelado.json",
+ "aprobado_por": "investigador principal (en el chat)",
+ "nota": "Hash del documento recalculado minutos después de congelar al corregir el nombre del fichero de configuraciones (borrador → congelado). Configuraciones sin cambios.",
+ "como_verificar": "Los sha256 se calcularon sobre el texto con saltos de línea LF. En Windows los ficheros se guardan con CRLF: hay que convertir CRLF→LF antes de calcular el hash (p. ej. hashlib.sha256(open(f,\"rb\").read().replace(b\"\r\n\",b\"\n\"))). Comprobado el 29 nov: coinciden."
+}

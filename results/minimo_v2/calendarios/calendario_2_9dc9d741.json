@@ -1,0 +1,1234 @@
+{
+ "i": 2,
+ "eventos": [
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    245
+   ],
+   "dia": 218
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    252
+   ],
+   "dia": 194
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    276
+   ],
+   "dia": 221
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    284
+   ],
+   "dia": 216
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    288
+   ],
+   "dia": 233
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    298
+   ],
+   "dia": 229
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    312
+   ],
+   "dia": 207
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    315
+   ],
+   "dia": 202
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    321
+   ],
+   "dia": 191
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    322
+   ],
+   "dia": 232
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    324
+   ],
+   "dia": 225
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    326
+   ],
+   "dia": 204
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    327
+   ],
+   "dia": 221
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    329
+   ],
+   "dia": 231
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    340
+   ],
+   "dia": 209
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    344
+   ],
+   "dia": 187
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    359
+   ],
+   "dia": 205
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    367
+   ],
+   "dia": 203
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    372
+   ],
+   "dia": 189
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    376
+   ],
+   "dia": 207
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    382
+   ],
+   "dia": 234
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    388
+   ],
+   "dia": 230
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    401
+   ],
+   "dia": 210
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    410
+   ],
+   "dia": 218
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    414
+   ],
+   "dia": 238
+  },
+  {
+   "tipo": "cambio",
+   "clase": "desplazamiento",
+   "celdas": [
+    256,
+    46,
+    56,
+    47
+   ],
+   "dia": 256,
+   "desplazamiento": -3.0,
+   "factor": 1.0,
+   "testigos_dias": [
+    258,
+    262,
+    263
+   ]
+  },
+  {
+   "tipo": "cambio",
+   "clase": "sesgo_diurno",
+   "celdas": [
+    281,
+    95,
+    94,
+    273
+   ],
+   "dia": 217,
+   "desplazamiento": -3.0,
+   "factor": 1.0,
+   "testigos_dias": [
+    218,
+    219,
+    221
+   ]
+  },
+  {
+   "tipo": "cambio",
+   "clase": "amplitud",
+   "celdas": [
+    415,
+    413,
+    383,
+    230
+   ],
+   "dia": 229,
+   "desplazamiento": -3.0,
+   "factor": 1.5,
+   "testigos_dias": [
+    231,
+    233,
+    234
+   ]
+  },
+  {
+   "tipo": "fallo",
+   "clase": "desplazamiento",
+   "celdas": [
+    115
+   ],
+   "dispositivos": [
+    135
+   ],
+   "dia": 250,
+   "dias": 14,
+   "magnitud": -1.0,
+   "testigos_dias": [
+    254,
+    256,
+    259
+   ]
+  },
+  {
+   "tipo": "fallo",
+   "clase": "deriva",
+   "celdas": [
+    260
+   ],
+   "dispositivos": [
+    391
+   ],
+   "dia": 200,
+   "dias": 14,
+   "magnitud": -2.0,
+   "testigos_dias": [
+    202,
+    203,
+    204
+   ]
+  },
+  {
+   "tipo": "fallo",
+   "clase": "atascado",
+   "celdas": [
+    362
+   ],
+   "dispositivos": [
+    367
+   ],
+   "dia": 287,
+   "dias": 14,
+   "magnitud": -4.0,
+   "testigos_dias": [
+    290,
+    293,
+    296
+   ]
+  },
+  {
+   "tipo": "fallo",
+   "clase": "huecos",
+   "celdas": [
+    164
+   ],
+   "dispositivos": [
+    73
+   ],
+   "dia": 254,
+   "dias": 14,
+   "magnitud": 8.0,
+   "testigos_dias": [
+    257,
+    259,
+    260
+   ]
+  },
+  {
+   "tipo": "fallo",
+   "clase": "desplazamiento",
+   "celdas": [
+    396
+   ],
+   "dispositivos": [
+    564
+   ],
+   "dia": 272,
+   "dias": 14,
+   "magnitud": -1.0,
+   "testigos_dias": [
+    279,
+    280,
+    281
+   ]
+  },
+  {
+   "tipo": "fallo",
+   "clase": "deriva",
+   "celdas": [
+    122
+   ],
+   "dispositivos": [
+    561
+   ],
+   "dia": 234,
+   "dias": 14,
+   "magnitud": 2.0,
+   "testigos_dias": [
+    238,
+    239,
+    241
+   ]
+  },
+  {
+   "tipo": "fallo",
+   "clase": "atascado",
+   "celdas": [
+    307
+   ],
+   "dispositivos": [
+    620
+   ],
+   "dia": 248,
+   "dias": 14,
+   "magnitud": -4.0,
+   "testigos_dias": [
+    250,
+    251,
+    253
+   ]
+  },
+  {
+   "tipo": "fallo",
+   "clase": "huecos",
+   "celdas": [
+    93
+   ],
+   "dispositivos": [
+    242
+   ],
+   "dia": 311,
+   "dias": 14,
+   "magnitud": -8.0,
+   "testigos_dias": [
+    314,
+    317,
+    320
+   ]
+  },
+  {
+   "tipo": "control_cambio_una_celda",
+   "clase": "desplazamiento",
+   "celdas": [
+    227
+   ],
+   "dia": 192,
+   "desplazamiento": -3.0,
+   "factor": 1.0,
+   "testigos_dias": [
+    195,
+    196,
+    201
+   ]
+  },
+  {
+   "tipo": "control_cambio_una_celda",
+   "clase": "desplazamiento",
+   "celdas": [
+    304
+   ],
+   "dia": 279,
+   "desplazamiento": -3.0,
+   "factor": 1.0,
+   "testigos_dias": [
+    281,
+    284,
+    285
+   ]
+  },
+  {
+   "tipo": "control_fallo_compartido",
+   "clase": "desplazamiento",
+   "celdas": [
+    9,
+    4,
+    10
+   ],
+   "dispositivos": [
+    266,
+    733,
+    821,
+    287,
+    206,
+    437,
+    646
+   ],
+   "dia": 272,
+   "dias": 14,
+   "magnitud": 4.0,
+   "testigos_dias": [
+    274,
+    276,
+    277
+   ]
+  },
+  {
+   "tipo": "control_fallo_compartido",
+   "clase": "desplazamiento",
+   "celdas": [
+    424,
+    425,
+    428
+   ],
+   "dispositivos": [
+    37,
+    650,
+    379,
+    569,
+    648,
+    769,
+    322,
+    388
+   ],
+   "dia": 214,
+   "dias": 14,
+   "magnitud": 4.0,
+   "testigos_dias": [
+    215,
+    218,
+    220
+   ]
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    224
+   ],
+   "dia": 294
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    372
+   ],
+   "dia": 325
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    316
+   ],
+   "dia": 255
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    655
+   ],
+   "dia": 321
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    14
+   ],
+   "dia": 305
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    38
+   ],
+   "dia": 294
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    707
+   ],
+   "dia": 259
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    548
+   ],
+   "dia": 324
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    853
+   ],
+   "dia": 272
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    374
+   ],
+   "dia": 279
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    714
+   ],
+   "dia": 348
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    146
+   ],
+   "dia": 200
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    584
+   ],
+   "dia": 186
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    501
+   ],
+   "dia": 317
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    352
+   ],
+   "dia": 347
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    799
+   ],
+   "dia": 222
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    512
+   ],
+   "dia": 286
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    300
+   ],
+   "dia": 197
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    293
+   ],
+   "dia": 209
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    852
+   ],
+   "dia": 191
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    672
+   ],
+   "dia": 229
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    179
+   ],
+   "dia": 291
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    151
+   ],
+   "dia": 188
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    143
+   ],
+   "dia": 284
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    452
+   ],
+   "dia": 256
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    578
+   ],
+   "dia": 262
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    197
+   ],
+   "dia": 187
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    152
+   ],
+   "dia": 237
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    591
+   ],
+   "dia": 308
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    296
+   ],
+   "dia": 225
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    371
+   ],
+   "dia": 187
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    187
+   ],
+   "dia": 313
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    432
+   ],
+   "dia": 222
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    392
+   ],
+   "dia": 334
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    725
+   ],
+   "dia": 334
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    718
+   ],
+   "dia": 295
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    616
+   ],
+   "dia": 350
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    402
+   ],
+   "dia": 235
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    198
+   ],
+   "dia": 284
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    240
+   ],
+   "dia": 335
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    377
+   ],
+   "dia": 229
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    283
+   ],
+   "dia": 222
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    651
+   ],
+   "dia": 345
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    141
+   ],
+   "dia": 203
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    13
+   ],
+   "dia": 217
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    413
+   ],
+   "dia": 354
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    357
+   ],
+   "dia": 250
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    80
+   ],
+   "dia": 249
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    615
+   ],
+   "dia": 240
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    587
+   ],
+   "dia": 329
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    256
+   ],
+   "dia": 299
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    560
+   ],
+   "dia": 218
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    545
+   ],
+   "dia": 328
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    465
+   ],
+   "dia": 348
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    673
+   ],
+   "dia": 269
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    760
+   ],
+   "dia": 346
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    128
+   ],
+   "dia": 191
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    579
+   ],
+   "dia": 291
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    846
+   ],
+   "dia": 343
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    463
+   ],
+   "dia": 234
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    44
+   ],
+   "dia": 210
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    43
+   ],
+   "dia": 201
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    77
+   ],
+   "dia": 215
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    212
+   ],
+   "dia": 309
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    621
+   ],
+   "dia": 207
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    278
+   ],
+   "dia": 274
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    765
+   ],
+   "dia": 287
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    787
+   ],
+   "dia": 222
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    523
+   ],
+   "dia": 288
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    489
+   ],
+   "dia": 201
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    520
+   ],
+   "dia": 272
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    454
+   ],
+   "dia": 223
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    225
+   ],
+   "dia": 201
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    234
+   ],
+   "dia": 295
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    87
+   ],
+   "dia": 317
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    248
+   ],
+   "dia": 269
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    854
+   ],
+   "dia": 255
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    543
+   ],
+   "dia": 304
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    390
+   ],
+   "dia": 206
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    602
+   ],
+   "dia": 306
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    637
+   ],
+   "dia": 265
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    227
+   ],
+   "dia": 231
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    177
+   ],
+   "dia": 204
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    856
+   ],
+   "dia": 263
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    30
+   ],
+   "dia": 273
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    9
+   ],
+   "dia": 255
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    504
+   ],
+   "dia": 245
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    268
+   ],
+   "dia": 226
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    217
+   ],
+   "dia": 194
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    635
+   ],
+   "dia": 313
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    653
+   ],
+   "dia": 212
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    670
+   ],
+   "dia": 352
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    230
+   ],
+   "dia": 256
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    426
+   ],
+   "dia": 286
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    36
+   ],
+   "dia": 236
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    816
+   ],
+   "dia": 198
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    772
+   ],
+   "dia": 191
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    480
+   ],
+   "dia": 283
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    53
+   ],
+   "dia": 321
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    200
+   ],
+   "dia": 331
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    19
+   ],
+   "dia": 205
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    382
+   ],
+   "dia": 199
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    447
+   ],
+   "dia": 287
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    484
+   ],
+   "dia": 276
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    828
+   ],
+   "dia": 197
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    563
+   ],
+   "dia": 334
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    93
+   ],
+   "dia": 188
+  },
+  {
+   "tipo": "nodo_caido",
+   "celdas": [
+    282
+   ],
+   "dia": 234,
+   "dias": 5
+  },
+  {
+   "tipo": "nodo_caido",
+   "celdas": [
+    369
+   ],
+   "dia": 255,
+   "dias": 5
+  },
+  {
+   "tipo": "nodo_caido",
+   "celdas": [
+    423
+   ],
+   "dia": 247,
+   "dias": 5
+  }
+ ]
+}

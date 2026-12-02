@@ -1,0 +1,2 @@
+[NbConvertApp] Converting notebook 05_tejido.ipynb to notebook
+[NbConvertApp] Writing 238428 bytes to 05_tejido.ipynb

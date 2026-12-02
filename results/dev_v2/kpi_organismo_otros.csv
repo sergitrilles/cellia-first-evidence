@@ -1,0 +1,4 @@
+indicador,valor,ic_inf,ic_sup,objetivo,cumple,nota
+comunicacion_por_dispositivo,0.9905177823389029,0.9879864058622844,0.9930491588155212,1.0,True,bytes por dispositivo y día relativos a FedAvg (mín–máx entre semillas)
+comunicacion_total_con_lateral,2.561228587903793,2.5478711332761907,2.5745860425313953,1.0,False,"todo el tráfico (dispositivo, célula, órgano, lateral) por dispositivo y día, relativo a FedAvg"
+huella_kB,3.109375,0.77734375,3.109375,256.0,True,modelo 794 + corrección 2 parámetros; float32 (int8 en ic_inf); memoria real en MCU no evaluada

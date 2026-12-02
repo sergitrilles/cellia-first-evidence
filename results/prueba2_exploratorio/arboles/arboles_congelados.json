@@ -1,0 +1,28 @@
+{
+ "arbol_cellia": {
+  "alfa": 0.99,
+  "l2_regularization": 10.0,
+  "learning_rate": 0.03,
+  "max_iter": 800,
+  "max_leaf_nodes": 31,
+  "min_samples_leaf": 20,
+  "organos": "lugar8",
+  "tau": 1.0
+ },
+ "arbol_global": {
+  "l2_regularization": 1.0,
+  "learning_rate": 0.03,
+  "max_iter": 1600,
+  "max_leaf_nodes": 15,
+  "min_samples_leaf": 1000
+ },
+ "arbol_jerarquico": {
+  "beta": 0.99,
+  "kg": 2,
+  "l2_regularization": 10.0,
+  "learning_rate": 0.03,
+  "max_iter": 1600,
+  "max_leaf_nodes": 31,
+  "min_samples_leaf": 100
+ }
+}

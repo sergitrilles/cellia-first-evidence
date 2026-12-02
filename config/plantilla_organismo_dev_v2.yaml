@@ -1,0 +1,81 @@
+version: 1
+escala: dev_v2
+protocolo: b9e311995931d73b
+tarea: predicción de temperatura propia a +1 h y +24 h a partir de las 24 h previas
+  (temperatura, humedad) y la hora del día
+modelo:
+  canales: 8
+  oculta: 16
+  nucleo: 3
+  dilataciones:
+  - 1
+  - 1
+  - 2
+  zancadas:
+  - 2
+  - 1
+  - 1
+  n_entradas: 2
+  n_tiempo: 2
+  norm:
+    temp_centro: 10.0
+    temp_escala: 10.0
+    hum_centro: 70.0
+    hum_escala: 20.0
+  lineal_referencia: true
+presupuesto:
+  rondas_por_dia: 1
+  participacion_fedavg: 0.3
+  lote: 16
+  bytes_por_parametro: 4
+  memoria_dias: 7
+puntos_control:
+  CP1: false
+  CP2: false
+  CP3: false
+metodo:
+  estructura: jerarquica
+  grupos: estatica
+  organos: estatica
+  hier_k: 1
+  correccion: pp
+  rango: 0
+  tejido: entorno
+  sinapsis: plastica
+  lr: 1.0
+  pasos: 4
+  lambda_pooling: 300.0
+  periodos: cusum
+  sinapsis_op: suma
+  sinapsis_margen: 0.0
+  sinapsis_val: 0.3
+  sinapsis_baja: 0.05
+  nombre: cellia
+politicas:
+  aislar_tras_dias: 3
+  reintegrar_tras_dias: 3
+  nivel_aislamiento_falso: 0.05
+  celula_dispersa: solo alerta
+  evidencia_insuficiente: solo alerta
+  desaprendizaje: resta
+  profundidad_desaprendizaje: 2
+  delegacion:
+  - replica_borde
+  - infaas_organo
+  - respuesta_local
+  enlaces_max_por_organo: 3
+  peso_max_embeddings: 0.5
+  residencia_min_revisiones: 2
+  datos_brutos: nunca salen del dispositivo
+  artefactos_permitidos:
+  - actualizacion
+  - correccion
+  - descriptor
+  - estadisticos_proyeccion
+  - metrica
+  - modelo
+  - peticion_inferencia
+  - prediccion
+  - prototipos
+  - resumen
+  - vector_tarea

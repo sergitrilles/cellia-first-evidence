@@ -1,0 +1,2 @@
+[NbConvertApp] Converting notebook 02_tarea_y_lineas_base.ipynb to notebook
+[NbConvertApp] Writing 52374 bytes to 02_tarea_y_lineas_base.ipynb

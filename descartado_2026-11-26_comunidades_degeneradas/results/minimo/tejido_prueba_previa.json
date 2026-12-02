@@ -1,0 +1,14 @@
+{
+ "n_celulas": 204,
+ "pares": 4355,
+ "corr_parcial_entorno_correccion": -0.03048546761545977,
+ "p_permutacion": 0.673,
+ "corr_distancia_correccion": -0.0183748086020622,
+ "moran_I_pesos_entorno": 0.09358234817287302,
+ "moran_p_entorno": 0.043,
+ "moran_I_pesos_distancia": 0.12079406335684321,
+ "moran_p_distancia": 0.02,
+ "desv_correccion_c": 0.4650759994983673,
+ "entorno_predice": false,
+ "vecindad_predice": true
+}

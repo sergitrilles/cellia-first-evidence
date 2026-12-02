@@ -1,0 +1,148 @@
+organo,conj,modelo,pliegue,mae,region,corte,fin
+kmeans_firma_k16,S1 sensor+IDW,hgb,UBA-DEBW013,1.466497551858165,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S1 sensor+IDW,hgb,UBA-DEBW024,1.7600155641402415,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S1 sensor+IDW,hgb,UBA-DEBW042,1.541765174209115,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S1 sensor+IDW,hgb,UBA-DEBW107,1.3310792580980966,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S1 sensor+IDW,hgb,UBA-DEBW112,2.068108410130902,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S1 sensor+IDW,hgb,UBA-DEBW136,1.7056020637937135,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S1 sensor+IDW,hgb,centro,1.9149127880654533,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S1 sensor+IDW,et,UBA-DEBW013,1.573243606676442,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S1 sensor+IDW,et,UBA-DEBW024,1.69442122822834,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S1 sensor+IDW,et,UBA-DEBW042,1.5513282686652394,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S1 sensor+IDW,et,UBA-DEBW107,1.4232392199359973,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S1 sensor+IDW,et,UBA-DEBW112,1.8224153389692082,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S1 sensor+IDW,et,UBA-DEBW136,2.0721262679902783,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S1 sensor+IDW,et,centro,2.1394249465190853,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S2 +región,hgb,UBA-DEBW013,1.3327726739772703,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S2 +región,hgb,UBA-DEBW024,1.7380177430203154,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S2 +región,hgb,UBA-DEBW042,1.4114530494596689,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S2 +región,hgb,UBA-DEBW107,1.370218669977749,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S2 +región,hgb,UBA-DEBW112,1.9613696463834491,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S2 +región,hgb,UBA-DEBW136,1.9222330305856306,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S2 +región,hgb,centro,1.9412629315550087,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S2 +región,et,UBA-DEBW013,1.319054493122419,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S2 +región,et,UBA-DEBW024,1.3998861106188107,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S2 +región,et,UBA-DEBW042,1.3954868260884221,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S2 +región,et,UBA-DEBW107,1.4198357286047012,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S2 +región,et,UBA-DEBW112,1.7598455597769458,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S2 +región,et,UBA-DEBW136,1.8662077099643513,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S2 +región,et,centro,1.9605419203556198,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S3 +vecinos,hgb,UBA-DEBW013,1.4419839789027344,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S3 +vecinos,hgb,UBA-DEBW024,1.975917656628783,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S3 +vecinos,hgb,UBA-DEBW042,1.6936214162621095,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S3 +vecinos,hgb,UBA-DEBW107,1.3233180926799106,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S3 +vecinos,hgb,UBA-DEBW112,1.5492432804149705,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S3 +vecinos,hgb,UBA-DEBW136,2.0631902256412,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S3 +vecinos,hgb,centro,1.841779771819678,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S3 +vecinos,et,UBA-DEBW013,1.6061050305192672,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S3 +vecinos,et,UBA-DEBW024,1.1713203247861474,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S3 +vecinos,et,UBA-DEBW042,1.5951396163270177,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S3 +vecinos,et,UBA-DEBW107,1.3153477568090002,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S3 +vecinos,et,UBA-DEBW112,1.6637909714725614,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S3 +vecinos,et,UBA-DEBW136,1.9911604819902216,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S3 +vecinos,et,centro,2.1326914205000964,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S4 +órgano,hgb,UBA-DEBW013,1.5740097142541158,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S4 +órgano,hgb,UBA-DEBW024,1.587101093480058,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S4 +órgano,hgb,UBA-DEBW042,1.4367038636475347,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S4 +órgano,hgb,UBA-DEBW107,1.348011605839369,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S4 +órgano,hgb,UBA-DEBW112,1.9414767969834532,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S4 +órgano,hgb,UBA-DEBW136,3.106698807008233,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S4 +órgano,hgb,centro,1.9113704930008795,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S4 +órgano,et,UBA-DEBW013,1.55741281167257,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S4 +órgano,et,UBA-DEBW024,1.4592112351924376,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S4 +órgano,et,UBA-DEBW042,1.4604101751854273,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S4 +órgano,et,UBA-DEBW107,1.5047104505534878,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S4 +órgano,et,UBA-DEBW112,1.7676274763236743,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S4 +órgano,et,UBA-DEBW136,2.5584044501010426,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S4 +órgano,et,centro,2.0712747925462205,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,UBA-DEBW013,1.3690181869345295,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,UBA-DEBW024,1.6653233675755288,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,UBA-DEBW042,1.509214789230328,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,UBA-DEBW107,1.2139339769371382,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,UBA-DEBW112,1.6947795765234894,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,UBA-DEBW136,2.7652852889897694,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,centro,1.8499389437829947,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,et,UBA-DEBW013,1.5189791214495092,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,et,UBA-DEBW024,1.1280709648564293,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,et,UBA-DEBW042,1.468304860371298,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,et,UBA-DEBW107,1.3443333559089303,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,et,UBA-DEBW112,1.5896406143488093,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,et,UBA-DEBW136,1.9559767433573751,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,et,centro,1.972643972677926,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S6 +vecinos+región,hgb,UBA-DEBW013,1.3523409598987952,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S6 +vecinos+región,hgb,UBA-DEBW024,1.562711088985427,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S6 +vecinos+región,hgb,UBA-DEBW042,1.4941545623865895,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S6 +vecinos+región,hgb,UBA-DEBW107,1.2712367171244985,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S6 +vecinos+región,hgb,UBA-DEBW112,1.5223555462438907,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S6 +vecinos+región,hgb,UBA-DEBW136,2.0851696738618446,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S6 +vecinos+región,hgb,centro,1.8232543104333714,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S6 +vecinos+región,et,UBA-DEBW013,1.4490432652290408,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S6 +vecinos+región,et,UBA-DEBW024,1.1212505789271743,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S6 +vecinos+región,et,UBA-DEBW042,1.398716770722516,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S6 +vecinos+región,et,UBA-DEBW107,1.28381425572541,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S6 +vecinos+región,et,UBA-DEBW112,1.3109873913569636,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S6 +vecinos+región,et,UBA-DEBW136,1.8411847980402978,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S6 +vecinos+región,et,centro,1.931044351006184,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S7 +vecinos+celda,hgb,UBA-DEBW013,1.4668732937359243,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S7 +vecinos+celda,hgb,UBA-DEBW024,1.4350058929761356,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S7 +vecinos+celda,hgb,UBA-DEBW042,1.6431857449596279,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S7 +vecinos+celda,hgb,UBA-DEBW107,1.3752555350373745,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S7 +vecinos+celda,hgb,UBA-DEBW112,1.8559166443315382,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S7 +vecinos+celda,hgb,UBA-DEBW136,1.775672756169424,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S7 +vecinos+celda,hgb,centro,1.8436558144616044,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S7 +vecinos+celda,et,UBA-DEBW013,1.5757529118936338,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S7 +vecinos+celda,et,UBA-DEBW024,1.166087551873122,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S7 +vecinos+celda,et,UBA-DEBW042,1.570673315992954,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S7 +vecinos+celda,et,UBA-DEBW107,1.3440021762573287,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S7 +vecinos+celda,et,UBA-DEBW112,1.7296492342649208,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S7 +vecinos+celda,et,UBA-DEBW136,1.8914651766194723,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S7 +vecinos+celda,et,centro,2.079110954070058,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEBW013,1.3754925968001421,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEBW024,1.328654103233368,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEBW042,1.4874831747864514,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEBW107,1.5362114674017564,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEBW112,1.607020231945402,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEBW136,2.78949521607319,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,centro,1.7984387369462318,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,UBA-DEBW013,1.4847184761206338,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,UBA-DEBW024,1.1250513112004212,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,UBA-DEBW042,1.4344276123311992,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,UBA-DEBW107,1.385480664493943,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,UBA-DEBW112,1.6103593573290822,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,UBA-DEBW136,1.8773560790531223,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,centro,1.9530687683502888,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S9 +celda,hgb,UBA-DEBW013,1.4759725756911255,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S9 +celda,hgb,UBA-DEBW024,1.2865777458458652,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S9 +celda,hgb,UBA-DEBW042,1.5457580628263592,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S9 +celda,hgb,UBA-DEBW107,1.3235649939005807,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S9 +celda,hgb,UBA-DEBW112,1.9152106332790049,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S9 +celda,hgb,UBA-DEBW136,1.6316672578406861,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S9 +celda,hgb,centro,1.884921361124149,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S9 +celda,et,UBA-DEBW013,1.453616578441309,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S9 +celda,et,UBA-DEBW024,1.282971734293921,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S9 +celda,et,UBA-DEBW042,1.58033970884722,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S9 +celda,et,UBA-DEBW107,1.3903359346377397,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S9 +celda,et,UBA-DEBW112,1.8866876811448559,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S9 +celda,et,UBA-DEBW136,1.7253627936959142,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S9 +celda,et,centro,2.0006978733436913,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,UBA-DEBW013,1.5043361449976533,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,UBA-DEBW024,1.8907541409413566,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,UBA-DEBW042,1.4587991253290098,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,UBA-DEBW107,1.4749729310879367,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,UBA-DEBW112,1.9318666729421143,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,UBA-DEBW136,1.6848574369277036,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,centro,1.9319259633031123,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,UBA-DEBW013,1.572464968173845,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,UBA-DEBW024,1.7610438084630393,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,UBA-DEBW042,1.5362431701222374,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,UBA-DEBW107,1.5291837864339823,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,UBA-DEBW112,1.8595544261406929,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,UBA-DEBW136,2.002904150912672,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,centro,2.2901906209237417,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,IDW_referencias,idw,UBA-DEBW013,1.2133178810834178,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,IDW_referencias,idw,UBA-DEBW024,1.6553332989777976,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,IDW_referencias,idw,UBA-DEBW042,1.392153917504507,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,IDW_referencias,idw,UBA-DEBW107,1.5342381590532932,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,IDW_referencias,idw,UBA-DEBW112,1.9106712679918572,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,IDW_referencias,idw,UBA-DEBW136,1.6381148270307018,ev_stuttgart,2024-01-01,2025-01-01
+kmeans_firma_k16,IDW_referencias,idw,centro,1.86896350557132,ev_stuttgart,2024-01-01,2025-01-01

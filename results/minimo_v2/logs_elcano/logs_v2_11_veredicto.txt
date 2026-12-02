@@ -1,0 +1,2 @@
+[NbConvertApp] Converting notebook 11_veredicto.ipynb to notebook
+[NbConvertApp] Writing 983641 bytes to 11_veredicto.ipynb

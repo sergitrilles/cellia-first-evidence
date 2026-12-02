@@ -1,0 +1,110 @@
+{
+ "A": {
+  "arbol_global": {
+   "l2_regularization": 1.0,
+   "learning_rate": 0.03,
+   "max_iter": 1600,
+   "max_leaf_nodes": 15,
+   "min_samples_leaf": 1000
+  },
+  "arbol_global_res": {
+   "alfa": 0.9,
+   "nu": 1.0,
+   "organos": "entorno8",
+   "r_l2_regularization": 10.0,
+   "r_learning_rate": 0.1,
+   "r_max_iter": 100,
+   "r_max_leaf_nodes": 15,
+   "r_min_samples_leaf": 1000,
+   "tau": 2.0
+  }
+ },
+ "B": {
+  "03_cusum": {
+   "k": 2.0,
+   "win": 30
+  },
+  "19_cusum_residuo": {
+   "cruz": 0.0,
+   "k": 3.0,
+   "vec": "k8",
+   "win": 60
+  }
+ },
+ "C": {
+  "C0|cellia_rep|lineal": {
+   "alfa": 0.5,
+   "correccion": "sesgo",
+   "lam": 10.0,
+   "lote": 64,
+   "lr": 0.01,
+   "mu": 0.01,
+   "organos": "lugar8",
+   "pasos": 20,
+   "rondas": 120,
+   "tau": 0.25
+  },
+  "C0|cellia_rep|mlp": {
+   "alfa": 0.1,
+   "correccion": "sesgo",
+   "lam": 1.0,
+   "lote": 256,
+   "lr": 0.01,
+   "mu": 0.0,
+   "organos": "lugar_entorno8",
+   "pasos": 20,
+   "rondas": 240,
+   "tau": 1.0
+  },
+  "C4|cellia_rep|lineal": {
+   "alfa": 0.1,
+   "correccion": "sesgo_pendiente",
+   "lam": 1.0,
+   "lote": 64,
+   "lr": 0.03,
+   "mu": 0.0,
+   "organos": "entorno8",
+   "pasos": 20,
+   "rondas": 120,
+   "tau": 0.25
+  },
+  "C4|cellia_rep|mlp": {
+   "alfa": 0.3,
+   "correccion": "sesgo_pendiente",
+   "lam": 10000.0,
+   "lote": 256,
+   "lr": 0.3,
+   "mu": 0.01,
+   "organos": "lugar8",
+   "pasos": 10,
+   "rondas": 240,
+   "tau": 0.25
+  }
+ },
+ "R": {
+  "res6|E7_E5_mas_idw": {
+   "w": 0.0
+  },
+  "res6|E7_E6_mas_idw": {
+   "w": 0.0
+  },
+  "res7|E7_E5_mas_idw": {
+   "w": 0.0
+  },
+  "res7|E7_E6_mas_idw": {
+   "w": 0.0
+  },
+  "res8|E7_E5_mas_idw": {
+   "w": 0.25
+  },
+  "res8|E7_E6_mas_idw": {
+   "w": 0.25
+  },
+  "res9|E7_E5_mas_idw": {
+   "w": 0.5
+  },
+  "res9|E7_E6_mas_idw": {
+   "w": 0.25
+  }
+ }
+}

@@ -1,0 +1,3 @@
+periodos,mae24,periodos_por_celula,duracion_media_dias,mejora_cusum_vs_fijas,ic_inf,ic_sup
+CUSUM,2.444800583680931,3.2686567164179103,25.3,0.0,0.0,0.0
+ventanas fijas,2.444800583680931,2.4642857142857144,28.0,0.0,0.0,0.0

@@ -1,0 +1,67 @@
+{
+ "fedavg": {
+  "lr": 2.0,
+  "pasos": 4
+ },
+ "fedprox": {
+  "lr": 2.0,
+  "pasos": 4,
+  "prox_mu": 0.01
+ },
+ "ditto": {
+  "lr": 0.3,
+  "pasos": 4,
+  "ditto_lambda": 1.0
+ },
+ "local": {
+  "lr": 1.0,
+  "pasos": 4
+ },
+ "central": {
+  "lr": 0.1,
+  "pasos": 4
+ },
+ "ifca": {
+  "lr": 1.0,
+  "pasos": 4,
+  "ifca_k": 3
+ },
+ "cfl": {
+  "lr": 2.0,
+  "pasos": 4,
+  "cfl_umbral": 0.3
+ },
+ "hierfl": {
+  "lr": 2.0,
+  "pasos": 4,
+  "hier_k": 1
+ },
+ "coi_estatica": {
+  "lr": 2.0,
+  "pasos": 4
+ },
+ "hier_estatica": {
+  "lr": 2.0,
+  "pasos": 4,
+  "hier_k": 1
+ },
+ "fedavg_lineal": {
+  "lr": 0.1,
+  "pasos": 4
+ },
+ "local_lineal": {
+  "lr": 0.1,
+  "pasos": 4
+ },
+ "central_lineal": {
+  "lr": 0.1,
+  "pasos": 4
+ },
+ "cellia": {
+  "lambda_pooling": 30000.0,
+  "periodos": "fijos",
+  "correccion": "pp",
+  "rango": 0,
+  "sinapsis_op": "mezcla"
+ }
+}

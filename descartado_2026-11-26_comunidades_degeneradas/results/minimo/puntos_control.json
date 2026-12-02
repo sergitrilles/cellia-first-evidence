@@ -1,0 +1,70 @@
+{
+ "CP1": {
+  "supera": true,
+  "variante": "proyeccion",
+  "mejora_celula": {
+   "0.25": 0.00026,
+   "0.5": 0.00041,
+   "0.75": 0.00048
+  },
+  "ic_inf": {
+   "0.25": 0.0002,
+   "0.5": 0.00032,
+   "0.75": 0.00038
+  },
+  "ic_sup": {
+   "0.25": 0.00033,
+   "0.5": 0.00052,
+   "0.75": 0.00058
+  },
+  "entrenables_empeoran": false,
+  "relevancia_practica": false,
+  "nota": "si no se supera, los dispositivos que solo infieren quedan servidos por réplica o por el servicio de inferencia y no aportan a la corrección"
+ },
+ "CP2": {
+  "supera": false,
+  "variante": "coifl_hdbscan",
+  "mejor_linea_base_no_iid": "fedavg",
+  "mejora_no_iid": -0.011642830560657735,
+  "ic_inf": -0.0193940227194467,
+  "ic_sup": -0.005037814448448497,
+  "veredicto_no_iid": "perjudica",
+  "mejor_linea_base_todas": "fedprox",
+  "mejora_todas": -0.004354433569532912,
+  "ic_inf_todas": -0.005533276624283096,
+  "ic_sup_todas": -0.0029266280302994493,
+  "bytes_relativos": 0.9958504388612843,
+  "nota": "si no se supera, los órganos vuelven a las comunidades estáticas con agregación por datos y se anota"
+ },
+ "CP3": {
+  "supera": false,
+  "mejora_vs_mediana": -9.0,
+  "mejora_vs_recortada": NaN,
+  "ic": [
+   {
+    "linea_base": "sistema_mediana",
+    "ic_inf": -26.0,
+    "ic_sup": -2.0
+   },
+   {
+    "linea_base": "sistema_recortada",
+    "ic_inf": NaN,
+    "ic_sup": NaN
+   }
+  ],
+  "aislamiento_falso": 0.02946968094491174,
+  "hay_danio_que_contener": false,
+  "celdas_afectadas": {
+   "con_inmune": 0.25,
+   "sin_inmune": 0.0,
+   "sistema_mediana": 0.025,
+   "sistema_recortada": 0.0,
+   "mediana": 0.05,
+   "media_recortada": 0.0,
+   "umbral_fijo": 1.0125,
+   "senal_error": 0.8
+  },
+  "auc_p3": 0.5567150635208712,
+  "nota": "si no se supera, el aislamiento se limita a desviar la inferencia y alertar, y los órganos conservan agregación robusta (contingencia de la memoria)"
+ }
+}

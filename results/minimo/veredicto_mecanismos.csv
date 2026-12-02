@@ -1,0 +1,8 @@
+mecanismo,ayuda_en,perjudica_en,frente_a_version_ingenua,recomendacion
+Tejido (sinapsis anatómicas),—,—,la ingenua es mejor,retirar del plan o replantear (sin efecto distinguible)
+Correcciones locales,exceso_cambio_10d (+3.4 %),"precision_mae24 (-1.5 %), precision_mae1 (-1.1 %)",no aplica,simplificar o replantear (ayuda en unos indicadores y perjudica en otros)
+Ponderación por persistencia,—,—,equivalentes,retirar del plan o replantear (sin efecto distinguible)
+Sinapsis funcionales,exceso_cambio_10d (+6.5 %),—,la completa es mejor,mantener
+Control inmunitario,danio_celda_fallo (+113.0 %),"precision_mae1 (-3.2 %), aislamiento_falso (-100.0 %)",la completa es mejor,simplificar o replantear (ayuda en unos indicadores y perjudica en otros)
+Órganos dinámicos (HDBSCAN / ST-DBSCAN),—,—,"ver «órganos → comunidades estáticas»: equivalentes, la ingenua es mejor, la versión completa es mejor",simplificar: comunidades estáticas (CP2 no superado)
+Aportación de dispositivos que solo infieren,—,—,no aplica,simplificar: CP1 se supera por un efecto distinguible de cero pero menor del 1 %; servirlos por réplica o inferencia delegada basta

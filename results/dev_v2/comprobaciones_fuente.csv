@@ -1,0 +1,9 @@
+comprobacion,resultado
+Intervalo nativo de Sensor.Community,"mediana 148 s (p10 147, p90 167); ≈584 lecturas/día"
+Estructura de ficheros,"un CSV (gzip) por sensor y día en /AAAA/AAAA-MM-DD/; separador ';'; columnas sensor_id;sensor_type;location;lat;lon;timestamp;+variables. También un zip mundial por tipo y mes, ordenado por tiempo"
+Nodo físico,el campo `location` es común al sensor de partículas (SDS011) y al de temperatura/humedad (DHT22/BME280) del mismo nodo: se usa como identificador de dispositivo
+Precisión de coordenadas,2019-01: 3 decimales; 2019-02: 3 decimales; 2019-03: 3 decimales; 2019-04: 3 decimales (3 decimales ≈ 70–110 m)
+Marca interior/exterior,"en el recorte, ficheros con sufijo _indoor el día 15 de cada mes: 0 de 57,970. En 2024-01-15: 836 de 23,555. La marca no existe en el archivo del periodo elegido: los interiores se etiquetan por comportamiento"
+Estaciones DWD 10 min en el recorte,"9: Kaisersbach-Cronhütte, Metzingen, Mühlacker, Renningen-Ihinger Hof, Sachsenheim, Stuttgart (Schnarrenberg), Stuttgart-Echterdingen, Großerlach-Mannenweiler, Notzingen"
+Red de clima urbano de DWD,"6 estaciones en Alemania (ninguna en la región), resolución horaria, solo directorio 'recent': no utilizable aquí"
+Calidad del aire UBA,11 estaciones en la región; medidas horarias en hora centroeuropea (se pasan a UTC)

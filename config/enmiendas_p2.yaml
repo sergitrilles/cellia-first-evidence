@@ -1,0 +1,58 @@
+# Enmiendas al protocolo congelado de la prueba 2
+enmiendas:
+  - id: 1
+    fecha: "2026-11-29"
+    antes_de_ver_resultados: true
+    motivo: >
+      Detalles operativos de la evaluación que el protocolo no fijaba:
+      (a) los sensores que aparecen después del periodo de entrenamiento no tienen «firma» temporal
+      (correlación de PM2,5 con al menos 200 h en el entrenamiento) para asignarlos a un órgano.
+      Dejarla vacía reproduciría el artefacto del órgano artificial (plan §14.1).
+      (b) la escala grados→km estaba fijada para la latitud de Stuttgart.
+    cambio: >
+      (a) Un nodo sin firma en el entrenamiento recibe la firma del nodo más cercano que la tiene
+      (busca_organos.prepara). (b) La escala lon→km usa la latitud mediana de la propia región, tanto en las
+      posiciones como en el IDW (busca_organos y busca_organos2).
+      Añadido: IDW de referencias con la potencia congelada (0,5) como línea base de H-A0, calculado con el mismo
+      criterio sin fuga que el IDW de entrada (excluye la estación evaluada y la de la fila).
+    afecta_a: [H-A0, H-A1, H-A2]
+  - id: 2
+    fecha: "2026-11-29"
+    antes_de_ver_resultados: false
+    motivo: >
+      Al revisar la evaluación del bloque A aparecieron pliegues (estaciones) con muy pocas filas de evaluación en el año evaluado.
+      DEBE127 tiene 2 filas en 2022: solo la hora de Nochevieja, con PM2,5 = 258 por los fuegos artificiales.
+      DEBE063 tiene 176 filas en 2024. DEBW241 y DEBW249 tienen 112–120 filas en 2025: empiezan a medir el 30–31 de diciembre.
+      Con el pliegue como unidad, un pliegue de 1–2 horas pesa igual que uno de 8 000 y domina la media, con errores de 6 a 200 µg/m³.
+      La regla de emparejamiento ya exigía 14 días de horas en común, pero sobre toda la ventana 2019–2025, no por año.
+    cambio: >
+      Un pliegue se evalúa en un año solo si tiene al menos 336 filas etiquetadas de evaluación ese año (14 días),
+      la misma cifra que la regla de emparejamiento. Como esta enmienda se decide DESPUÉS de ver los resultados,
+      el informe presenta las dos versiones (con y sin la regla). Los datos de Nochevieja NO se excluyen: son reales.
+    afecta_a: [bloque A, evaluación]
+  - id: 3
+    fecha: "2026-11-29"
+    antes_de_ver_resultados: true
+    motivo: >
+      En la evaluación del bloque C, la red de sensores con al menos un 80 % de cobertura en la ventana es menor que los
+      250 clientes fijados en la selección: la red se ha reducido entre 2019 y 2025. El muestreo sin reemplazo fallaba.
+    cambio: >
+      Se usan todos los sensores con al menos un 80 % de cobertura en la ventana de cada trabajo, hasta 250, elegidos con la semilla 3000.
+      Se informa del número de clientes de cada trabajo. Sin cambios en los modelos ni en las configuraciones.
+    afecta_a: [bloque C, evaluación]
+  - id: 4
+    fecha: "2026-11-29"
+    antes_de_ver_resultados: true
+    motivo: >
+      Detalles operativos de la prueba hacia atrás (§15) que el protocolo no fijaba.
+    cambio: >
+      (a) Conjuntos 2017–2021 construidos con la misma regla (construye_atras.py). Se entrena con 2019–2021 y se evalúa en 2017–2018
+      (CELLIA_VAL_ANTES). La «firma» de los órganos se calcula con 2019–2021.
+      (b) En Stuttgart, el PM2,5 diario de la EEA de 2017–2018 (4 estaciones) se inserta como serie pseudo-horaria: el valor del día civil CET
+      en sus 24 horas UTC. Así los sensores emparejados tienen filas. El error se mide a escala diaria: media de la predicción por sensor
+      y día con al menos 18 horas, frente al valor diario.
+      (c) En consecuencia, la variable IDW de esos años en Stuttgart se calcula con los valores diarios de las otras estaciones, que es lo único disponible.
+      Es una diferencia de distribución frente al entrenamiento horario, y se informará como limitación.
+      (d) En Berlín la prueba es horaria, con el PM2,5 real de UBA.
+      Se evalúan la ablación S0–S9 y el IDW de referencias (H-A0, H-A1, H-A2 hacia atrás).
+    afecta_a: [prueba hacia atrás]

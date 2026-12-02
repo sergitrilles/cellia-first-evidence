@@ -1,0 +1,31 @@
+- n: 1
+  fecha: '2026-11-26T10:02:21'
+  hash_anterior: b9e311995931d73b676898c3831d5abcfc412d68acb746e844f0d9b8445fe157
+  hash_nuevo: 67e14eac13e9ed8c9530eb52d4be988ecdf4ee2faf2d8da45fe7933e934bed75
+  cambio: 'tarea.principal: las entradas temporales pasan de «hora y día del año»
+    a «hora del día» (modelo.n_tiempo: 4 → 2)'
+  motivo: 'Detectado al depurar la cadena en la escala dev, antes de cualquier ejecución
+    de evaluación en la escala mínima: con un solo año de datos, las variables de
+    día del año no pueden aprenderse y el modelo base extrapola fuera del intervalo
+    visto (MAE a +24 h de más de 10 °C al cambiar de mes). Afecta por igual a todos
+    los métodos. En la misma depuración se ampliaron hacia arriba las tasas de aprendizaje
+    de la rejilla común de ajuste (bloque no registrado), porque con las iniciales
+    ningún método alcanzaba a la persistencia.'
+- n: 2
+  fecha: '2026-11-27T01:15:55'
+  hash_anterior: 67e14eac13e9ed8c9530eb52d4be988ecdf4ee2faf2d8da45fe7933e934bed75
+  hash_nuevo: 67e14eac13e9ed8c9530eb52d4be988ecdf4ee2faf2d8da45fe7933e934bed75
+  cambio: Versión 2 EXPLORATORIA (escala minimo_v2). No sustituye a la v1, que sigue
+    siendo el resultado confirmatorio.
+  motivo: 'Mejoras diseñadas DESPUÉS de ver los resultados de la v1 en la escala mínima,
+    por eso se evalúan con semillas y calendarios nuevos (base 2000, ajuste 177) y
+    toda selección sigue haciéndose en el periodo estable. Cambios: (a) defectos:
+    filtro de región por posición mediana; ajuste en dos etapas, porque la rejilla
+    de la v1 no cruzaba la tasa de aprendizaje con el parámetro propio y nunca probó
+    lr=2 con agregación diaria en los métodos jerárquicos (CelLIA heredaba ese ajuste);
+    hilos de las bibliotecas numéricas limitados en los trabajadores. (b) diseño:
+    corrección local por agrupamiento parcial explícito en lugar de SGD; aislamiento
+    solo con dos señales persistentes; delegación en el órgano; sinapsis con validación
+    del 30 %, sin margen y poda más lenta. Los cambios (b) son posteriores a ver los
+    resultados y pueden estar sesgados a favor de CelLIA: sus resultados se leen como
+    exploratorios.'

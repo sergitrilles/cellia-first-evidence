@@ -1,0 +1,2 @@
+[NbConvertApp] Converting notebook 06_organos_coifl.ipynb to notebook
+[NbConvertApp] Writing 58058 bytes to 06_organos_coifl.ipynb

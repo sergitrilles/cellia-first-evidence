@@ -1,0 +1,452 @@
+{
+ "i": 1,
+ "eventos": [
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    65
+   ],
+   "dia": 88
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    66
+   ],
+   "dia": 86
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    68
+   ],
+   "dia": 83
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    69
+   ],
+   "dia": 85
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    70
+   ],
+   "dia": 89
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    71
+   ],
+   "dia": 83
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    72
+   ],
+   "dia": 76
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    73
+   ],
+   "dia": 82
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    74
+   ],
+   "dia": 89
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    75
+   ],
+   "dia": 76
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    76
+   ],
+   "dia": 79
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    77
+   ],
+   "dia": 79
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    78
+   ],
+   "dia": 79
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    79
+   ],
+   "dia": 75
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    80
+   ],
+   "dia": 84
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    81
+   ],
+   "dia": 75
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    82
+   ],
+   "dia": 78
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    83
+   ],
+   "dia": 88
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    84
+   ],
+   "dia": 76
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    85
+   ],
+   "dia": 74
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    86
+   ],
+   "dia": 89
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    87
+   ],
+   "dia": 78
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    88
+   ],
+   "dia": 87
+  },
+  {
+   "tipo": "nacimiento",
+   "celdas": [
+    89
+   ],
+   "dia": 83
+  },
+  {
+   "tipo": "cambio",
+   "clase": "desplazamiento",
+   "celdas": [
+    25,
+    24,
+    26,
+    30
+   ],
+   "dia": 87,
+   "desplazamiento": 3.0,
+   "factor": 1.0,
+   "testigos_dias": [
+    88,
+    91,
+    93
+   ]
+  },
+  {
+   "tipo": "cambio",
+   "clase": "sesgo_diurno",
+   "celdas": [
+    46,
+    43,
+    36,
+    45
+   ],
+   "dia": 78,
+   "desplazamiento": -3.0,
+   "factor": 1.0,
+   "testigos_dias": [
+    79,
+    82,
+    83
+   ]
+  },
+  {
+   "tipo": "cambio",
+   "clase": "amplitud",
+   "celdas": [
+    53,
+    55,
+    52,
+    54
+   ],
+   "dia": 85,
+   "desplazamiento": 3.0,
+   "factor": 1.5,
+   "testigos_dias": [
+    89,
+    93,
+    94
+   ]
+  },
+  {
+   "tipo": "fallo",
+   "clase": "desplazamiento",
+   "celdas": [
+    37
+   ],
+   "dispositivos": [
+    51
+   ],
+   "dia": 88,
+   "dias": 14,
+   "magnitud": 1.0,
+   "testigos_dias": [
+    90,
+    92,
+    93
+   ]
+  },
+  {
+   "tipo": "fallo",
+   "clase": "deriva",
+   "celdas": [
+    3
+   ],
+   "dispositivos": [
+    45
+   ],
+   "dia": 85,
+   "dias": 14,
+   "magnitud": -2.0,
+   "testigos_dias": [
+    87,
+    90,
+    94
+   ]
+  },
+  {
+   "tipo": "fallo",
+   "clase": "atascado",
+   "celdas": [
+    44
+   ],
+   "dispositivos": [
+    116
+   ],
+   "dia": 89,
+   "dias": 14,
+   "magnitud": -4.0,
+   "testigos_dias": [
+    92,
+    93,
+    94
+   ]
+  },
+  {
+   "tipo": "fallo",
+   "clase": "huecos",
+   "celdas": [
+    61
+   ],
+   "dispositivos": [
+    102
+   ],
+   "dia": 87,
+   "dias": 14,
+   "magnitud": -8.0,
+   "testigos_dias": [
+    91,
+    92,
+    95
+   ]
+  },
+  {
+   "tipo": "fallo",
+   "clase": "desplazamiento",
+   "celdas": [
+    2
+   ],
+   "dispositivos": [
+    157
+   ],
+   "dia": 82,
+   "dias": 14,
+   "magnitud": -1.0,
+   "testigos_dias": [
+    86,
+    90,
+    91
+   ]
+  },
+  {
+   "tipo": "fallo",
+   "clase": "deriva",
+   "celdas": [
+    67
+   ],
+   "dispositivos": [
+    124
+   ],
+   "dia": 88,
+   "dias": 14,
+   "magnitud": -2.0,
+   "testigos_dias": [
+    95,
+    96,
+    97
+   ]
+  },
+  {
+   "tipo": "fallo",
+   "clase": "atascado",
+   "celdas": [
+    27
+   ],
+   "dispositivos": [
+    97
+   ],
+   "dia": 81,
+   "dias": 14,
+   "magnitud": -4.0,
+   "testigos_dias": [
+    86,
+    87,
+    89
+   ]
+  },
+  {
+   "tipo": "fallo",
+   "clase": "huecos",
+   "celdas": [
+    39
+   ],
+   "dispositivos": [
+    111
+   ],
+   "dia": 82,
+   "dias": 14,
+   "magnitud": 8.0,
+   "testigos_dias": [
+    87,
+    90,
+    91
+   ]
+  },
+  {
+   "tipo": "control_cambio_una_celda",
+   "clase": "desplazamiento",
+   "celdas": [
+    62
+   ],
+   "dia": 88,
+   "desplazamiento": 3.0,
+   "factor": 1.0,
+   "testigos_dias": [
+    89,
+    91,
+    92
+   ]
+  },
+  {
+   "tipo": "control_cambio_una_celda",
+   "clase": "desplazamiento",
+   "celdas": [
+    58
+   ],
+   "dia": 80,
+   "desplazamiento": -3.0,
+   "factor": 1.0,
+   "testigos_dias": [
+    82,
+    83,
+    84
+   ]
+  },
+  {
+   "tipo": "control_fallo_compartido",
+   "clase": "desplazamiento",
+   "celdas": [
+    19,
+    18,
+    16
+   ],
+   "dispositivos": [
+    46,
+    127,
+    71,
+    33
+   ],
+   "dia": 81,
+   "dias": 14,
+   "magnitud": -4.0,
+   "testigos_dias": [
+    87,
+    88,
+    90
+   ]
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    114
+   ],
+   "dia": 100
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    144
+   ],
+   "dia": 74
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    27
+   ],
+   "dia": 76
+  },
+  {
+   "tipo": "baja",
+   "dispositivos": [
+    47
+   ],
+   "dia": 81
+  }
+ ]
+}

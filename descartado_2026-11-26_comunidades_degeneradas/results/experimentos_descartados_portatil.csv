@@ -1,0 +1,8 @@
+fecha,escala,notebook,experimento,motivo
+2026-11-26T09:59:48,dev,5,premisa del tejido,"las correcciones de células vecinas no muestran autocorrelación espacial significativa en el periodo estable; se sigue midiendo, pero la premisa no se cumple"
+2026-11-26T10:12:51,dev,4,aportación de dispositivos que solo infieren (prototipos),CP1 no superado: el error de la célula no baja de forma significativa o el de los entrenables sube
+2026-11-26T10:29:14,dev,3,"corrección local (desplazamiento) frente a no corregir, periodo estable","no mejora al modelo comunitario: -0.03 % [-0.25, +0.19]; se mantiene la más pequeña como soporte del tejido y se vuelve a medir en las ablaciones"
+2026-11-26T10:47:48,dev,6,CoI-FL (coifl_hdbscan) frente a la mejor línea base (fedavg),"CP2 no superado: mejora +0.34 % [-0.31, +1.12] en células no IID"
+2026-11-26T11:01:34,dev,8,control inmunitario frente a agregación robusta,CP3 no superado
+2026-11-26T15:58:40,minimo,6,CoI-FL (coifl_hdbscan) frente a la mejor línea base (fedavg),"CP2 no superado: mejora -1.16 % [-1.94, -0.50] en células no IID"
+2026-11-26T17:16:44,minimo,08,control inmunitario frente a agregación robusta,"CP3 no superado: los fallos inyectados apenas elevan el error de las células sanas con ningún método, no hay propagación que contener"

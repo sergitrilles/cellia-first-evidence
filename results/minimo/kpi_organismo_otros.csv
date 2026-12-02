@@ -1,0 +1,5 @@
+indicador,valor,ic_inf,ic_sup,objetivo,cumple,nota
+aislamiento_falso,0.018040515230457313,0.016878229667033885,0.01919326327334294,0.05,True,fracción diaria de células sanas aisladas; IC sobre días
+comunicacion_por_dispositivo,0.9073622359393886,0.9037190536072547,0.9115122838635249,1.0,True,bytes por dispositivo y día relativos a FedAvg (mín–máx entre semillas)
+comunicacion_total_con_lateral,1.2294015290625242,1.2261827348693237,1.2320182701083426,1.0,False,"todo el tráfico (dispositivo, célula, órgano, lateral) por dispositivo y día, relativo a FedAvg"
+huella_kB,3.109375,0.77734375,3.109375,256.0,True,modelo 794 + corrección 2 parámetros; float32 (int8 en ic_inf); memoria real en MCU no evaluada

@@ -1,0 +1,37 @@
+panel,fila,serie,ciudad,dif,lo,hi,exploratorio,fuente
+a,vs. FedProx,Linear,stuttgart,-0.0525591316677275,-0.1392357167743501,0.0449239552021024,False,prueba2_evaluacion/A_fl/analisis_eval_flA.csv
+a,vs. FedProx,MLP,stuttgart,0.0427136194138299,-0.0426894592387335,0.1399290479364847,False,prueba2_evaluacion/A_fl/analisis_eval_flA.csv
+a,vs. FedProx,Linear,berlin,-0.0401397161185741,-0.1524132631719112,0.0695623334497213,False,prueba2_evaluacion/A_fl/analisis_eval_flA.csv
+a,vs. FedProx,MLP,berlin,-0.0357927680015564,-0.1614529175062974,0.099218144143621,False,prueba2_evaluacion/A_fl/analisis_eval_flA.csv
+a,vs. FedAvg,Linear,stuttgart,-0.0593491395314534,-0.1447086050396873,0.031886168888637,False,prueba2_evaluacion/A_fl/analisis_eval_flA.csv
+a,vs. FedAvg,MLP,stuttgart,-0.0012059154964629,-0.0682297046695437,0.056780630917776,False,prueba2_evaluacion/A_fl/analisis_eval_flA.csv
+a,vs. FedAvg,Linear,berlin,-0.0479242267707983,-0.1674997429052988,0.0674706017598507,False,prueba2_evaluacion/A_fl/analisis_eval_flA.csv
+a,vs. FedAvg,MLP,berlin,-0.340328832467397,-0.5769051985194285,-0.1486407055829963,False,prueba2_evaluacion/A_fl/analisis_eval_flA.csv
+a,vs. hierarchical FL,Linear,stuttgart,-0.1285919688996814,-0.1903530197484151,-0.0557347375722158,False,prueba2_evaluacion/A_fl/analisis_eval_flA.csv
+a,vs. hierarchical FL,MLP,stuttgart,-0.0195474227269491,-0.1170137609754291,0.0741667520432245,False,prueba2_evaluacion/A_fl/analisis_eval_flA.csv
+a,vs. hierarchical FL,Linear,berlin,-0.0018818229436874,-0.1247657077386975,0.1094089465215802,False,prueba2_evaluacion/A_fl/analisis_eval_flA.csv
+a,vs. hierarchical FL,MLP,berlin,-0.2341396585106849,-0.454094142653048,-0.0534467507153753,False,prueba2_evaluacion/A_fl/analisis_eval_flA.csv
+a,With vs. without synapses*,Linear,stuttgart,-0.163784696942284,-0.3726661002352124,0.0649624779110863,True,prueba2_exploratorio/sinapsis/analisis_sinapsis.csv
+a,With vs. without synapses*,MLP,stuttgart,-0.2235608498255411,-0.4425960608891078,0.0274332875297184,True,prueba2_exploratorio/sinapsis/analisis_sinapsis.csv
+a,With vs. without synapses*,Linear,berlin,-0.2065777753790219,-0.5534197650539379,0.0749185809244712,True,prueba2_exploratorio/sinapsis/analisis_sinapsis.csv
+a,With vs. without synapses*,MLP,berlin,-0.1459998786449432,-0.4852017660935719,0.135686970812579,True,prueba2_exploratorio/sinapsis/analisis_sinapsis.csv
+b,Cell context vs. sensor alone,único,stuttgart,-0.0989979975622028,-0.1908196208216185,-0.0077494436603595,False,prueba2_evaluacion/A/analisis_eval_A_min336.csv
+b,Cell context vs. sensor alone,único,berlin,-0.015634570877192,-0.0777113600116696,0.0572184012024262,False,prueba2_evaluacion/A/analisis_eval_A_min336.csv
+b,Organ vs. region as context,único,stuttgart,0.0167468469449239,-0.0226498615559408,0.0518880155991204,False,prueba2_evaluacion/A/analisis_eval_A_min336.csv
+b,Organ vs. region as context,único,berlin,0.0265118585702134,0.0063578234276908,0.0468746435115953,False,prueba2_evaluacion/A/analisis_eval_A_min336.csv
+c,Latent cell vs. kriging,H3 res. 8,stuttgart,-0.0295314791740155,-0.0488510181689087,-0.0107511243655108,False,prueba2_evaluacion/R/analisis_eval_R.csv
+c,Latent cell vs. kriging,H3 res. 9,stuttgart,-0.007430267897812,-0.0224653861384738,0.007706024230936,False,prueba2_evaluacion/R/analisis_eval_R.csv
+c,Latent cell vs. kriging,H3 res. 8,berlin,-0.0289957977154038,-0.0558977280997417,-0.002802310232073,False,prueba2_evaluacion/R/analisis_eval_R.csv
+c,Latent cell vs. kriging,H3 res. 9,berlin,-0.0510208393455645,-0.0764253062905248,-0.0275272845504207,False,prueba2_evaluacion/R/analisis_eval_R.csv
+c,Latent cell vs. IDW,H3 res. 8,stuttgart,0.0216405980387067,0.001042984772247,0.043831283793795,False,prueba2_evaluacion/R/analisis_eval_R.csv
+c,Latent cell vs. IDW,H3 res. 9,stuttgart,0.0140155873384913,0.0013587617151098,0.0275443224729411,False,prueba2_evaluacion/R/analisis_eval_R.csv
+c,Latent cell vs. IDW,H3 res. 8,berlin,-0.0124476907382445,-0.0315600529892471,0.0074271573986597,False,prueba2_evaluacion/R/analisis_eval_R.csv
+c,Latent cell vs. IDW,H3 res. 9,berlin,-0.0195689574291036,-0.0369679899166696,-0.0040065541711753,False,prueba2_evaluacion/R/analisis_eval_R.csv
+c,With vs. without organ,H3 res. 8,stuttgart,-0.0019516740359512,-0.0065252682267158,0.0023623706225086,False,prueba2_evaluacion/R/analisis_eval_R.csv
+c,With vs. without organ,H3 res. 9,stuttgart,0.0038211646716336,-0.0024922472097583,0.0104138089419418,False,prueba2_evaluacion/R/analisis_eval_R.csv
+c,With vs. without organ,H3 res. 8,berlin,-0.0054500659532619,-0.0143453115766698,0.0017794373134771,False,prueba2_evaluacion/R/analisis_eval_R.csv
+c,With vs. without organ,H3 res. 9,berlin,-0.0019407905296448,-0.0069292445043358,0.0028678406867275,False,prueba2_evaluacion/R/analisis_eval_R.csv
+d,vs. own-history z-score*,único,stuttgart,-0.0057920648711265,-0.0152944553152435,0.003247462144842,True,prueba2_exploratorio/B/analisis_B_porevento.csv
+d,vs. own-history z-score*,único,berlin,0.2904094827586206,0.2404724446482701,0.3396446768197704,True,prueba2_exploratorio/B/analisis_B_porevento.csv
+d,vs. CUSUM*,único,stuttgart,0.031856356791196,0.0206474573289562,0.0432857287407786,True,prueba2_exploratorio/B/analisis_B_porevento.csv
+d,vs. CUSUM*,único,berlin,0.2882543103448275,0.2394786211108121,0.3383197332369749,True,prueba2_exploratorio/B/analisis_B_porevento.csv

@@ -1,0 +1,4 @@
+ruta,peticiones_por_ejecucion,mae_servido,mae_sin_delegar,mae_alternativa_organo,atendidas
+infaas_organo,23154.5,1.9284256617563267,2.0943535479326663,,1.0
+local_nodo_caido,1299.8,1.9490948853299772,,1.9038245764158748,1.0
+replica_borde,51249.7,5.1245557056191995,2.0045424125740134,,1.0

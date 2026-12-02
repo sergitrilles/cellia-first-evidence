@@ -1,0 +1,2 @@
+[NbConvertApp] Converting notebook 07_sinapsis_funcionales.ipynb to notebook
+[NbConvertApp] Writing 117225 bytes to 07_sinapsis_funcionales.ipynb

@@ -1,0 +1,41 @@
+linea_base,indicador,cellia,base,efecto,ic_inf,ic_sup,mejora_cellia,lectura
+fedavg,arranque_semana,2.9566985617585395,3.0025952428029177,,,,,equivalentes
+fedavg,recuperacion_dias_gemela,8.833333333333334,5.833333333333333,,,,,equivalentes
+fedavg,precision_mae24,2.806394508228463,2.803046455605961,,,,,equivalentes
+fedavg,bytes_disp_dia,2010.2941711823937,1952.0973988317596,,,,,equivalentes
+fedavg,bytes_total_disp_dia,4955.270543695262,1952.0973988317596,,,,,equivalentes
+coi_estatica,arranque_semana,2.9566985617585395,2.970976436297141,,,,,equivalentes
+coi_estatica,recuperacion_dias_gemela,8.833333333333334,9.5,,,,,equivalentes
+coi_estatica,precision_mae24,2.806394508228463,2.811234257628137,,,,,equivalentes
+coi_estatica,bytes_disp_dia,2010.2941711823937,1952.0973988317596,,,,,equivalentes
+coi_estatica,bytes_total_disp_dia,4955.270543695262,1952.0973988317596,,,,,equivalentes
+hier_estatica,arranque_semana,2.9566985617585395,2.9701192929454954,,,,,equivalentes
+hier_estatica,recuperacion_dias_gemela,8.833333333333334,9.5,,,,,equivalentes
+hier_estatica,precision_mae24,2.806394508228463,2.8128455507993033,,,,,equivalentes
+hier_estatica,bytes_disp_dia,2010.2941711823937,1952.0973988317596,,,,,equivalentes
+hier_estatica,bytes_total_disp_dia,4955.270543695262,5057.549676365346,,,,,equivalentes
+"ditto (personalizado, +794 parámetros por dispositivo)",arranque_semana,2.9566985617585395,3.185352232397391,,,,,equivalentes
+"ditto (personalizado, +794 parámetros por dispositivo)",recuperacion_dias_gemela,8.833333333333334,10.0,,,,,equivalentes
+"ditto (personalizado, +794 parámetros por dispositivo)",precision_mae24,2.806394508228463,2.842932553083253,,,,,equivalentes
+"ditto (personalizado, +794 parámetros por dispositivo)",bytes_disp_dia,2010.2941711823937,1952.0973988317596,,,,,equivalentes
+"ditto (personalizado, +794 parámetros por dispositivo)",bytes_total_disp_dia,4955.270543695262,1952.0973988317596,,,,,equivalentes
+fedavg con los bytes totales de CelLIA,arranque_semana,2.9566985617585395,2.9318229093352923,,,,,equivalentes
+fedavg con los bytes totales de CelLIA,recuperacion_dias_gemela,8.833333333333334,10.0,,,,,equivalentes
+fedavg con los bytes totales de CelLIA,precision_mae24,2.806394508228463,2.8029228193456515,,,,,equivalentes
+fedavg con los bytes totales de CelLIA,bytes_disp_dia,2010.2941711823937,4874.621359664199,,,,,equivalentes
+fedavg con los bytes totales de CelLIA,bytes_total_disp_dia,4955.270543695262,4874.621359664199,,,,,equivalentes
+comunidades estáticas con los bytes totales de CelLIA,arranque_semana,2.9566985617585395,2.9925530007442784,,,,,equivalentes
+comunidades estáticas con los bytes totales de CelLIA,recuperacion_dias_gemela,8.833333333333334,10.0,,,,,equivalentes
+comunidades estáticas con los bytes totales de CelLIA,precision_mae24,2.806394508228463,2.8159517749922345,,,,,equivalentes
+comunidades estáticas con los bytes totales de CelLIA,bytes_disp_dia,2010.2941711823937,4874.621359664199,,,,,equivalentes
+comunidades estáticas con los bytes totales de CelLIA,bytes_total_disp_dia,4955.270543695262,4874.621359664199,,,,,equivalentes
+fedavg con el doble de pasos locales,arranque_semana,2.9566985617585395,2.876233977480249,,,,,equivalentes
+fedavg con el doble de pasos locales,recuperacion_dias_gemela,8.833333333333334,8.666666666666668,,,,,equivalentes
+fedavg con el doble de pasos locales,precision_mae24,2.806394508228463,2.855578718176271,,,,,equivalentes
+fedavg con el doble de pasos locales,bytes_disp_dia,2010.2941711823937,1952.0973988317596,,,,,equivalentes
+fedavg con el doble de pasos locales,bytes_total_disp_dia,4955.270543695262,1952.0973988317596,,,,,equivalentes
+comunidades estáticas con el doble de pasos,arranque_semana,2.9566985617585395,2.9731708770820635,,,,,equivalentes
+comunidades estáticas con el doble de pasos,recuperacion_dias_gemela,8.833333333333334,9.333333333333332,,,,,equivalentes
+comunidades estáticas con el doble de pasos,precision_mae24,2.806394508228463,2.868083502607343,,,,,equivalentes
+comunidades estáticas con el doble de pasos,bytes_disp_dia,2010.2941711823937,1952.0973988317596,,,,,equivalentes
+comunidades estáticas con el doble de pasos,bytes_total_disp_dia,4955.270543695262,1952.0973988317596,,,,,equivalentes

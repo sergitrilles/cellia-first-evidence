@@ -1,0 +1,2 @@
+[NbConvertApp] Converting notebook 12_comparacion_v1_v2.ipynb to notebook
+[NbConvertApp] Writing 39571 bytes to 12_comparacion_v1_v2.ipynb

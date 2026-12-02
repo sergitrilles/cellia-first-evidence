@@ -1,0 +1,61 @@
+sustitucion,indicador,completo,ingenua,efecto,ic_inf,ic_sup,rel,lectura
+tejido → solo distancia,arranque_semana,3.0211786811887054,2.9838914619236676,,,,,equivalentes
+tejido → solo distancia,arranque_dia1,2.870707194010417,2.814453125,,,,,equivalentes
+tejido → solo distancia,recuperacion_dias,0.0,0.0,,,,,equivalentes
+tejido → solo distancia,recuperacion_dias_gemela,8.333333333333334,6.666666666666667,,,,,equivalentes
+tejido → solo distancia,exceso_cambio_10d,0.09522775743417324,0.08986935324291578,,,,,equivalentes
+tejido → solo distancia,precision_mae24,2.8523952072370165,2.843313684264955,,,,,equivalentes
+tejido → solo distancia,precision_mae1,0.949259305572896,0.9514753746767262,,,,,equivalentes
+tejido → solo distancia,bytes_disp_dia,1901.1354054865744,1895.9632157529811,,,,,equivalentes
+tejido → solo distancia,bytes_total_disp_dia,4655.2156014614875,4650.305249708942,,,,,equivalentes
+tejido → solo distancia,celdas_afectadas,0.6875,1.3125,,,,,equivalentes
+tejido → solo distancia,danio_celda_fallo,0.3827138996810364,0.394115091227799,,,,,equivalentes
+tejido → solo distancia,aislamiento_falso,0.012627048026772763,0.012627048026772763,,,,,equivalentes
+sinapsis → enlaces fijos,arranque_semana,3.0211786811887054,2.9690346660891604,,,,,equivalentes
+sinapsis → enlaces fijos,arranque_dia1,2.870707194010417,2.8252639770507812,,,,,equivalentes
+sinapsis → enlaces fijos,recuperacion_dias,0.0,0.0,,,,,equivalentes
+sinapsis → enlaces fijos,recuperacion_dias_gemela,8.333333333333334,4.833333333333333,,,,,equivalentes
+sinapsis → enlaces fijos,exceso_cambio_10d,0.09522775743417324,0.10856680080832162,,,,,equivalentes
+sinapsis → enlaces fijos,precision_mae24,2.8523952072370165,2.8421258051159413,,,,,equivalentes
+sinapsis → enlaces fijos,precision_mae1,0.949259305572896,0.9310482280186695,,,,,equivalentes
+sinapsis → enlaces fijos,bytes_disp_dia,1901.1354054865744,2005.8544846902837,,,,,equivalentes
+sinapsis → enlaces fijos,bytes_total_disp_dia,4655.2156014614875,4774.434732687758,,,,,equivalentes
+sinapsis → enlaces fijos,celdas_afectadas,0.6875,1.5,,,,,equivalentes
+sinapsis → enlaces fijos,danio_celda_fallo,0.3827138996810364,0.364274125133487,,,,,equivalentes
+sinapsis → enlaces fijos,aislamiento_falso,0.012627048026772763,0.012627048026772763,,,,,equivalentes
+inmune → umbral fijo,arranque_semana,3.0211786811887054,2.992306147290283,,,,,equivalentes
+inmune → umbral fijo,arranque_dia1,2.870707194010417,2.881459554036458,,,,,equivalentes
+inmune → umbral fijo,recuperacion_dias,0.0,0.0,,,,,equivalentes
+inmune → umbral fijo,recuperacion_dias_gemela,8.333333333333334,8.166666666666666,,,,,equivalentes
+inmune → umbral fijo,exceso_cambio_10d,0.09522775743417324,0.11381151827864613,,,,,equivalentes
+inmune → umbral fijo,precision_mae24,2.8523952072370165,2.8717604187197487,,,,,equivalentes
+inmune → umbral fijo,precision_mae1,0.949259305572896,0.9430544853277232,,,,,equivalentes
+inmune → umbral fijo,bytes_disp_dia,1901.1354054865744,2016.040905852432,,,,,equivalentes
+inmune → umbral fijo,bytes_total_disp_dia,4655.2156014614875,4658.857067747647,,,,,equivalentes
+inmune → umbral fijo,celdas_afectadas,0.6875,1.375,,,,,equivalentes
+inmune → umbral fijo,danio_celda_fallo,0.3827138996810364,0.35513018052354983,,,,,equivalentes
+inmune → umbral fijo,aislamiento_falso,0.012627048026772763,0.03193236471861155,,,,,equivalentes
+órganos → comunidades estáticas,arranque_semana,3.0211786811887054,3.022563302833686,,,,,equivalentes
+órganos → comunidades estáticas,arranque_dia1,2.870707194010417,2.8915150960286455,,,,,equivalentes
+órganos → comunidades estáticas,recuperacion_dias,0.0,0.0,,,,,equivalentes
+órganos → comunidades estáticas,recuperacion_dias_gemela,8.333333333333334,10.0,,,,,equivalentes
+órganos → comunidades estáticas,exceso_cambio_10d,0.09522775743417324,0.08664730413581026,,,,,equivalentes
+órganos → comunidades estáticas,precision_mae24,2.8523952072370165,2.8398152939795756,,,,,equivalentes
+órganos → comunidades estáticas,precision_mae1,0.949259305572896,0.9418680975178388,,,,,equivalentes
+órganos → comunidades estáticas,bytes_disp_dia,1901.1354054865744,1886.2643885129296,,,,,equivalentes
+órganos → comunidades estáticas,bytes_total_disp_dia,4655.2156014614875,4639.238489723366,,,,,equivalentes
+órganos → comunidades estáticas,celdas_afectadas,0.6875,0.75,,,,,equivalentes
+órganos → comunidades estáticas,danio_celda_fallo,0.3827138996810364,0.38417259600522713,,,,,equivalentes
+órganos → comunidades estáticas,aislamiento_falso,0.012627048026772763,0.012627048026772763,,,,,equivalentes
+persistencia → solo nº de datos,arranque_semana,3.0211786811887054,3.0189050766276297,,,,,equivalentes
+persistencia → solo nº de datos,arranque_dia1,2.870707194010417,2.8084360758463545,,,,,equivalentes
+persistencia → solo nº de datos,recuperacion_dias,0.0,0.0,,,,,equivalentes
+persistencia → solo nº de datos,recuperacion_dias_gemela,8.333333333333334,6.833333333333333,,,,,equivalentes
+persistencia → solo nº de datos,exceso_cambio_10d,0.09522775743417324,0.09782361904332257,,,,,equivalentes
+persistencia → solo nº de datos,precision_mae24,2.8523952072370165,2.8598072994217567,,,,,equivalentes
+persistencia → solo nº de datos,precision_mae1,0.949259305572896,0.9397463814893016,,,,,equivalentes
+persistencia → solo nº de datos,bytes_disp_dia,1901.1354054865744,1897.5329772352413,,,,,equivalentes
+persistencia → solo nº de datos,bytes_total_disp_dia,4655.2156014614875,4651.034787151247,,,,,equivalentes
+persistencia → solo nº de datos,celdas_afectadas,0.6875,1.5,,,,,equivalentes
+persistencia → solo nº de datos,danio_celda_fallo,0.3827138996810364,0.406505491407655,,,,,equivalentes
+persistencia → solo nº de datos,aislamiento_falso,0.012627048026772763,0.012627048026772763,,,,,equivalentes

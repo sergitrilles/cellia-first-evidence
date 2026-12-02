@@ -1,0 +1,4 @@
+prediccion,evidencia,se_cumple
+P1 · la ganancia del tejido crece con la autocorrelación espacial,"Spearman ganancia~coherencia de las vecinas: ρ = -0.16 [-0.56, 0.23] (n = 24 células reservadas); corrección predicha por las vecinas frente a la aprendida: ρ = 0.04 [-0.29, 0.37]; tejido frente a placebo (día 1): +3.4 % [-0.0, +7.4]",no demostrada
+P2 · la ganancia es máxima con pocos datos y tiende a cero con muchos,"Spearman ganancia media~días desde el nacimiento: ρ = -0.18 [-0.58, 0.24]; ganancia~nº de dispositivos de la célula: ρ = -0.17 [-0.59, 0.34]",no demostrada
+P3 · un fallo rompe el patrón espacial; un cambio real lo desplaza de forma coherente,"AUC del I de Moran local (cambio > fallo): 0.42 [0.23, 0.63]; I medio: fallo 0.77, cambio 0.03 (12 fallos, 24 células con cambio)",no demostrada

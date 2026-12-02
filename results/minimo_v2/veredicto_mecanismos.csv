@@ -1,0 +1,8 @@
+mecanismo,ayuda_en,perjudica_en,frente_a_version_ingenua,recomendacion
+Tejido (sinapsis anatómicas),—,"arranque_semana (-1.2 %), recuperacion_dias (-20.0 %)",la completa es mejor,retirar o replantear (perjudica)
+Correcciones locales,—,—,no aplica,retirar del plan o replantear (sin efecto distinguible)
+Ponderación por persistencia,—,recuperacion_dias_gemela (-20.5 %),la ingenua es mejor,retirar o replantear (perjudica)
+Sinapsis funcionales,—,"recuperacion_dias_gemela (-37.3 %), celdas_afectadas (-20.8 %)",la completa es mejor,retirar o replantear (perjudica)
+Control inmunitario,exceso_cambio_10d (+9.6 %),aislamiento_falso (-100.0 %),la completa es mejor,simplificar o replantear (ayuda en unos indicadores y perjudica en otros)
+Órganos dinámicos (HDBSCAN / ST-DBSCAN),—,—,"ver «órganos → comunidades estáticas»: equivalentes, la ingenua es mejor, la versión completa es mejor",simplificar: comunidades estáticas (CP2 no superado)
+Aportación de dispositivos que solo infieren,—,—,no aplica,retirar la aportación; servirlos por réplica o inferencia delegada (CP1 no superado)

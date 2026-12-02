@@ -1,0 +1,421 @@
+organo,conj,modelo,pliegue,mae
+kmeans_firma_k16,S1 sensor+IDW,hgb,UBA-DEBW013,1.8447655970430687
+kmeans_firma_k16,S1 sensor+IDW,hgb,UBA-DEBW024,1.5143647347527538
+kmeans_firma_k16,S1 sensor+IDW,hgb,UBA-DEBW042,1.6554673908210575
+kmeans_firma_k16,S1 sensor+IDW,hgb,UBA-DEBW107,1.695061225556857
+kmeans_firma_k16,S1 sensor+IDW,hgb,UBA-DEBW112,1.8217544343383123
+kmeans_firma_k16,S1 sensor+IDW,hgb,UBA-DEBW136,2.259376924575695
+kmeans_firma_k16,S1 sensor+IDW,hgb,centro,1.7130118651683979
+kmeans_firma_k16,S1 sensor+IDW,et,UBA-DEBW013,1.884237020356862
+kmeans_firma_k16,S1 sensor+IDW,et,UBA-DEBW024,1.5389992286785208
+kmeans_firma_k16,S1 sensor+IDW,et,UBA-DEBW042,1.751608276816159
+kmeans_firma_k16,S1 sensor+IDW,et,UBA-DEBW107,1.7407389318368445
+kmeans_firma_k16,S1 sensor+IDW,et,UBA-DEBW112,1.8256500231107673
+kmeans_firma_k16,S1 sensor+IDW,et,UBA-DEBW136,2.3087325911404077
+kmeans_firma_k16,S1 sensor+IDW,et,centro,1.798546774158185
+kmeans_firma_k16,S2 +región,hgb,UBA-DEBW013,1.8273720642995606
+kmeans_firma_k16,S2 +región,hgb,UBA-DEBW024,1.4907257491181434
+kmeans_firma_k16,S2 +región,hgb,UBA-DEBW042,1.6457657124065892
+kmeans_firma_k16,S2 +región,hgb,UBA-DEBW107,1.580210210238279
+kmeans_firma_k16,S2 +región,hgb,UBA-DEBW112,1.7949555414021532
+kmeans_firma_k16,S2 +región,hgb,UBA-DEBW136,2.217676781671989
+kmeans_firma_k16,S2 +región,hgb,centro,1.7197750790191406
+kmeans_firma_k16,S2 +región,et,UBA-DEBW013,1.814075845768719
+kmeans_firma_k16,S2 +región,et,UBA-DEBW024,1.485349509520033
+kmeans_firma_k16,S2 +región,et,UBA-DEBW042,1.7311517868111608
+kmeans_firma_k16,S2 +región,et,UBA-DEBW107,1.822882411198799
+kmeans_firma_k16,S2 +región,et,UBA-DEBW112,1.9185159299919685
+kmeans_firma_k16,S2 +región,et,UBA-DEBW136,2.2922089554278053
+kmeans_firma_k16,S2 +región,et,centro,1.7219132436633704
+kmeans_firma_k16,S3 +vecinos,hgb,UBA-DEBW013,1.9050397703791138
+kmeans_firma_k16,S3 +vecinos,hgb,UBA-DEBW024,1.3989106145987171
+kmeans_firma_k16,S3 +vecinos,hgb,UBA-DEBW042,1.6048333640075874
+kmeans_firma_k16,S3 +vecinos,hgb,UBA-DEBW107,1.4595074497830625
+kmeans_firma_k16,S3 +vecinos,hgb,UBA-DEBW112,1.6452925818873394
+kmeans_firma_k16,S3 +vecinos,hgb,UBA-DEBW136,2.183661784493783
+kmeans_firma_k16,S3 +vecinos,hgb,centro,1.7379050553140591
+kmeans_firma_k16,S3 +vecinos,et,UBA-DEBW013,1.9544578156894987
+kmeans_firma_k16,S3 +vecinos,et,UBA-DEBW024,1.4240566185810224
+kmeans_firma_k16,S3 +vecinos,et,UBA-DEBW042,1.7160308452257067
+kmeans_firma_k16,S3 +vecinos,et,UBA-DEBW107,1.6468622205907077
+kmeans_firma_k16,S3 +vecinos,et,UBA-DEBW112,1.6816720986632527
+kmeans_firma_k16,S3 +vecinos,et,UBA-DEBW136,2.222697799848569
+kmeans_firma_k16,S3 +vecinos,et,centro,1.7716347250874749
+kmeans_firma_k16,S4 +órgano,hgb,UBA-DEBW013,1.780446229625816
+kmeans_firma_k16,S4 +órgano,hgb,UBA-DEBW024,1.4869859373514802
+kmeans_firma_k16,S4 +órgano,hgb,UBA-DEBW042,1.6804787686149658
+kmeans_firma_k16,S4 +órgano,hgb,UBA-DEBW107,1.6038583360238452
+kmeans_firma_k16,S4 +órgano,hgb,UBA-DEBW112,1.7346216599328552
+kmeans_firma_k16,S4 +órgano,hgb,UBA-DEBW136,2.236813981053112
+kmeans_firma_k16,S4 +órgano,hgb,centro,1.711948354173688
+kmeans_firma_k16,S4 +órgano,et,UBA-DEBW013,1.8713169960212708
+kmeans_firma_k16,S4 +órgano,et,UBA-DEBW024,1.544957593639317
+kmeans_firma_k16,S4 +órgano,et,UBA-DEBW042,1.7339386541425292
+kmeans_firma_k16,S4 +órgano,et,UBA-DEBW107,1.7321700665111621
+kmeans_firma_k16,S4 +órgano,et,UBA-DEBW112,1.8096804219071723
+kmeans_firma_k16,S4 +órgano,et,UBA-DEBW136,2.2912270533340418
+kmeans_firma_k16,S4 +órgano,et,centro,1.7477691818023737
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,UBA-DEBW013,1.8356738960003254
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,UBA-DEBW024,1.3876125650782787
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,UBA-DEBW042,1.5323653726824116
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,UBA-DEBW107,1.3546540176614421
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,UBA-DEBW112,1.5288141173633958
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,UBA-DEBW136,2.169222444177856
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,centro,1.7287813325106454
+kmeans_firma_k16,S5 +vecinos+órgano,et,UBA-DEBW013,1.8930305419967415
+kmeans_firma_k16,S5 +vecinos+órgano,et,UBA-DEBW024,1.4277031779746314
+kmeans_firma_k16,S5 +vecinos+órgano,et,UBA-DEBW042,1.6675922913749783
+kmeans_firma_k16,S5 +vecinos+órgano,et,UBA-DEBW107,1.524024323149431
+kmeans_firma_k16,S5 +vecinos+órgano,et,UBA-DEBW112,1.5670038186369364
+kmeans_firma_k16,S5 +vecinos+órgano,et,UBA-DEBW136,2.211962526645407
+kmeans_firma_k16,S5 +vecinos+órgano,et,centro,1.721383913853274
+kmeans_firma_k16,S6 +vecinos+región,hgb,UBA-DEBW013,1.8927145646968093
+kmeans_firma_k16,S6 +vecinos+región,hgb,UBA-DEBW024,1.3160185728186315
+kmeans_firma_k16,S6 +vecinos+región,hgb,UBA-DEBW042,1.5498770317945172
+kmeans_firma_k16,S6 +vecinos+región,hgb,UBA-DEBW107,1.3611990090783448
+kmeans_firma_k16,S6 +vecinos+región,hgb,UBA-DEBW112,1.5808446276652566
+kmeans_firma_k16,S6 +vecinos+región,hgb,UBA-DEBW136,2.1124018631924617
+kmeans_firma_k16,S6 +vecinos+región,hgb,centro,1.734329795246027
+kmeans_firma_k16,S6 +vecinos+región,et,UBA-DEBW013,1.8887824466494252
+kmeans_firma_k16,S6 +vecinos+región,et,UBA-DEBW024,1.3448248956861193
+kmeans_firma_k16,S6 +vecinos+región,et,UBA-DEBW042,1.665061065036062
+kmeans_firma_k16,S6 +vecinos+región,et,UBA-DEBW107,1.5588612742380672
+kmeans_firma_k16,S6 +vecinos+región,et,UBA-DEBW112,1.6266008382961668
+kmeans_firma_k16,S6 +vecinos+región,et,UBA-DEBW136,2.18244792869833
+kmeans_firma_k16,S6 +vecinos+región,et,centro,1.723830031351765
+kmeans_firma_k16,S7 +vecinos+celda,hgb,UBA-DEBW013,1.9027818117792916
+kmeans_firma_k16,S7 +vecinos+celda,hgb,UBA-DEBW024,1.4166214053490593
+kmeans_firma_k16,S7 +vecinos+celda,hgb,UBA-DEBW042,1.6074022097242342
+kmeans_firma_k16,S7 +vecinos+celda,hgb,UBA-DEBW107,1.4524745323736215
+kmeans_firma_k16,S7 +vecinos+celda,hgb,UBA-DEBW112,1.701695395542549
+kmeans_firma_k16,S7 +vecinos+celda,hgb,UBA-DEBW136,2.1909931756481047
+kmeans_firma_k16,S7 +vecinos+celda,hgb,centro,1.7257588262784904
+kmeans_firma_k16,S7 +vecinos+celda,et,UBA-DEBW013,1.9658785940139498
+kmeans_firma_k16,S7 +vecinos+celda,et,UBA-DEBW024,1.4229764229538175
+kmeans_firma_k16,S7 +vecinos+celda,et,UBA-DEBW042,1.7096927027804263
+kmeans_firma_k16,S7 +vecinos+celda,et,UBA-DEBW107,1.6237334001194703
+kmeans_firma_k16,S7 +vecinos+celda,et,UBA-DEBW112,1.707267762183414
+kmeans_firma_k16,S7 +vecinos+celda,et,UBA-DEBW136,2.2193246715872488
+kmeans_firma_k16,S7 +vecinos+celda,et,centro,1.769309395670935
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEBW013,1.8273807122380779
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEBW024,1.3813166745389582
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEBW042,1.504757533208992
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEBW107,1.2923134962902476
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEBW112,1.52366881627945
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEBW136,2.2168383666964786
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,centro,1.7150807649678865
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,UBA-DEBW013,1.9094606368303102
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,UBA-DEBW024,1.4332716986569911
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,UBA-DEBW042,1.6687044546513694
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,UBA-DEBW107,1.4905846496593926
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,UBA-DEBW112,1.5747756327613527
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,UBA-DEBW136,2.213671524788698
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,centro,1.7142873216350505
+kmeans_firma_k16,S9 +celda,hgb,UBA-DEBW013,1.8491188303954216
+kmeans_firma_k16,S9 +celda,hgb,UBA-DEBW024,1.4259135347676744
+kmeans_firma_k16,S9 +celda,hgb,UBA-DEBW042,1.5774549994391005
+kmeans_firma_k16,S9 +celda,hgb,UBA-DEBW107,1.4184566446678395
+kmeans_firma_k16,S9 +celda,hgb,UBA-DEBW112,1.7195346319734803
+kmeans_firma_k16,S9 +celda,hgb,UBA-DEBW136,2.157098898697225
+kmeans_firma_k16,S9 +celda,hgb,centro,1.6786999663898226
+kmeans_firma_k16,S9 +celda,et,UBA-DEBW013,1.8692987026976213
+kmeans_firma_k16,S9 +celda,et,UBA-DEBW024,1.4354272655735596
+kmeans_firma_k16,S9 +celda,et,UBA-DEBW042,1.6703854661162438
+kmeans_firma_k16,S9 +celda,et,UBA-DEBW107,1.57130129838859
+kmeans_firma_k16,S9 +celda,et,UBA-DEBW112,1.797395434887086
+kmeans_firma_k16,S9 +celda,et,UBA-DEBW136,2.209858531113833
+kmeans_firma_k16,S9 +celda,et,centro,1.6999816555406668
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,UBA-DEBW013,1.7460380292516442
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,UBA-DEBW024,1.5900410573339756
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,UBA-DEBW042,1.7933063006129735
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,UBA-DEBW107,2.007780741471725
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,UBA-DEBW112,1.9928118668910373
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,UBA-DEBW136,2.356418875907673
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,centro,1.7307918118312313
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,UBA-DEBW013,1.757663303769949
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,UBA-DEBW024,1.771089148856846
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,UBA-DEBW042,1.9559154990965943
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,UBA-DEBW107,1.90885479657892
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,UBA-DEBW112,1.9723843715173337
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,UBA-DEBW136,2.5922668601075305
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,centro,1.849178686416813
+aleatorio_k16,S1 sensor+IDW,hgb,UBA-DEBW013,1.8447655970430687
+aleatorio_k16,S1 sensor+IDW,hgb,UBA-DEBW024,1.5143647347527538
+aleatorio_k16,S1 sensor+IDW,hgb,UBA-DEBW042,1.6554673908210575
+aleatorio_k16,S1 sensor+IDW,hgb,UBA-DEBW107,1.695061225556857
+aleatorio_k16,S1 sensor+IDW,hgb,UBA-DEBW112,1.8217544343383123
+aleatorio_k16,S1 sensor+IDW,hgb,UBA-DEBW136,2.259376924575695
+aleatorio_k16,S1 sensor+IDW,hgb,centro,1.7130118651683979
+aleatorio_k16,S1 sensor+IDW,et,UBA-DEBW013,1.884237020356862
+aleatorio_k16,S1 sensor+IDW,et,UBA-DEBW024,1.5389992286785208
+aleatorio_k16,S1 sensor+IDW,et,UBA-DEBW042,1.751608276816159
+aleatorio_k16,S1 sensor+IDW,et,UBA-DEBW107,1.7407389318368445
+aleatorio_k16,S1 sensor+IDW,et,UBA-DEBW112,1.8256500231107673
+aleatorio_k16,S1 sensor+IDW,et,UBA-DEBW136,2.3087325911404077
+aleatorio_k16,S1 sensor+IDW,et,centro,1.798546774158185
+aleatorio_k16,S2 +región,hgb,UBA-DEBW013,1.8273720642995606
+aleatorio_k16,S2 +región,hgb,UBA-DEBW024,1.4907257491181434
+aleatorio_k16,S2 +región,hgb,UBA-DEBW042,1.6457657124065892
+aleatorio_k16,S2 +región,hgb,UBA-DEBW107,1.580210210238279
+aleatorio_k16,S2 +región,hgb,UBA-DEBW112,1.7949555414021532
+aleatorio_k16,S2 +región,hgb,UBA-DEBW136,2.217676781671989
+aleatorio_k16,S2 +región,hgb,centro,1.7197750790191406
+aleatorio_k16,S2 +región,et,UBA-DEBW013,1.814075845768719
+aleatorio_k16,S2 +región,et,UBA-DEBW024,1.485349509520033
+aleatorio_k16,S2 +región,et,UBA-DEBW042,1.7311517868111608
+aleatorio_k16,S2 +región,et,UBA-DEBW107,1.822882411198799
+aleatorio_k16,S2 +región,et,UBA-DEBW112,1.9185159299919685
+aleatorio_k16,S2 +región,et,UBA-DEBW136,2.2922089554278053
+aleatorio_k16,S2 +región,et,centro,1.72191324366337
+aleatorio_k16,S3 +vecinos,hgb,UBA-DEBW013,1.9050397703791138
+aleatorio_k16,S3 +vecinos,hgb,UBA-DEBW024,1.3989106145987171
+aleatorio_k16,S3 +vecinos,hgb,UBA-DEBW042,1.6048333640075874
+aleatorio_k16,S3 +vecinos,hgb,UBA-DEBW107,1.4595074497830625
+aleatorio_k16,S3 +vecinos,hgb,UBA-DEBW112,1.6452925818873394
+aleatorio_k16,S3 +vecinos,hgb,UBA-DEBW136,2.183661784493783
+aleatorio_k16,S3 +vecinos,hgb,centro,1.7379050553140591
+aleatorio_k16,S3 +vecinos,et,UBA-DEBW013,1.9544578156894987
+aleatorio_k16,S3 +vecinos,et,UBA-DEBW024,1.4240566185810224
+aleatorio_k16,S3 +vecinos,et,UBA-DEBW042,1.7160308452257067
+aleatorio_k16,S3 +vecinos,et,UBA-DEBW107,1.6468622205907077
+aleatorio_k16,S3 +vecinos,et,UBA-DEBW112,1.6816720986632527
+aleatorio_k16,S3 +vecinos,et,UBA-DEBW136,2.222697799848569
+aleatorio_k16,S3 +vecinos,et,centro,1.7716347250874749
+aleatorio_k16,S4 +órgano,hgb,UBA-DEBW013,1.8287787348251694
+aleatorio_k16,S4 +órgano,hgb,UBA-DEBW024,1.4731394066610046
+aleatorio_k16,S4 +órgano,hgb,UBA-DEBW042,1.628777649961166
+aleatorio_k16,S4 +órgano,hgb,UBA-DEBW107,1.6785978390223668
+aleatorio_k16,S4 +órgano,hgb,UBA-DEBW112,1.7690585907027854
+aleatorio_k16,S4 +órgano,hgb,UBA-DEBW136,2.279503021669707
+aleatorio_k16,S4 +órgano,hgb,centro,1.6908228197384791
+aleatorio_k16,S4 +órgano,et,UBA-DEBW013,1.8607160780822818
+aleatorio_k16,S4 +órgano,et,UBA-DEBW024,1.477647702994759
+aleatorio_k16,S4 +órgano,et,UBA-DEBW042,1.6987229009374403
+aleatorio_k16,S4 +órgano,et,UBA-DEBW107,1.8291390749994718
+aleatorio_k16,S4 +órgano,et,UBA-DEBW112,1.8730371676274222
+aleatorio_k16,S4 +órgano,et,UBA-DEBW136,2.3237230614022333
+aleatorio_k16,S4 +órgano,et,centro,1.7212834949924882
+aleatorio_k16,S5 +vecinos+órgano,hgb,UBA-DEBW013,1.8919325575035704
+aleatorio_k16,S5 +vecinos+órgano,hgb,UBA-DEBW024,1.333637703394952
+aleatorio_k16,S5 +vecinos+órgano,hgb,UBA-DEBW042,1.5157203678309046
+aleatorio_k16,S5 +vecinos+órgano,hgb,UBA-DEBW107,1.3786920395414177
+aleatorio_k16,S5 +vecinos+órgano,hgb,UBA-DEBW112,1.5608016703821805
+aleatorio_k16,S5 +vecinos+órgano,hgb,UBA-DEBW136,2.1356977017701015
+aleatorio_k16,S5 +vecinos+órgano,hgb,centro,1.722776509909189
+aleatorio_k16,S5 +vecinos+órgano,et,UBA-DEBW013,1.9114451658833216
+aleatorio_k16,S5 +vecinos+órgano,et,UBA-DEBW024,1.361906678020198
+aleatorio_k16,S5 +vecinos+órgano,et,UBA-DEBW042,1.656108022135833
+aleatorio_k16,S5 +vecinos+órgano,et,UBA-DEBW107,1.514194726971678
+aleatorio_k16,S5 +vecinos+órgano,et,UBA-DEBW112,1.6257059217383445
+aleatorio_k16,S5 +vecinos+órgano,et,UBA-DEBW136,2.205281555097996
+aleatorio_k16,S5 +vecinos+órgano,et,centro,1.722332222498609
+aleatorio_k16,S6 +vecinos+región,hgb,UBA-DEBW013,1.8927145646968093
+aleatorio_k16,S6 +vecinos+región,hgb,UBA-DEBW024,1.3160185728186315
+aleatorio_k16,S6 +vecinos+región,hgb,UBA-DEBW042,1.5498770317945172
+aleatorio_k16,S6 +vecinos+región,hgb,UBA-DEBW107,1.3611990090783448
+aleatorio_k16,S6 +vecinos+región,hgb,UBA-DEBW112,1.5808446276652566
+aleatorio_k16,S6 +vecinos+región,hgb,UBA-DEBW136,2.1124018631924617
+aleatorio_k16,S6 +vecinos+región,hgb,centro,1.734329795246027
+aleatorio_k16,S6 +vecinos+región,et,UBA-DEBW013,1.8887824466494252
+aleatorio_k16,S6 +vecinos+región,et,UBA-DEBW024,1.3448248956861193
+aleatorio_k16,S6 +vecinos+región,et,UBA-DEBW042,1.6650610650360622
+aleatorio_k16,S6 +vecinos+región,et,UBA-DEBW107,1.5588612742380672
+aleatorio_k16,S6 +vecinos+región,et,UBA-DEBW112,1.6266008382961668
+aleatorio_k16,S6 +vecinos+región,et,UBA-DEBW136,2.18244792869833
+aleatorio_k16,S6 +vecinos+región,et,centro,1.723830031351765
+aleatorio_k16,S7 +vecinos+celda,hgb,UBA-DEBW013,1.9027818117792916
+aleatorio_k16,S7 +vecinos+celda,hgb,UBA-DEBW024,1.4166214053490593
+aleatorio_k16,S7 +vecinos+celda,hgb,UBA-DEBW042,1.6074022097242342
+aleatorio_k16,S7 +vecinos+celda,hgb,UBA-DEBW107,1.4524745323736215
+aleatorio_k16,S7 +vecinos+celda,hgb,UBA-DEBW112,1.701695395542549
+aleatorio_k16,S7 +vecinos+celda,hgb,UBA-DEBW136,2.1909931756481047
+aleatorio_k16,S7 +vecinos+celda,hgb,centro,1.7257588262784904
+aleatorio_k16,S7 +vecinos+celda,et,UBA-DEBW013,1.9658785940139498
+aleatorio_k16,S7 +vecinos+celda,et,UBA-DEBW024,1.4229764229538175
+aleatorio_k16,S7 +vecinos+celda,et,UBA-DEBW042,1.7096927027804263
+aleatorio_k16,S7 +vecinos+celda,et,UBA-DEBW107,1.6237334001194703
+aleatorio_k16,S7 +vecinos+celda,et,UBA-DEBW112,1.707267762183414
+aleatorio_k16,S7 +vecinos+celda,et,UBA-DEBW136,2.2193246715872488
+aleatorio_k16,S7 +vecinos+celda,et,centro,1.769309395670935
+aleatorio_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEBW013,1.903964084919546
+aleatorio_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEBW024,1.3400286516010675
+aleatorio_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEBW042,1.4848626736533739
+aleatorio_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEBW107,1.3434829209301
+aleatorio_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEBW112,1.570276454044711
+aleatorio_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEBW136,2.1789580173245167
+aleatorio_k16,S8 +vecinos+órgano+celda,hgb,centro,1.7020906038552452
+aleatorio_k16,S8 +vecinos+órgano+celda,et,UBA-DEBW013,1.9183427972339402
+aleatorio_k16,S8 +vecinos+órgano+celda,et,UBA-DEBW024,1.362791842773778
+aleatorio_k16,S8 +vecinos+órgano+celda,et,UBA-DEBW042,1.6482073015274001
+aleatorio_k16,S8 +vecinos+órgano+celda,et,UBA-DEBW107,1.481917336514616
+aleatorio_k16,S8 +vecinos+órgano+celda,et,UBA-DEBW112,1.6391036598522049
+aleatorio_k16,S8 +vecinos+órgano+celda,et,UBA-DEBW136,2.2010457679658204
+aleatorio_k16,S8 +vecinos+órgano+celda,et,centro,1.713933381484434
+aleatorio_k16,S9 +celda,hgb,UBA-DEBW013,1.8491188303954216
+aleatorio_k16,S9 +celda,hgb,UBA-DEBW024,1.4259135347676744
+aleatorio_k16,S9 +celda,hgb,UBA-DEBW042,1.5774549994391005
+aleatorio_k16,S9 +celda,hgb,UBA-DEBW107,1.4184566446678395
+aleatorio_k16,S9 +celda,hgb,UBA-DEBW112,1.7195346319734803
+aleatorio_k16,S9 +celda,hgb,UBA-DEBW136,2.157098898697225
+aleatorio_k16,S9 +celda,hgb,centro,1.6786999663898226
+aleatorio_k16,S9 +celda,et,UBA-DEBW013,1.8692987026976213
+aleatorio_k16,S9 +celda,et,UBA-DEBW024,1.4354272655735596
+aleatorio_k16,S9 +celda,et,UBA-DEBW042,1.6703854661162438
+aleatorio_k16,S9 +celda,et,UBA-DEBW107,1.57130129838859
+aleatorio_k16,S9 +celda,et,UBA-DEBW112,1.797395434887086
+aleatorio_k16,S9 +celda,et,UBA-DEBW136,2.209858531113833
+aleatorio_k16,S9 +celda,et,centro,1.6999816555406668
+aleatorio_k16,S0 solo IDW+hora+HR,hgb,UBA-DEBW013,1.7460380292516442
+aleatorio_k16,S0 solo IDW+hora+HR,hgb,UBA-DEBW024,1.5900410573339756
+aleatorio_k16,S0 solo IDW+hora+HR,hgb,UBA-DEBW042,1.7933063006129735
+aleatorio_k16,S0 solo IDW+hora+HR,hgb,UBA-DEBW107,2.007780741471725
+aleatorio_k16,S0 solo IDW+hora+HR,hgb,UBA-DEBW112,1.9928118668910373
+aleatorio_k16,S0 solo IDW+hora+HR,hgb,UBA-DEBW136,2.356418875907673
+aleatorio_k16,S0 solo IDW+hora+HR,hgb,centro,1.7307918118312313
+aleatorio_k16,S0 solo IDW+hora+HR,et,UBA-DEBW013,1.757663303769949
+aleatorio_k16,S0 solo IDW+hora+HR,et,UBA-DEBW024,1.771089148856846
+aleatorio_k16,S0 solo IDW+hora+HR,et,UBA-DEBW042,1.9559154990965943
+aleatorio_k16,S0 solo IDW+hora+HR,et,UBA-DEBW107,1.90885479657892
+aleatorio_k16,S0 solo IDW+hora+HR,et,UBA-DEBW112,1.972384371517334
+aleatorio_k16,S0 solo IDW+hora+HR,et,UBA-DEBW136,2.5922668601075305
+aleatorio_k16,S0 solo IDW+hora+HR,et,centro,1.849178686416813
+uno,S1 sensor+IDW,hgb,UBA-DEBW013,1.8447655970430687
+uno,S1 sensor+IDW,hgb,UBA-DEBW024,1.5143647347527538
+uno,S1 sensor+IDW,hgb,UBA-DEBW042,1.6554673908210575
+uno,S1 sensor+IDW,hgb,UBA-DEBW107,1.695061225556857
+uno,S1 sensor+IDW,hgb,UBA-DEBW112,1.8217544343383123
+uno,S1 sensor+IDW,hgb,UBA-DEBW136,2.259376924575695
+uno,S1 sensor+IDW,hgb,centro,1.7130118651683979
+uno,S1 sensor+IDW,et,UBA-DEBW013,1.884237020356862
+uno,S1 sensor+IDW,et,UBA-DEBW024,1.5389992286785208
+uno,S1 sensor+IDW,et,UBA-DEBW042,1.751608276816159
+uno,S1 sensor+IDW,et,UBA-DEBW107,1.7407389318368445
+uno,S1 sensor+IDW,et,UBA-DEBW112,1.8256500231107675
+uno,S1 sensor+IDW,et,UBA-DEBW136,2.3087325911404077
+uno,S1 sensor+IDW,et,centro,1.798546774158185
+uno,S2 +región,hgb,UBA-DEBW013,1.8273720642995606
+uno,S2 +región,hgb,UBA-DEBW024,1.4907257491181434
+uno,S2 +región,hgb,UBA-DEBW042,1.6457657124065892
+uno,S2 +región,hgb,UBA-DEBW107,1.580210210238279
+uno,S2 +región,hgb,UBA-DEBW112,1.7949555414021532
+uno,S2 +región,hgb,UBA-DEBW136,2.217676781671989
+uno,S2 +región,hgb,centro,1.7197750790191406
+uno,S2 +región,et,UBA-DEBW013,1.814075845768719
+uno,S2 +región,et,UBA-DEBW024,1.485349509520033
+uno,S2 +región,et,UBA-DEBW042,1.7311517868111608
+uno,S2 +región,et,UBA-DEBW107,1.822882411198799
+uno,S2 +región,et,UBA-DEBW112,1.9185159299919685
+uno,S2 +región,et,UBA-DEBW136,2.2922089554278053
+uno,S2 +región,et,centro,1.72191324366337
+uno,S3 +vecinos,hgb,UBA-DEBW013,1.9050397703791138
+uno,S3 +vecinos,hgb,UBA-DEBW024,1.3989106145987171
+uno,S3 +vecinos,hgb,UBA-DEBW042,1.6048333640075874
+uno,S3 +vecinos,hgb,UBA-DEBW107,1.4595074497830625
+uno,S3 +vecinos,hgb,UBA-DEBW112,1.6452925818873394
+uno,S3 +vecinos,hgb,UBA-DEBW136,2.183661784493783
+uno,S3 +vecinos,hgb,centro,1.7379050553140591
+uno,S3 +vecinos,et,UBA-DEBW013,1.9544578156894987
+uno,S3 +vecinos,et,UBA-DEBW024,1.4240566185810224
+uno,S3 +vecinos,et,UBA-DEBW042,1.7160308452257067
+uno,S3 +vecinos,et,UBA-DEBW107,1.6468622205907077
+uno,S3 +vecinos,et,UBA-DEBW112,1.6816720986632527
+uno,S3 +vecinos,et,UBA-DEBW136,2.222697799848569
+uno,S3 +vecinos,et,centro,1.7716347250874749
+uno,S4 +órgano,hgb,UBA-DEBW013,1.8272491794818337
+uno,S4 +órgano,hgb,UBA-DEBW024,1.46230430421086
+uno,S4 +órgano,hgb,UBA-DEBW042,1.6869113594911682
+uno,S4 +órgano,hgb,UBA-DEBW107,1.6171590113815881
+uno,S4 +órgano,hgb,UBA-DEBW112,1.7887923138279078
+uno,S4 +órgano,hgb,UBA-DEBW136,2.2205544481683765
+uno,S4 +órgano,hgb,centro,1.6998621166719385
+uno,S4 +órgano,et,UBA-DEBW013,1.83509969306938
+uno,S4 +órgano,et,UBA-DEBW024,1.4739081738814659
+uno,S4 +órgano,et,UBA-DEBW042,1.7202064089533493
+uno,S4 +órgano,et,UBA-DEBW107,1.7736002245200155
+uno,S4 +órgano,et,UBA-DEBW112,1.8860908589468721
+uno,S4 +órgano,et,UBA-DEBW136,2.2894338792480005
+uno,S4 +órgano,et,centro,1.7245086522711914
+uno,S5 +vecinos+órgano,hgb,UBA-DEBW013,1.87569475438982
+uno,S5 +vecinos+órgano,hgb,UBA-DEBW024,1.3022688439012753
+uno,S5 +vecinos+órgano,hgb,UBA-DEBW042,1.522748130579759
+uno,S5 +vecinos+órgano,hgb,UBA-DEBW107,1.3762557138693459
+uno,S5 +vecinos+órgano,hgb,UBA-DEBW112,1.570217683419893
+uno,S5 +vecinos+órgano,hgb,UBA-DEBW136,2.1098261576228365
+uno,S5 +vecinos+órgano,hgb,centro,1.7290514443769354
+uno,S5 +vecinos+órgano,et,UBA-DEBW013,1.9032938521629024
+uno,S5 +vecinos+órgano,et,UBA-DEBW024,1.3395314130531848
+uno,S5 +vecinos+órgano,et,UBA-DEBW042,1.6514843822605894
+uno,S5 +vecinos+órgano,et,UBA-DEBW107,1.5377107517169721
+uno,S5 +vecinos+órgano,et,UBA-DEBW112,1.6120909083427524
+uno,S5 +vecinos+órgano,et,UBA-DEBW136,2.18179560196352
+uno,S5 +vecinos+órgano,et,centro,1.7215639045071287
+uno,S6 +vecinos+región,hgb,UBA-DEBW013,1.8927145646968093
+uno,S6 +vecinos+región,hgb,UBA-DEBW024,1.3160185728186315
+uno,S6 +vecinos+región,hgb,UBA-DEBW042,1.5498770317945172
+uno,S6 +vecinos+región,hgb,UBA-DEBW107,1.3611990090783448
+uno,S6 +vecinos+región,hgb,UBA-DEBW112,1.5808446276652566
+uno,S6 +vecinos+región,hgb,UBA-DEBW136,2.1124018631924617
+uno,S6 +vecinos+región,hgb,centro,1.734329795246027
+uno,S6 +vecinos+región,et,UBA-DEBW013,1.8887824466494252
+uno,S6 +vecinos+región,et,UBA-DEBW024,1.3448248956861195
+uno,S6 +vecinos+región,et,UBA-DEBW042,1.6650610650360622
+uno,S6 +vecinos+región,et,UBA-DEBW107,1.5588612742380672
+uno,S6 +vecinos+región,et,UBA-DEBW112,1.6266008382961668
+uno,S6 +vecinos+región,et,UBA-DEBW136,2.18244792869833
+uno,S6 +vecinos+región,et,centro,1.723830031351765
+uno,S7 +vecinos+celda,hgb,UBA-DEBW013,1.9027818117792916
+uno,S7 +vecinos+celda,hgb,UBA-DEBW024,1.4166214053490593
+uno,S7 +vecinos+celda,hgb,UBA-DEBW042,1.6074022097242342
+uno,S7 +vecinos+celda,hgb,UBA-DEBW107,1.4524745323736215
+uno,S7 +vecinos+celda,hgb,UBA-DEBW112,1.701695395542549
+uno,S7 +vecinos+celda,hgb,UBA-DEBW136,2.1909931756481047
+uno,S7 +vecinos+celda,hgb,centro,1.7257588262784904
+uno,S7 +vecinos+celda,et,UBA-DEBW013,1.9658785940139498
+uno,S7 +vecinos+celda,et,UBA-DEBW024,1.4229764229538175
+uno,S7 +vecinos+celda,et,UBA-DEBW042,1.7096927027804263
+uno,S7 +vecinos+celda,et,UBA-DEBW107,1.6237334001194703
+uno,S7 +vecinos+celda,et,UBA-DEBW112,1.707267762183414
+uno,S7 +vecinos+celda,et,UBA-DEBW136,2.2193246715872488
+uno,S7 +vecinos+celda,et,centro,1.769309395670935
+uno,S8 +vecinos+órgano+celda,hgb,UBA-DEBW013,1.8642186401730028
+uno,S8 +vecinos+órgano+celda,hgb,UBA-DEBW024,1.3109097351895014
+uno,S8 +vecinos+órgano+celda,hgb,UBA-DEBW042,1.4953647360712996
+uno,S8 +vecinos+órgano+celda,hgb,UBA-DEBW107,1.3305590114619759
+uno,S8 +vecinos+órgano+celda,hgb,UBA-DEBW112,1.5759765373838368
+uno,S8 +vecinos+órgano+celda,hgb,UBA-DEBW136,2.1430162337654237
+uno,S8 +vecinos+órgano+celda,hgb,centro,1.7150242263163014
+uno,S8 +vecinos+órgano+celda,et,UBA-DEBW013,1.911512066749362
+uno,S8 +vecinos+órgano+celda,et,UBA-DEBW024,1.3344832188401856
+uno,S8 +vecinos+órgano+celda,et,UBA-DEBW042,1.6403738283701308
+uno,S8 +vecinos+órgano+celda,et,UBA-DEBW107,1.5092265127928903
+uno,S8 +vecinos+órgano+celda,et,UBA-DEBW112,1.6182932296674752
+uno,S8 +vecinos+órgano+celda,et,UBA-DEBW136,2.181232592632748
+uno,S8 +vecinos+órgano+celda,et,centro,1.7201482782772595
+uno,S9 +celda,hgb,UBA-DEBW013,1.8491188303954216
+uno,S9 +celda,hgb,UBA-DEBW024,1.4259135347676744
+uno,S9 +celda,hgb,UBA-DEBW042,1.5774549994391005
+uno,S9 +celda,hgb,UBA-DEBW107,1.4184566446678395
+uno,S9 +celda,hgb,UBA-DEBW112,1.7195346319734803
+uno,S9 +celda,hgb,UBA-DEBW136,2.157098898697225
+uno,S9 +celda,hgb,centro,1.6786999663898226
+uno,S9 +celda,et,UBA-DEBW013,1.8692987026976213
+uno,S9 +celda,et,UBA-DEBW024,1.4354272655735596
+uno,S9 +celda,et,UBA-DEBW042,1.6703854661162443
+uno,S9 +celda,et,UBA-DEBW107,1.57130129838859
+uno,S9 +celda,et,UBA-DEBW112,1.797395434887086
+uno,S9 +celda,et,UBA-DEBW136,2.209858531113833
+uno,S9 +celda,et,centro,1.6999816555406668
+uno,S0 solo IDW+hora+HR,hgb,UBA-DEBW013,1.7460380292516442
+uno,S0 solo IDW+hora+HR,hgb,UBA-DEBW024,1.5900410573339756
+uno,S0 solo IDW+hora+HR,hgb,UBA-DEBW042,1.7933063006129735
+uno,S0 solo IDW+hora+HR,hgb,UBA-DEBW107,2.007780741471725
+uno,S0 solo IDW+hora+HR,hgb,UBA-DEBW112,1.9928118668910373
+uno,S0 solo IDW+hora+HR,hgb,UBA-DEBW136,2.356418875907673
+uno,S0 solo IDW+hora+HR,hgb,centro,1.7307918118312313
+uno,S0 solo IDW+hora+HR,et,UBA-DEBW013,1.757663303769949
+uno,S0 solo IDW+hora+HR,et,UBA-DEBW024,1.771089148856846
+uno,S0 solo IDW+hora+HR,et,UBA-DEBW042,1.9559154990965943
+uno,S0 solo IDW+hora+HR,et,UBA-DEBW107,1.90885479657892
+uno,S0 solo IDW+hora+HR,et,UBA-DEBW112,1.9723843715173337
+uno,S0 solo IDW+hora+HR,et,UBA-DEBW136,2.5922668601075305
+uno,S0 solo IDW+hora+HR,et,centro,1.849178686416813

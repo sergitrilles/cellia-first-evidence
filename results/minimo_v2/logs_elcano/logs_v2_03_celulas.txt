@@ -1,0 +1,2 @@
+[NbConvertApp] Converting notebook 03_celulas.ipynb to notebook
+[NbConvertApp] Writing 91837 bytes to 03_celulas.ipynb

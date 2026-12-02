@@ -1,0 +1,249 @@
+# CelLIA · prueba inicial en notebooks · fichero de configuración ÚNICO
+# Los notebooks no llevan constantes: todo sale de aquí.
+# El bloque `registrado` se congela en 00_protocolo.ipynb (hash). Cualquier cambio posterior
+# debe anotarse en config/enmiendas.yaml con su motivo.
+
+escala_activa: minimo        # dev | minimo   (dev = recorte pequeño para probar la cadena en minutos)
+
+escalas:
+  dev:
+    inicio: "2019-01-01"
+    fin: "2019-04-30"
+    estable_fin: "2019-03-10"      # último día del periodo estable (selección de parámetros)
+    preentreno_dias: 21            # días iniciales para el modelo base (solo red de referencia DWD)
+    seleccion_dias: 28             # últimos días del periodo estable usados como criterio de selección
+    n_semillas: 2
+    n_config_ajuste: 2             # configuraciones probadas por método (presupuesto de ajuste igual para todos)
+    max_dispositivos: 160          # submuestra determinista de dispositivos SC (los de mayor cobertura)
+    trabajos_paralelos: 4
+  minimo:
+    inicio: "2018-10-01"
+    fin: "2019-09-30"
+    estable_fin: "2019-03-31"
+    preentreno_dias: 45
+    seleccion_dias: 60
+    n_semillas: 10
+    n_config_ajuste: 6
+    max_dispositivos: null
+    trabajos_paralelos: 10
+  dev_v2:                          # prueba rápida de la cadena v2 (mismas opciones que minimo_v2, recorte dev)
+    inicio: "2019-01-01"
+    fin: "2019-04-30"
+    estable_fin: "2019-03-10"
+    preentreno_dias: 21
+    seleccion_dias: 28
+    n_semillas: 2
+    n_config_ajuste: 2
+    max_dispositivos: 160
+    trabajos_paralelos: 4
+    semillas_base_v2: 2000
+    semilla_ajuste_v2: 177
+    filtro_region_mediana: true
+    ajuste_dos_etapas: true
+    metodo_v2: {correccion: pp, inmune_politica: dos_senales, delegacion: organo, sinapsis_margen: 0.0, sinapsis_val: 0.3, sinapsis_baja: 0.05}
+  minimo_v2:                       # VERSIÓN 2 EXPLORATORIA (enmienda 2): mismas fechas, semillas y calendarios nuevos, mejoras detrás de opciones
+    inicio: "2018-10-01"
+    fin: "2019-09-30"
+    estable_fin: "2019-03-31"
+    preentreno_dias: 45
+    seleccion_dias: 60
+    n_semillas: 10
+    n_config_ajuste: 6
+    max_dispositivos: null
+    trabajos_paralelos: 4
+    semillas_base_v2: 2000         # nunca usadas en la v1
+    semilla_ajuste_v2: 177
+    filtro_region_mediana: true    # excluye dispositivos cuya posición mediana cae fuera de la región
+    ajuste_dos_etapas: true        # tasa y pasos primero, luego el parámetro propio (la v1 no los cruzaba)
+    metodo_v2:                     # mejoras de diseño de CelLIA
+      correccion: pp               # corrección por agrupamiento parcial explícito: (S_c + λ·v_vecinas)/(N_c + λ)
+      inmune_politica: dos_senales # aislar solo si la comprobación entre variables también persiste N días; si no, alerta
+      delegacion: organo           # inferencia delegada en el órgano (la réplica del borde era peor que el propio dispositivo)
+      sinapsis_margen: 0.0
+      sinapsis_val: 0.3
+      sinapsis_baja: 0.05
+
+registrado:
+  region:
+    nombre: Stuttgart y alrededores
+    lat_min: 48.50
+    lat_max: 49.05
+    lon_min: 8.80
+    lon_max: 9.70
+  redes:
+    sensor_community: {tipos_temp: [dht22, bme280], tipos_pm: [sds011], url: "https://archive.sensor.community"}
+    dwd: {url: "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/10_minutes/air_temperature"}
+    uba: {url: "https://www.umweltbundesamt.de/api/air_data/v3", componentes: {PM10: 1, O3: 3, NO2: 5, PM2: 9}, ambito_horario: 2}
+  h3:
+    resoluciones_exploradas: [5, 6, 7, 8, 9]     # recuento de viabilidad; las 3 candidatas se fijan en 01 con la regla siguiente
+    regla_candidatas: "tres resoluciones consecutivas centradas en la más fina que cumple la viabilidad"
+    min_dispositivos_celula: 2
+    viabilidad_min_celulas_multi: 30             # células con >= min_dispositivos_celula
+    viabilidad_min_con_vecinas: 20               # de ellas, con >= 2 células pobladas a distancia de anillo <= 2
+  tarea:
+    principal: "predicción de temperatura propia a +1 h y +24 h a partir de las 24 h previas (temperatura, humedad) y la hora del día"
+    metrica_principal: mae24      # MAE (°C) a +24 h; mae1 es secundaria y se informa siempre al lado
+    ventana_horas: 24
+    horizontes: [1, 24]
+    helada_c: 0.0                 # episodio de helada: Tmin diaria < 0 °C
+    calor_c: 30.0                 # episodio de calor: Tmax diaria > 30 °C
+    secundaria: "calibración de PM2.5 de bajo coste frente a referencia UBA en células coincidentes"
+  limpieza:
+    temp_min_c: -35.0
+    temp_max_c: 50.0
+    hum_min: 0.0
+    hum_max: 100.0
+    pm_max: 1000.0
+    min_lecturas_hora_sc: 6       # de ~24 nominales por hora
+    min_lecturas_hora_dwd: 4      # de 6
+    interp_max_h: 2               # huecos de hasta 2 h se interpolan dentro del dispositivo
+    interior_amplitud_c: 2.5      # sospecha de interior: amplitud diurna mediana < umbral ...
+    interior_media_invierno_c: 14.0   # ... y media en los días fríos de la región > umbral
+    salto_c_h: 8.0                # salto horario imposible
+    atascado_h: 12                # mismo valor exacto durante >= n horas
+    desfase_max_h: 2              # desfase del ciclo diurno frente a la mediana regional
+    sesgo_anomalo_c: 4.0          # desviación sostenida frente a la mediana de vecinos (anomalía tipo «desplazamiento»)
+  exclusiones:
+    - "dispositivos etiquetados como interior (no se borran: quedan en la tabla con la etiqueta)"
+    - "dispositivos con menos de 14 días con datos en todo el recorte"
+    - "ventanas con entradas incompletas tras la interpolación o sin objetivo"
+    - "las anomalías etiquetadas NO se excluyen del entrenamiento: son los fallos reales"
+  particiones:
+    fraccion_celdas_reservadas: 0.2      # células completas reservadas para el arranque en frío
+    semilla_particion: 20261126
+    resolucion_bloqueo: media            # se bloquea a la resolución candidata intermedia
+    min_dispositivos_reservada: 2
+  semillas_base: 1000                    # semilla i = semillas_base + i ; calendario i emparejado con semilla i
+  semilla_ajuste: 77                     # la selección de hiperparámetros usa una semilla distinta de las de evaluación
+  unidad_experimental:
+    arranque_frio: celula
+    precision: celula
+    recuperacion: evento
+    contencion: evento
+    aislamiento_falso: periodo
+    nota: "las lecturas y los dispositivos de una misma célula no son independientes; la incertidumbre se calcula por remuestreo de unidades tras promediar sobre semillas"
+  estadistica:
+    prueba: wilcoxon_pareada
+    correccion: holm
+    alfa: 0.05
+    n_bootstrap: 4000
+    efecto: "diferencia relativa de medianas/medias pareadas con IC 95 % bootstrap sobre la unidad experimental"
+  objetivos:                             # Tabla 2 de la memoria; a priori
+    arranque_frio:   {mejora_min: 0.15, lineas_base: [fedavg, coi_estatica], hipotesis: H1}
+    recuperacion:    {mejora_min: 0.25, lineas_base: [fedavg, coi_estatica], hipotesis: H1}
+    precision:       {mejora_min: 0.10, lineas_base: [fedavg, fedprox, ifca, cfl, coi_estatica], hipotesis: H2}
+    transferencia:   {mejora_min: 0.0,  lineas_base: [organo_sin_enlaces], hipotesis: H2}
+    comunicacion:    {max_relativo: 1.0, aspiracion: 0.8, lineas_base: [fedavg], hipotesis: "H1,H2"}
+    contencion:      {mejora_min: 0.50, lineas_base: [mediana, media_recortada], hipotesis: H3}
+    aislamiento_falso: {max: 0.05, hipotesis: H3}
+    huella:          {presupuesto_kb_mcu: 256, hipotesis: H0, informativo: true}
+  recuperacion:
+    tolerancia: 0.10               # se considera recuperado cuando el error móvil vuelve a <= (1+tol) x error previo
+    ventana_previa_dias: 7
+    ventana_movil_dias: 3
+    tope_dias: 30
+  contencion:
+    ventana_dias: 10               # se cuentan células sanas cuyo error sube tras el fallo
+    umbral_subida: "error medio en la ventana > media previa + 2 x desviación entre semillas de la misma célula sin fallo"
+
+modelo:
+  canales: 8
+  oculta: 16
+  nucleo: 3
+  dilataciones: [1, 1, 2]
+  zancadas: [2, 1, 1]              # la primera convolución reduce 24 h a 11 posiciones (coste de cómputo)
+  n_entradas: 2                    # temperatura, humedad
+  n_tiempo: 2                      # sen/cos de la hora del día (enmienda 1: se retira el día del año)
+  norm: {temp_centro: 10.0, temp_escala: 10.0, hum_centro: 70.0, hum_escala: 20.0}
+  lineal_referencia: true
+
+presupuesto:
+  rondas_por_dia: 1
+  participacion_fedavg: 0.3        # fracción de dispositivos entrenables por ronda en FedAvg; fija los bytes/dispositivo/día
+  lote: 16
+  bytes_por_parametro: 4           # float32 sin compresión para todos los métodos
+  memoria_dias: 7                  # ventana local de datos que cada dispositivo conserva para entrenar
+
+ajuste:                            # rejillas; cada método prueba como máximo n_config_ajuste combinaciones (las primeras de la lista)
+  comun:
+    - {lr: 1.0, pasos: 4}
+    - {lr: 0.3, pasos: 4}
+    - {lr: 2.0, pasos: 4}
+    - {lr: 1.0, pasos: 8}
+    - {lr: 0.5, pasos: 8}
+    - {lr: 0.1, pasos: 4}
+  fedprox_mu: [0.01, 0.1, 1.0]
+  ditto_lambda: [0.1, 1.0]
+  jerarquico_k: [1, 3, 7]
+  ifca_k: [3, 5]
+  cfl_umbral: [0.3, 0.5]
+  correccion_lr_factor: [0.3, 0.1, 1.0]
+  persistencia_gamma: [1.0, 2.0]
+  tejido_lambda: [20.0, 100.0]     # fuerza del agrupamiento parcial (en nº de muestras equivalentes)
+  pp_lambda: [100.0, 300.0, 1000.0, 3000.0, 10000.0, 30000.0]   # v2: λ del agrupamiento parcial explícito, en ventanas de 24 h
+
+informe:
+  relevancia_practica: 0.01        # un efecto con IC que excluye el cero pero menor que el 1 % se informa como «sin relevancia práctica»
+
+mecanismos:                        # interruptores: todos en false => FL jerárquico sobre comunidades estáticas
+  correccion_local: true
+  tejido: true
+  persistencia: true
+  sinapsis_funcionales: true
+  control_inmunitario: true
+  organos_dinamicos: true          # false => comunidades estáticas (correlación, distancia, elevación)
+  solo_inferencia_aporta: true
+
+celulas:
+  cusum: {k: 0.5, h: 5.0, min_periodo_dias: 7}
+  ventana_fija_dias: 28
+  heterogeneidad_division: 1.5     # se divide si la dispersión interna del sesgo supera x veces la mediana entre células
+  min_dispositivos_division: 6
+correccion:
+  tipo: lora                       # lora | desplazamiento
+  rango: 1
+  rangos_probados: [1, 2, 4]
+tejido:
+  k_vecinas: 6
+  radio_km: 6.0
+  escala_dist_km: 3.0
+  escala_entorno: 1.0
+  lambda_pooling: 50.0
+solo_inferencia:
+  fracciones: [0.25, 0.5, 0.75]
+  n_rangos_prototipo: 6
+  peso_max: 0.5                    # los embeddings nunca pesan más que esta fracción del peso de las actualizaciones reales
+  tolerancia_compatibilidad: 1.25  # error en datos reservados <= tol x error de los entrenables; si no, se dejan fuera
+organos:
+  comunidades_estaticas: 4
+  hdbscan: {min_cluster_size: 4, min_samples: 2}
+  stdbscan: {eps_espacial_km: 6.0, eps_conducta: 1.0, min_muestras: 3}
+  pertenencia_multiple_umbral: 0.35
+  residencia_min_periodos: 2
+coifl:
+  gamma: 1.0
+  jerarquico_k: 3
+sinapsis:
+  max_enlaces: 3
+  peso_inicial: 0.2
+  paso_refuerzo: 0.1
+  umbral_poda: 0.05
+  cada_dias: 7
+  alfa_candidatos: [0.1, 0.25, 0.5]
+inmunitario:
+  alfa_conforme: 0.05
+  periodos_para_aislar: 3
+  periodos_para_reintegrar: 3
+  k_vecinas: 6
+  umbral_fijo_z: 3.0               # versión ingenua (ablación)
+  recorte_media: 0.2
+perturbaciones:
+  cambio_inducido: {n_eventos: 3, celdas_por_evento: 4, desplazamiento_c: 3.0, factor_amplitud: 1.5, clases: [desplazamiento, sesgo_diurno, amplitud]}
+  # desplazamiento: la serie se desplaza (literal); sesgo_diurno: +desplazamiento solo en las horas centrales del día (cambia la relación con la hora);
+  # amplitud: desplazamiento y ciclo diurno ampliado (la serie se vuelve además más difícil de predecir, así que no puede «recuperarse» del todo)
+  fallos: {n_eventos: 8, tipos: [desplazamiento, deriva, atascado, huecos], magnitudes_c: [1.0, 2.0, 4.0, 8.0], duracion_dias: 14}
+  controles_negativos: {cambio_una_celda: 2, fallo_compartido: 2}
+  bajas_forzadas: 0.15
+  perdida_mensajes: [0.0, 0.1, 0.2, 0.3]
+  nodos_caidos: {n: 3, duracion_dias: 5}
+  testigos_moviles_sinteticos: {n: 6, sintetico: true}

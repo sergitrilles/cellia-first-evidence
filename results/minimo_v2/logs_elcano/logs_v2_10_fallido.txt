@@ -1,0 +1,149 @@
+[NbConvertApp] Converting notebook 10_ablaciones.ipynb to notebook
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/usr/local/lib/python3.12/dist-packages/nbconvert/__main__.py", line 5, in <module>
+    main()
+  File "/usr/local/lib/python3.12/dist-packages/jupyter_core/application.py", line 283, in launch_instance
+    super().launch_instance(argv=argv, **kwargs)
+  File "/usr/local/lib/python3.12/dist-packages/traitlets/config/application.py", line 1075, in launch_instance
+    app.start()
+  File "/usr/local/lib/python3.12/dist-packages/nbconvert/nbconvertapp.py", line 420, in start
+    self.convert_notebooks()
+  File "/usr/local/lib/python3.12/dist-packages/nbconvert/nbconvertapp.py", line 597, in convert_notebooks
+    self.convert_single_notebook(notebook_filename)
+  File "/usr/local/lib/python3.12/dist-packages/nbconvert/nbconvertapp.py", line 563, in convert_single_notebook
+    output, resources = self.export_single_notebook(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/nbconvert/nbconvertapp.py", line 487, in export_single_notebook
+    output, resources = self.exporter.from_filename(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/nbconvert/exporters/exporter.py", line 201, in from_filename
+    return self.from_file(f, resources=resources, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/nbconvert/exporters/exporter.py", line 220, in from_file
+    return self.from_notebook_node(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/nbconvert/exporters/notebook.py", line 36, in from_notebook_node
+    nb_copy, resources = super().from_notebook_node(nb, resources, **kw)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/nbconvert/exporters/exporter.py", line 154, in from_notebook_node
+    nb_copy, resources = self._preprocess(nb_copy, resources)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/nbconvert/exporters/exporter.py", line 353, in _preprocess
+    nbc, resc = preprocessor(nbc, resc)
+                ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/nbconvert/preprocessors/base.py", line 48, in __call__
+    return self.preprocess(nb, resources)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/nbconvert/preprocessors/execute.py", line 103, in preprocess
+    self.preprocess_cell(cell, resources, index)
+  File "/usr/local/lib/python3.12/dist-packages/nbconvert/preprocessors/execute.py", line 124, in preprocess_cell
+    cell = self.execute_cell(cell, index, store_history=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/jupyter_core/utils/__init__.py", line 165, in wrapped
+    return loop.run_until_complete(inner)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/nbclient/client.py", line 1062, in async_execute_cell
+    await self._check_raise_for_error(cell, cell_index, exec_reply)
+  File "/usr/local/lib/python3.12/dist-packages/nbclient/client.py", line 918, in _check_raise_for_error
+    raise CellExecutionError.from_cell_and_msg(cell, exec_reply_content)
+nbclient.exceptions.CellExecutionError: An error occurred while executing the following cell:
+------------------
+N = {"tejido → solo distancia": conf("ing_tejido_distancia", tejido="distancia"), "sinapsis → enlaces fijos": conf("ing_sinapsis_fija", sinapsis_funcionales="fija"), "inmune → umbral fijo": conf("ing_umbral_fijo", control_inmunitario="umbral_fijo"), "órganos → comunidades estáticas": conf("ing_organos_estaticos", organos_dinamicos=False)}
+n5 = list(range(max(2, NS // 2)))      # análisis secundario: la mitad de las semillas
+RCn = lote(N, indices=n5, escenario="completo"); RBn = lote(N, indices=n5, escenario="base"); Tn = {k: indicadores(RCn[N[k]["nombre"]], RBn[N[k]["nombre"]]) for k in N}; Tn["persistencia → solo nº de datos"] = T["sin_persistencia"]
+ing = pd.DataFrame([dict(sustitucion=k, indicador=i, completo=T["completo"][i].mean(), ingenua=t[i].mean(), **efecto(t, T["completo"], i)) for k, t in Tn.items() for i in IND])
+ing["lectura"] = np.where(ing.ic_inf > 0, "la versión completa es mejor", np.where(ing.ic_sup < 0, "la ingenua es mejor", "equivalentes")); ing.to_csv(ruta_res("versiones_ingenuas.csv"), index=False)
+ing.pivot(index="indicador", columns="sustitucion", values="lectura")
+------------------
+
+----- stdout -----
+overflow encountered in divide
+<string>:1023: RuntimeWarning: divide by zero encountered in log
+<string>:1023: RuntimeWarning: overflow encountered in divide
+<string>:1023: RuntimeWarning: divide by zero encountered in log
+<string>:1023: RuntimeWarning: overflow encountered in divide
+<string>:1023: RuntimeWarning: divide by zero encountered in log
+<string>:1023: RuntimeWarning: overflow encountered in divide
+<string>:1023: RuntimeWarning: divide by zero encountered in log
+<string>:1023: RuntimeWarning: overflow encountered in divide
+<string>:1023: RuntimeWarning: divide by zero encountered in log
+<string>:1023: RuntimeWarning: overflow encountered in divide
+Traceback (most recent call last):
+  File "<string>", line 5, in <module>
+  File "<string>", line 1404, in ejecutar
+  File "<string>", line 1405, in ejecutar
+  File "<string>", line 915, in correr
+  File "<string>", line 1296, in dia
+  File "<string>", line 911, in dia
+  File "<string>", line 1033, in revisar_organos
+  File "/usr/local/lib/python3.12/dist-packages/sklearn/cluster/_hdbscan/hdbscan.py", line 937, in fit_predict
+    self.fit(X)
+  File "/usr/local/lib/python3.12/dist-packages/sklearn/base.py", line 1473, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/sklearn/cluster/_hdbscan/hdbscan.py", line 795, in fit
+    raise ValueError(
+ValueError: min_samples (2) must be at most the number of samples in X (0)
+
+<string>:651: RuntimeWarning: Mean of empty slice
+<string>:1023: RuntimeWarning: divide by zero encountered in log
+<string>:1023: RuntimeWarning: overflow encountered in divide
+<string>:1023: RuntimeWarning: divide by zero encountered in log
+<string>:1023: RuntimeWarning: overflow encountered in divide
+<string>:1023: RuntimeWarning: divide by zero encountered in log
+<string>:1023: RuntimeWarning: overflow encountered in divide
+<string>:1023: RuntimeWarning: divide by zero encountered in log
+<string>:1023: RuntimeWarning: overflow encountered in divide
+<string>:1023: RuntimeWarning: divide by zero encountered in log
+<string>:1023: RuntimeWarning: overflow encountered in divide
+<string>:1023: RuntimeWarning: divide by zero encountered in log
+<string>:1023: RuntimeWarning: overflow encountered in divide
+<string>:1023: RuntimeWarning: divide by zero encountered in log
+<string>:1023: RuntimeWarning: overflow encountered in divide
+<string>:1023: RuntimeWarning: divide by zero encountered in log
+<string>:1023: RuntimeWarning: overflow encountered in divide
+Traceback (most recent call last):
+  File "<string>", line 5, in <module>
+  File "<string>", line 1405, in ejecutar
+  File "<string>", line 915, in correr
+  File "<string>", line 1296, in dia
+  File "<string>", line 911, in dia
+  File "<string>", line 1033, in revisar_organos
+  File "/usr/local/lib/python3.12/dist-packages/sklearn/cluster/_hdbscan/hdbscan.py", line 937, in fit_predict
+    self.fit(X)
+  File "/usr/local/lib/python3.12/dist-packages/sklearn/base.py", line 1473, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/sklearn/cluster/_hdbscan/hdbscan.py", line 795, in fit
+    raise ValueError(
+ValueError: min_samples (2) must be at most the number of samples in X (0)
+------------------
+
+[0;31m---------------------------------------------------------------------------[0m
+[0;31mRuntimeError[0m                              Traceback (most recent call last)
+Cell [0;32mIn[6], line 3[0m
+[1;32m      1[0m N [38;5;241m=[39m {[38;5;124m"[39m[38;5;124mtejido → solo distancia[39m[38;5;124m"[39m: conf([38;5;124m"[39m[38;5;124ming_tejido_distancia[39m[38;5;124m"[39m, tejido[38;5;241m=[39m[38;5;124m"[39m[38;5;124mdistancia[39m[38;5;124m"[39m), [38;5;124m"[39m[38;5;124msinapsis → enlaces fijos[39m[38;5;124m"[39m: conf([38;5;124m"[39m[38;5;124ming_sinapsis_fija[39m[38;5;124m"[39m, sinapsis_funcionales[38;5;241m=[39m[38;5;124m"[39m[38;5;124mfija[39m[38;5;124m"[39m), [38;5;124m"[39m[38;5;124minmune → umbral fijo[39m[38;5;124m"[39m: conf([38;5;124m"[39m[38;5;124ming_umbral_fijo[39m[38;5;124m"[39m, control_inmunitario[38;5;241m=[39m[38;5;124m"[39m[38;5;124mumbral_fijo[39m[38;5;124m"[39m), [38;5;124m"[39m[38;5;124mórganos → comunidades estáticas[39m[38;5;124m"[39m: conf([38;5;124m"[39m[38;5;124ming_organos_estaticos[39m[38;5;124m"[39m, organos_dinamicos[38;5;241m=[39m[38;5;28;01mFalse[39;00m)}
+[1;32m      2[0m n5 [38;5;241m=[39m [38;5;28mlist[39m([38;5;28mrange[39m([38;5;28mmax[39m([38;5;241m2[39m, NS [38;5;241m/[39m[38;5;241m/[39m [38;5;241m2[39m)))      [38;5;66;03m# análisis secundario: la mitad de las semillas[39;00m
+[0;32m----> 3[0m RCn [38;5;241m=[39m lote(N, indices[38;5;241m=[39mn5, escenario[38;5;241m=[39m[38;5;124m"[39m[38;5;124mcompleto[39m[38;5;124m"[39m); RBn [38;5;241m=[39m lote(N, indices[38;5;241m=[39mn5, escenario[38;5;241m=[39m[38;5;124m"[39m[38;5;124mbase[39m[38;5;124m"[39m); Tn [38;5;241m=[39m {k: indicadores(RCn[N[k][[38;5;124m"[39m[38;5;124mnombre[39m[38;5;124m"[39m]], RBn[N[k][[38;5;124m"[39m[38;5;124mnombre[39m[38;5;124m"[39m]]) [38;5;28;01mfor[39;00m k [38;5;129;01min[39;00m N}; Tn[[38;5;124m"[39m[38;5;124mpersistencia → solo nº de datos[39m[38;5;124m"[39m] [38;5;241m=[39m T[[38;5;124m"[39m[38;5;124msin_persistencia[39m[38;5;124m"[39m]
+[1;32m      4[0m ing [38;5;241m=[39m pd[38;5;241m.[39mDataFrame([[38;5;28mdict[39m(sustitucion[38;5;241m=[39mk, indicador[38;5;241m=[39mi, completo[38;5;241m=[39mT[[38;5;124m"[39m[38;5;124mcompleto[39m[38;5;124m"[39m][i][38;5;241m.[39mmean(), ingenua[38;5;241m=[39mt[i][38;5;241m.[39mmean(), [38;5;241m*[39m[38;5;241m*[39mefecto(t, T[[38;5;124m"[39m[38;5;124mcompleto[39m[38;5;124m"[39m], i)) [38;5;28;01mfor[39;00m k, t [38;5;129;01min[39;00m Tn[38;5;241m.[39mitems() [38;5;28;01mfor[39;00m i [38;5;129;01min[39;00m IND])
+[1;32m      5[0m ing[[38;5;124m"[39m[38;5;124mlectura[39m[38;5;124m"[39m] [38;5;241m=[39m np[38;5;241m.[39mwhere(ing[38;5;241m.[39mic_inf [38;5;241m>[39m [38;5;241m0[39m, [38;5;124m"[39m[38;5;124mla versión completa es mejor[39m[38;5;124m"[39m, np[38;5;241m.[39mwhere(ing[38;5;241m.[39mic_sup [38;5;241m<[39m [38;5;241m0[39m, [38;5;124m"[39m[38;5;124mla ingenua es mejor[39m[38;5;124m"[39m, [38;5;124m"[39m[38;5;124mequivalentes[39m[38;5;124m"[39m)); ing[38;5;241m.[39mto_csv(ruta_res([38;5;124m"[39m[38;5;124mversiones_ingenuas.csv[39m[38;5;124m"[39m), index[38;5;241m=[39m[38;5;28;01mFalse[39;00m)
+
+File [0;32m/tmp/ipykernel_1327411/3474171440.py:160[0m, in [0;36mlote[0;34m(metodos, indices, escenario, cond)[0m
+[1;32m    158[0m [38;5;250m[39m[38;5;124;03m"""Atajo: ejecuta varios métodos con todas las semillas/calendarios y devuelve {nombre: [resultado por semilla]}."""[39;00m
+[1;32m    159[0m idx [38;5;241m=[39m [38;5;28mlist[39m([38;5;28mrange[39m(CFG[[38;5;124m"[39m[38;5;124mn_semillas[39m[38;5;124m"[39m])) [38;5;28;01mif[39;00m indices [38;5;129;01mis[39;00m [38;5;28;01mNone[39;00m [38;5;28;01melse[39;00m indices; ms [38;5;241m=[39m [38;5;28mlist[39m(metodos[38;5;241m.[39mvalues()) [38;5;28;01mif[39;00m [38;5;28misinstance[39m(metodos, [38;5;28mdict[39m) [38;5;28;01melse[39;00m metodos
+[0;32m--> 160[0m es [38;5;241m=[39m [[38;5;28mdict[39m(m[38;5;241m=[39mm, i[38;5;241m=[39mi, escenario[38;5;241m=[39mescenario, cond[38;5;241m=[39mcond) [38;5;28;01mfor[39;00m m [38;5;129;01min[39;00m ms [38;5;28;01mfor[39;00m i [38;5;129;01min[39;00m idx]; rs [38;5;241m=[39m [43mejecutar_lote[49m[43m([49m[43mes[49m[43m)[49m
+[1;32m    161[0m [38;5;28;01mreturn[39;00m {m[[38;5;124m"[39m[38;5;124mnombre[39m[38;5;124m"[39m]: rs[j [38;5;241m*[39m [38;5;28mlen[39m(idx):(j [38;5;241m+[39m [38;5;241m1[39m) [38;5;241m*[39m [38;5;28mlen[39m(idx)] [38;5;28;01mfor[39;00m j, m [38;5;129;01min[39;00m [38;5;28menumerate[39m(ms)}
+
+File [0;32m/tmp/ipykernel_1327411/3474171440.py:154[0m, in [0;36mejecutar_lote[0;34m(especs, n_trabajos, hilos)[0m
+[1;32m    152[0m             [38;5;28;01mif[39;00m p[38;5;241m.[39mreturncode:      [38;5;66;03m# un reintento (lo ya calculado está en caché); si vuelve a fallar, se detiene[39;00m
+[1;32m    153[0m                 p2 [38;5;241m=[39m lanza(trozo); sal2 [38;5;241m=[39m p2[38;5;241m.[39mcommunicate()[[38;5;241m0[39m]
+[0;32m--> 154[0m                 [38;5;28;01mif[39;00m p2[38;5;241m.[39mreturncode: [38;5;28mprint[39m(sal[38;5;241m.[39mdecode([38;5;124m"[39m[38;5;124mutf8[39m[38;5;124m"[39m, [38;5;124m"[39m[38;5;124mignore[39m[38;5;124m"[39m)[[38;5;241m-[39m[38;5;241m1500[39m:]); [38;5;28mprint[39m(sal2[38;5;241m.[39mdecode([38;5;124m"[39m[38;5;124mutf8[39m[38;5;124m"[39m, [38;5;124m"[39m[38;5;124mignore[39m[38;5;124m"[39m)[[38;5;241m-[39m[38;5;241m3000[39m:]); [38;5;28;01mraise[39;00m [38;5;167;01mRuntimeError[39;00m([38;5;124m"[39m[38;5;124mfalló un trabajador[39m[38;5;124m"[39m)
+[1;32m    155[0m [38;5;28;01mreturn[39;00m [ejecutar([38;5;241m*[39m[38;5;241m*[39me) [38;5;28;01mfor[39;00m e [38;5;129;01min[39;00m especs]
+
+[0;31mRuntimeError[0m: falló un trabajador
+

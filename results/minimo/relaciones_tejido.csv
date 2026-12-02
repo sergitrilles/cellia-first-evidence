@@ -1,0 +1,7 @@
+relacion,n,rho,ic_inf,ic_sup,p
+P1: ganancia (semana) ~ coherencia espacial de las vecinas,25,-0.06923076923076923,-0.42393124130268284,0.2966792149592144,0.7422865391098582
+P1: ganancia (día 1) ~ coherencia espacial de las vecinas,25,-0.009999999999999998,-0.3849008288051528,0.3544960287103141,0.9621615894640947
+ganancia (semana) ~ nº de vecinas enlazadas,25,,,,
+P2: ganancia (semana) ~ nº de dispositivos de la célula,25,0.20004378111247711,-0.2109253772544899,0.5589288163359201,0.3376847350909856
+premisa: corrección predicha por vecinas ~ corrección aprendida sin tejido (células reservadas × semillas),250,-0.025869341909470548,-0.1489159720452452,0.1005492902055214,0.6839723866559497
+P2: ganancia media ~ días desde el nacimiento (1–28),28,-0.17624521072796934,-0.7075316107751511,0.3329804821993246,0.369647392965767

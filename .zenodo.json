@@ -1,0 +1,15 @@
+{
+  "title": "CelLIA: first evidence. Protocol, code, and complete results",
+  "upload_type": "software",
+  "description": "Protocol, code, and complete results of the first experimental tests of CelLIA, a cellular organization of federated learning for the Internet of Things. Includes the frozen protocols and their amendments, the notebooks and scripts, every result table (favorable or not), and the scripts of the figures of the accompanying article. Raw data are not included; they are downloaded from the public sources (Sensor.Community, DWD, Umweltbundesamt).",
+  "creators": [
+    {
+      "name": "Trilles, Sergio",
+      "affiliation": "Institute of New Imaging Technologies, Universitat Jaume I"
+    }
+  ],
+  "license": "MIT",
+  "keywords": ["federated learning", "Internet of Things", "air quality", "low-cost sensors", "spatial estimation", "reproducibility"],
+  "grants": [],
+  "notes": "This work is part of the project PID2022-141813OB-I00 funded by MCIN/AEI/10.13039/501100011033 and by ERDF/EU. Documents, figures, and result tables are licensed under CC BY 4.0 (see LICENSE-docs.md)."
+}

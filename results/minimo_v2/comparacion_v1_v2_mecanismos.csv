@@ -1,0 +1,8 @@
+mecanismo,ayuda_en_v1,perjudica_en_v1,recomendacion_v1,ayuda_en_v2,perjudica_en_v2,recomendacion_v2
+Aportación de dispositivos que solo infieren,—,—,simplificar: CP1 se supera por un efecto distinguible de cero pero menor del 1 %; servirlos por réplica o inferencia delegada basta,—,—,retirar la aportación; servirlos por réplica o inferencia delegada (CP1 no superado)
+Control inmunitario,danio_celda_fallo (+113.0 %),"precision_mae1 (-3.2 %), aislamiento_falso (-100.0 %)",simplificar o replantear (ayuda en unos indicadores y perjudica en otros),exceso_cambio_10d (+9.6 %),aislamiento_falso (-100.0 %),simplificar o replantear (ayuda en unos indicadores y perjudica en otros)
+Correcciones locales,exceso_cambio_10d (+3.4 %),"precision_mae24 (-1.5 %), precision_mae1 (-1.1 %)",simplificar o replantear (ayuda en unos indicadores y perjudica en otros),—,—,retirar del plan o replantear (sin efecto distinguible)
+Ponderación por persistencia,—,—,retirar del plan o replantear (sin efecto distinguible),—,recuperacion_dias_gemela (-20.5 %),retirar o replantear (perjudica)
+Sinapsis funcionales,exceso_cambio_10d (+6.5 %),—,mantener,—,"recuperacion_dias_gemela (-37.3 %), celdas_afectadas (-20.8 %)",retirar o replantear (perjudica)
+Tejido (sinapsis anatómicas),—,—,retirar del plan o replantear (sin efecto distinguible),—,"arranque_semana (-1.2 %), recuperacion_dias (-20.0 %)",retirar o replantear (perjudica)
+Órganos dinámicos (HDBSCAN / ST-DBSCAN),—,—,simplificar: comunidades estáticas (CP2 no superado),—,—,simplificar: comunidades estáticas (CP2 no superado)

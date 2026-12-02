@@ -1,0 +1,2 @@
+[NbConvertApp] Converting notebook 04_solo_inferencia.ipynb to notebook
+[NbConvertApp] Writing 78470 bytes to 04_solo_inferencia.ipynb

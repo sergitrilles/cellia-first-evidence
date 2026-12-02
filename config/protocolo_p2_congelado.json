@@ -1,0 +1,1006 @@
+{
+ "A_centralizado": {
+  "arboles_hgb": {
+   "conj": "propias+organo+idw",
+   "hojas": 15,
+   "iter": 800,
+   "l2": 0.0,
+   "lr": 0.1,
+   "min_hoja": 20,
+   "objetivo": "bruto",
+   "org_def": "lugar",
+   "org_k": 5,
+   "perdida": "absolute_error",
+   "por_organo": false,
+   "vecinos": 8
+  },
+  "extra_trees": {
+   "conj": "propias+organo+idw",
+   "max_feat": 0.6,
+   "min_hoja": 5,
+   "objetivo": "log",
+   "org_def": "entorno",
+   "org_k": 8,
+   "por_organo": false,
+   "prof": null,
+   "vecinos": 16
+  },
+  "idw_referencias": {
+   "dmax_km": 1000000000.0,
+   "potencia": 0.5
+  },
+  "knn_contexto": {
+   "conj": "propias+idw",
+   "objetivo": "log",
+   "org_def": "lugar_entorno",
+   "org_k": 8,
+   "por_organo": false,
+   "vecinos": 32
+  },
+  "kohler": {
+   "base": "vecinos",
+   "org_def": "lugar",
+   "org_k": 3,
+   "perdida_k": "soft_l1",
+   "vecinos": 16
+  },
+  "lineal_huber": {
+   "alpha": 1e-05,
+   "conj": "propias+organo+idw",
+   "epsilon": 1.5,
+   "interacciones": true,
+   "objetivo": "bruto",
+   "org_def": "lugar",
+   "org_k": 5,
+   "por_organo": false,
+   "vecinos": 8
+  },
+  "red_mlp": {
+   "alpha": 0.001,
+   "conj": "solo_organo+idw",
+   "lr": 0.001,
+   "objetivo": "log",
+   "ocultas": [
+    64,
+    32
+   ],
+   "org_def": "entorno",
+   "org_k": 8,
+   "por_organo": false,
+   "vecinos": 8
+  }
+ },
+ "A_federado": {
+  "cellia|lineal": {
+   "alfa": 0.9,
+   "lote": 256,
+   "lr": 0.3,
+   "mu": 0.0,
+   "organos": "entorno8",
+   "pasos": 5,
+   "rondas": 480,
+   "tau": 0.5
+  },
+  "cellia|mlp": {
+   "alfa": 0.97,
+   "lote": 64,
+   "lr": 0.3,
+   "mu": 0.0,
+   "organos": "entorno8",
+   "pasos": 5,
+   "rondas": 480,
+   "tau": 1.0
+  },
+  "central|lineal": {
+   "lote": 64,
+   "lr": 0.3,
+   "pasos": 5,
+   "rondas": 120
+  },
+  "central|mlp": {
+   "lote": 64,
+   "lr": 0.3,
+   "pasos": 20,
+   "rondas": 480
+  },
+  "fedavg|lineal": {
+   "lote": 64,
+   "lr": 0.3,
+   "pasos": 5,
+   "rondas": 480
+  },
+  "fedavg|mlp": {
+   "lote": 256,
+   "lr": 1.0,
+   "pasos": 10,
+   "rondas": 240
+  },
+  "fedprox|lineal": {
+   "lote": 64,
+   "lr": 0.3,
+   "mu": 0.1,
+   "pasos": 5,
+   "rondas": 240
+  },
+  "fedprox|mlp": {
+   "lote": 256,
+   "lr": 1.0,
+   "mu": 0.1,
+   "pasos": 20,
+   "rondas": 480
+  },
+  "jerarquico|lineal": {
+   "beta": 0.5,
+   "kg": 4,
+   "lote": 256,
+   "lr": 0.3,
+   "mu": 0.01,
+   "pasos": 5,
+   "rondas": 120
+  },
+  "jerarquico|mlp": {
+   "beta": 0.7,
+   "kg": 8,
+   "lote": 256,
+   "lr": 1.0,
+   "mu": 0.01,
+   "pasos": 10,
+   "rondas": 480
+  },
+  "local_vecino|lineal": {
+   "kv": 3,
+   "lote": 64,
+   "lr": 0.03,
+   "pasos": 5,
+   "rondas": 60
+  },
+  "local_vecino|mlp": {
+   "kv": 3,
+   "lote": 256,
+   "lr": 0.03,
+   "pasos": 10,
+   "rondas": 120
+  }
+ },
+ "B_deteccion": {
+  "01_umbral_fijo": {
+   "n": 1
+  },
+  "02_z_mad_propio": {
+   "n": 1,
+   "win": 60
+  },
+  "03_cusum": {
+   "k": 2.0,
+   "win": 30
+  },
+  "04_conforme_sensor": {
+   "n": 1,
+   "win": 60
+  },
+  "05_dif_vecinos": {
+   "n": 1,
+   "vec": "k16"
+  },
+  "06_dif_tejido": {
+   "n": 1
+  },
+  "07_moran_local": {
+   "lam": 0.5,
+   "n": 1
+  },
+  "08_getis_ord": {
+   "lam": 1.0,
+   "n": 1
+  },
+  "09_entre_variables": {
+   "n": 1,
+   "win": 60
+  },
+  "10_isolation_forest": {
+   "arboles": 100,
+   "max_muestras": 256,
+   "n": 1,
+   "vec": "k16",
+   "win": 30
+  },
+  "11_autocodificador": {
+   "alpha": 0.0001,
+   "n": 1,
+   "ocultas": [
+    8,
+    4,
+    8
+   ],
+   "vec": "k16",
+   "win": 30
+  },
+  "12_logistica_sup": {
+   "C": 0.01,
+   "n": 1,
+   "vec": "k16",
+   "win": 30
+  },
+  "13_una_senal_persistente": {
+   "n": 2,
+   "vec": "k16",
+   "win": 60
+  },
+  "14_dos_senales": {
+   "n": 1,
+   "vec": "k16",
+   "win": 60
+  },
+  "15_votacion_2de3": {
+   "n": 1,
+   "vec": "k8",
+   "win": 60
+  },
+  "16_moran_y_entre_variables": {
+   "lam": 0.5,
+   "n": 1,
+   "win": 60
+  },
+  "17_cellia_organo": {
+   "cruz": 0.0,
+   "korg": 8,
+   "n": 1,
+   "win": 60,
+   "wl": 2.0
+  },
+  "18_hgb_sup": {
+   "hojas": 31,
+   "iter": 300,
+   "n": 1,
+   "vec": "k16",
+   "win": 30
+  }
+ },
+ "B_respuesta_por_defecto": "e_mediana_geometrica",
+ "C_1h": {
+  "C0|cellia_lkc|lineal": {
+   "alfa": 0.7,
+   "correccion": "sesgo_pendiente",
+   "lam": 1.0,
+   "lote": 256,
+   "lr": 0.3,
+   "mu": 0.0,
+   "organos": "lugar_entorno8",
+   "pasos": 10,
+   "rondas": 480,
+   "tau": 0.25
+  },
+  "C0|cellia_lkc|mlp": {
+   "alfa": 0.5,
+   "correccion": "sesgo",
+   "lam": 1000.0,
+   "lote": 64,
+   "lr": 0.3,
+   "mu": 0.0,
+   "organos": "entorno8",
+   "pasos": 20,
+   "rondas": 480,
+   "tau": 2.0
+  },
+  "C0|cellia|lineal": {
+   "alfa": 0.3,
+   "lote": 256,
+   "lr": 0.1,
+   "mu": 0.0,
+   "organos": "entorno8",
+   "pasos": 20,
+   "rondas": 480,
+   "tau": 1.0
+  },
+  "C0|cellia|mlp": {
+   "alfa": 0.3,
+   "lote": 256,
+   "lr": 1.0,
+   "mu": 0.0,
+   "organos": "lugar_entorno8",
+   "pasos": 10,
+   "rondas": 480,
+   "tau": 0.5
+  },
+  "C0|central|lineal": {
+   "lote": 64,
+   "lr": 0.1,
+   "pasos": 20,
+   "rondas": 480
+  },
+  "C0|central|mlp": {
+   "lote": 64,
+   "lr": 0.3,
+   "pasos": 20,
+   "rondas": 480
+  },
+  "C0|ditto|lineal": {
+   "lote": 64,
+   "lr": 0.1,
+   "mu_d": 0.001,
+   "pasos": 20,
+   "rondas": 240
+  },
+  "C0|ditto|mlp": {
+   "lote": 256,
+   "lr": 0.1,
+   "mu_d": 0.01,
+   "pasos": 20,
+   "rondas": 480
+  },
+  "C0|fedavg_lkc|lineal": {
+   "correccion": "sesgo_pendiente",
+   "lam": 1000.0,
+   "lote": 256,
+   "lr": 0.1,
+   "pasos": 20,
+   "rondas": 480
+  },
+  "C0|fedavg_lkc|mlp": {
+   "correccion": "sesgo_pendiente",
+   "lam": 10.0,
+   "lote": 256,
+   "lr": 0.3,
+   "pasos": 20,
+   "rondas": 480
+  },
+  "C0|fedavg|lineal": {
+   "lote": 64,
+   "lr": 0.3,
+   "pasos": 10,
+   "rondas": 240
+  },
+  "C0|fedavg|mlp": {
+   "lote": 256,
+   "lr": 1.0,
+   "pasos": 20,
+   "rondas": 480
+  },
+  "C0|fedprox|lineal": {
+   "lote": 256,
+   "lr": 0.1,
+   "mu": 0.01,
+   "pasos": 20,
+   "rondas": 480
+  },
+  "C0|fedprox|mlp": {
+   "lote": 256,
+   "lr": 0.3,
+   "mu": 0.01,
+   "pasos": 20,
+   "rondas": 480
+  },
+  "C0|fedrep|lineal": {
+   "lote": 256,
+   "lr": 0.1,
+   "pasos": 20,
+   "rondas": 480
+  },
+  "C0|fedrep|mlp": {
+   "lote": 64,
+   "lr": 0.3,
+   "pasos": 10,
+   "rondas": 480
+  },
+  "C0|jerarquico|lineal": {
+   "beta": 0.9,
+   "kg": 4,
+   "lote": 256,
+   "lr": 0.3,
+   "mu": 0.01,
+   "pasos": 5,
+   "rondas": 480
+  },
+  "C0|jerarquico|mlp": {
+   "beta": 0.7,
+   "kg": 8,
+   "lote": 256,
+   "lr": 1.0,
+   "mu": 0.0,
+   "pasos": 20,
+   "rondas": 120
+  },
+  "C0|local|lineal": {
+   "lote": 256,
+   "lr": 0.1,
+   "pasos": 20,
+   "rondas": 480
+  },
+  "C0|local|mlp": {
+   "lote": 64,
+   "lr": 0.1,
+   "pasos": 5,
+   "rondas": 480
+  },
+  "C2|cellia_lkc|lineal": {
+   "alfa": 0.3,
+   "correccion": "sesgo",
+   "lam": 1000.0,
+   "lote": 256,
+   "lr": 0.03,
+   "mu": 0.01,
+   "organos": "entorno8",
+   "pasos": 10,
+   "rondas": 480,
+   "tau": 1.0
+  },
+  "C2|cellia_lkc|mlp": {
+   "alfa": 0.5,
+   "correccion": "sesgo",
+   "lam": 10000.0,
+   "lote": 256,
+   "lr": 0.3,
+   "mu": 0.0,
+   "organos": "lugar8",
+   "pasos": 10,
+   "rondas": 480,
+   "tau": 2.0
+  },
+  "C2|cellia|lineal": {
+   "alfa": 0.5,
+   "lote": 64,
+   "lr": 0.03,
+   "mu": 0.0,
+   "organos": "entorno8",
+   "pasos": 20,
+   "rondas": 480,
+   "tau": 1.0
+  },
+  "C2|cellia|mlp": {
+   "alfa": 0.5,
+   "lote": 256,
+   "lr": 0.1,
+   "mu": 0.01,
+   "organos": "lugar_entorno8",
+   "pasos": 20,
+   "rondas": 480,
+   "tau": 0.5
+  },
+  "C2|central|lineal": {
+   "lote": 256,
+   "lr": 0.03,
+   "pasos": 20,
+   "rondas": 480
+  },
+  "C2|central|mlp": {
+   "lote": 256,
+   "lr": 0.3,
+   "pasos": 20,
+   "rondas": 480
+  },
+  "C2|ditto|lineal": {
+   "lote": 256,
+   "lr": 0.03,
+   "mu_d": 0.1,
+   "pasos": 20,
+   "rondas": 240
+  },
+  "C2|ditto|mlp": {
+   "lote": 256,
+   "lr": 0.3,
+   "mu_d": 0.1,
+   "pasos": 5,
+   "rondas": 480
+  },
+  "C2|fedavg_lkc|lineal": {
+   "correccion": "sesgo_pendiente",
+   "lam": 1000.0,
+   "lote": 256,
+   "lr": 0.01,
+   "pasos": 20,
+   "rondas": 480
+  },
+  "C2|fedavg_lkc|mlp": {
+   "correccion": "sesgo_pendiente",
+   "lam": 1000.0,
+   "lote": 256,
+   "lr": 1.0,
+   "pasos": 20,
+   "rondas": 240
+  },
+  "C2|fedavg|lineal": {
+   "lote": 64,
+   "lr": 0.01,
+   "pasos": 20,
+   "rondas": 480
+  },
+  "C2|fedavg|mlp": {
+   "lote": 256,
+   "lr": 1.0,
+   "pasos": 20,
+   "rondas": 480
+  },
+  "C2|fedprox|lineal": {
+   "lote": 64,
+   "lr": 0.01,
+   "mu": 0.1,
+   "pasos": 20,
+   "rondas": 480
+  },
+  "C2|fedprox|mlp": {
+   "lote": 64,
+   "lr": 0.3,
+   "mu": 0.1,
+   "pasos": 5,
+   "rondas": 480
+  },
+  "C2|fedrep|lineal": {
+   "lote": 64,
+   "lr": 0.03,
+   "pasos": 5,
+   "rondas": 480
+  },
+  "C2|fedrep|mlp": {
+   "lote": 64,
+   "lr": 0.1,
+   "pasos": 20,
+   "rondas": 480
+  },
+  "C2|jerarquico|lineal": {
+   "beta": 0.0,
+   "kg": 8,
+   "lote": 64,
+   "lr": 0.03,
+   "mu": 0.0,
+   "pasos": 10,
+   "rondas": 480
+  },
+  "C2|jerarquico|mlp": {
+   "beta": 0.9,
+   "kg": 8,
+   "lote": 256,
+   "lr": 0.3,
+   "mu": 0.0,
+   "pasos": 10,
+   "rondas": 480
+  },
+  "C2|local|lineal": {
+   "lote": 256,
+   "lr": 0.03,
+   "pasos": 20,
+   "rondas": 480
+  },
+  "C2|local|mlp": {
+   "lote": 256,
+   "lr": 0.03,
+   "pasos": 10,
+   "rondas": 480
+  }
+ },
+ "C_24h_icon": {
+  "C0|cellia_lkc|lineal": {
+   "alfa": 0.5,
+   "correccion": "sesgo",
+   "lam": 10.0,
+   "lote": 64,
+   "lr": 0.01,
+   "mu": 0.01,
+   "organos": "lugar8",
+   "pasos": 20,
+   "rondas": 120,
+   "tau": 0.25
+  },
+  "C0|cellia_lkc|mlp": {
+   "alfa": 0.7,
+   "correccion": "sesgo",
+   "lam": 1.0,
+   "lote": 64,
+   "lr": 0.3,
+   "mu": 0.01,
+   "organos": "lugar_entorno8",
+   "pasos": 5,
+   "rondas": 60,
+   "tau": 0.5
+  },
+  "C0|cellia|lineal": {
+   "alfa": 0.97,
+   "lote": 256,
+   "lr": 0.03,
+   "mu": 0.01,
+   "organos": "lugar8",
+   "pasos": 10,
+   "rondas": 240,
+   "tau": 1.0
+  },
+  "C0|cellia|mlp": {
+   "alfa": 0.5,
+   "lote": 64,
+   "lr": 1.0,
+   "mu": 0.0,
+   "organos": "lugar8",
+   "pasos": 5,
+   "rondas": 120,
+   "tau": 2.0
+  },
+  "C0|central|lineal": {
+   "lote": 64,
+   "lr": 0.1,
+   "pasos": 10,
+   "rondas": 480
+  },
+  "C0|central|mlp": {
+   "lote": 64,
+   "lr": 0.3,
+   "pasos": 10,
+   "rondas": 240
+  },
+  "C0|ditto|lineal": {
+   "lote": 256,
+   "lr": 0.03,
+   "mu_d": 1.0,
+   "pasos": 10,
+   "rondas": 240
+  },
+  "C0|ditto|mlp": {
+   "lote": 256,
+   "lr": 0.1,
+   "mu_d": 1.0,
+   "pasos": 10,
+   "rondas": 240
+  },
+  "C0|fedavg_lkc|lineal": {
+   "correccion": "sesgo",
+   "lam": 10.0,
+   "lote": 64,
+   "lr": 0.03,
+   "pasos": 5,
+   "rondas": 480
+  },
+  "C0|fedavg_lkc|mlp": {
+   "correccion": "sesgo",
+   "lam": 10.0,
+   "lote": 64,
+   "lr": 0.3,
+   "pasos": 5,
+   "rondas": 60
+  },
+  "C0|fedavg|lineal": {
+   "lote": 256,
+   "lr": 0.03,
+   "pasos": 10,
+   "rondas": 480
+  },
+  "C0|fedavg|mlp": {
+   "lote": 64,
+   "lr": 1.0,
+   "pasos": 5,
+   "rondas": 60
+  },
+  "C0|fedprox|lineal": {
+   "lote": 256,
+   "lr": 0.03,
+   "mu": 0.001,
+   "pasos": 5,
+   "rondas": 480
+  },
+  "C0|fedprox|mlp": {
+   "lote": 64,
+   "lr": 1.0,
+   "mu": 0.001,
+   "pasos": 5,
+   "rondas": 60
+  },
+  "C0|fedrep|lineal": {
+   "lote": 64,
+   "lr": 0.03,
+   "pasos": 5,
+   "rondas": 480
+  },
+  "C0|fedrep|mlp": {
+   "lote": 64,
+   "lr": 0.01,
+   "pasos": 5,
+   "rondas": 120
+  },
+  "C0|jerarquico|lineal": {
+   "beta": 0.5,
+   "kg": 2,
+   "lote": 256,
+   "lr": 0.01,
+   "mu": 0.0,
+   "pasos": 20,
+   "rondas": 240
+  },
+  "C0|jerarquico|mlp": {
+   "beta": 0.3,
+   "kg": 16,
+   "lote": 64,
+   "lr": 1.0,
+   "mu": 0.01,
+   "pasos": 20,
+   "rondas": 60
+  },
+  "C0|local|lineal": {
+   "lote": 256,
+   "lr": 0.01,
+   "pasos": 10,
+   "rondas": 60
+  },
+  "C0|local|mlp": {
+   "lote": 256,
+   "lr": 0.03,
+   "pasos": 5,
+   "rondas": 60
+  },
+  "C4|cellia_lkc|lineal": {
+   "alfa": 0.9,
+   "correccion": "sesgo_pendiente",
+   "lam": 100.0,
+   "lote": 256,
+   "lr": 0.03,
+   "mu": 0.0,
+   "organos": "entorno8",
+   "pasos": 20,
+   "rondas": 240,
+   "tau": 0.25
+  },
+  "C4|cellia_lkc|mlp": {
+   "alfa": 0.5,
+   "correccion": "sesgo_pendiente",
+   "lam": 100.0,
+   "lote": 64,
+   "lr": 0.3,
+   "mu": 0.01,
+   "organos": "lugar_entorno8",
+   "pasos": 20,
+   "rondas": 120,
+   "tau": 0.5
+  },
+  "C4|cellia|lineal": {
+   "alfa": 0.1,
+   "lote": 64,
+   "lr": 0.01,
+   "mu": 0.0,
+   "organos": "lugar8",
+   "pasos": 20,
+   "rondas": 480,
+   "tau": 0.25
+  },
+  "C4|cellia|mlp": {
+   "alfa": 0.7,
+   "lote": 64,
+   "lr": 0.1,
+   "mu": 0.01,
+   "organos": "entorno8",
+   "pasos": 5,
+   "rondas": 480,
+   "tau": 0.5
+  },
+  "C4|central|lineal": {
+   "lote": 256,
+   "lr": 0.03,
+   "pasos": 20,
+   "rondas": 480
+  },
+  "C4|central|mlp": {
+   "lote": 64,
+   "lr": 0.1,
+   "pasos": 20,
+   "rondas": 480
+  },
+  "C4|ditto|lineal": {
+   "lote": 256,
+   "lr": 0.03,
+   "mu_d": 0.1,
+   "pasos": 20,
+   "rondas": 240
+  },
+  "C4|ditto|mlp": {
+   "lote": 256,
+   "lr": 0.03,
+   "mu_d": 0.1,
+   "pasos": 20,
+   "rondas": 240
+  },
+  "C4|fedavg_lkc|lineal": {
+   "correccion": "sesgo_pendiente",
+   "lam": 100.0,
+   "lote": 64,
+   "lr": 0.03,
+   "pasos": 10,
+   "rondas": 480
+  },
+  "C4|fedavg_lkc|mlp": {
+   "correccion": "sesgo_pendiente",
+   "lam": 1.0,
+   "lote": 256,
+   "lr": 0.3,
+   "pasos": 5,
+   "rondas": 480
+  },
+  "C4|fedavg|lineal": {
+   "lote": 64,
+   "lr": 0.01,
+   "pasos": 20,
+   "rondas": 480
+  },
+  "C4|fedavg|mlp": {
+   "lote": 64,
+   "lr": 0.3,
+   "pasos": 5,
+   "rondas": 480
+  },
+  "C4|fedprox|lineal": {
+   "lote": 64,
+   "lr": 0.01,
+   "mu": 0.1,
+   "pasos": 20,
+   "rondas": 480
+  },
+  "C4|fedprox|mlp": {
+   "lote": 64,
+   "lr": 0.3,
+   "mu": 0.1,
+   "pasos": 5,
+   "rondas": 480
+  },
+  "C4|fedrep|lineal": {
+   "lote": 64,
+   "lr": 0.03,
+   "pasos": 5,
+   "rondas": 480
+  },
+  "C4|fedrep|mlp": {
+   "lote": 64,
+   "lr": 0.3,
+   "pasos": 10,
+   "rondas": 480
+  },
+  "C4|jerarquico|lineal": {
+   "beta": 0.0,
+   "kg": 8,
+   "lote": 64,
+   "lr": 0.03,
+   "mu": 0.0,
+   "pasos": 10,
+   "rondas": 480
+  },
+  "C4|jerarquico|mlp": {
+   "beta": 0.3,
+   "kg": 16,
+   "lote": 64,
+   "lr": 0.3,
+   "mu": 0.0,
+   "pasos": 5,
+   "rondas": 240
+  },
+  "C4|local|lineal": {
+   "lote": 256,
+   "lr": 0.01,
+   "pasos": 20,
+   "rondas": 480
+  },
+  "C4|local|mlp": {
+   "lote": 64,
+   "lr": 0.03,
+   "pasos": 5,
+   "rondas": 480
+  }
+ },
+ "MDE_A_federado_C": {
+  "cellia_vs_fedavg|lineal": 0.181,
+  "cellia_vs_fedavg|mlp": 0.0763,
+  "cellia_vs_fedprox|lineal": 0.1948,
+  "cellia_vs_fedprox|mlp": 0.1105,
+  "cellia_vs_jerarquico|lineal": 0.1498,
+  "cellia_vs_jerarquico|mlp": 0.1081
+ },
+ "R": {
+  "res6|E0_region": {},
+  "res6|E1_idw": {
+   "k": 32,
+   "p": 1
+  },
+  "res6|E2_kriging": {
+   "k": 8
+  },
+  "res6|E3_tejido": {
+   "anillo": 3
+  },
+  "res6|E4_organo": {
+   "k": 4,
+   "wl": 8.0
+  },
+  "res6|E5_lkc_cellia": {
+   "hojas": 7,
+   "iter": 100,
+   "lr": 0.03,
+   "min_hoja": 500,
+   "org_k": 4,
+   "org_wl": 2.0
+  },
+  "res6|E6_lkc_sin_organo": {
+   "hojas": 15,
+   "iter": 100,
+   "lr": 0.03,
+   "min_hoja": 20
+  },
+  "res7|E0_region": {},
+  "res7|E1_idw": {
+   "k": 64,
+   "p": 0.5
+  },
+  "res7|E2_kriging": {
+   "k": 96
+  },
+  "res7|E3_tejido": {
+   "anillo": 6
+  },
+  "res7|E4_organo": {
+   "k": 4,
+   "wl": 8.0
+  },
+  "res7|E5_lkc_cellia": {
+   "hojas": 7,
+   "iter": 100,
+   "lr": 0.03,
+   "min_hoja": 500,
+   "org_k": 4,
+   "org_wl": 2.0
+  },
+  "res7|E6_lkc_sin_organo": {
+   "hojas": 7,
+   "iter": 100,
+   "lr": 0.03,
+   "min_hoja": 500
+  },
+  "res8|E0_region": {},
+  "res8|E1_idw": {
+   "k": 64,
+   "p": 0.5
+  },
+  "res8|E2_kriging": {
+   "k": 96
+  },
+  "res8|E3_tejido": {
+   "anillo": 6
+  },
+  "res8|E4_organo": {
+   "k": 8,
+   "wl": 8.0
+  },
+  "res8|E5_lkc_cellia": {
+   "hojas": 7,
+   "iter": 100,
+   "lr": 0.03,
+   "min_hoja": 500,
+   "org_k": 2,
+   "org_wl": 8.0
+  },
+  "res8|E6_lkc_sin_organo": {
+   "hojas": 15,
+   "iter": 100,
+   "lr": 0.03,
+   "min_hoja": 500
+  },
+  "res9|E0_region": {},
+  "res9|E1_idw": {
+   "k": 128,
+   "p": 0.5
+  },
+  "res9|E2_kriging": {
+   "k": 96
+  },
+  "res9|E3_tejido": {
+   "anillo": 6
+  },
+  "res9|E4_organo": {
+   "k": 8,
+   "wl": 8.0
+  },
+  "res9|E5_lkc_cellia": {
+   "hojas": 15,
+   "iter": 100,
+   "lr": 0.03,
+   "min_hoja": 20,
+   "org_k": 16,
+   "org_wl": 2.0
+  },
+  "res9|E6_lkc_sin_organo": {
+   "hojas": 15,
+   "iter": 100,
+   "lr": 0.03,
+   "min_hoja": 20
+  }
+ }
+}

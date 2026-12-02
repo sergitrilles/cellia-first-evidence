@@ -1,0 +1,2 @@
+[NbConvertApp] Converting notebook 09_organismo.ipynb to notebook
+[NbConvertApp] Writing 267126 bytes to 09_organismo.ipynb

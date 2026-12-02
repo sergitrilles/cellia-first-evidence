@@ -1,0 +1,16 @@
+fecha,escala,notebook,experimento,motivo,ejecucion
+2026-11-26T09:59:48,dev,5,premisa del tejido,"las correcciones de células vecinas no muestran autocorrelación espacial significativa en el periodo estable; se sigue midiendo, pero la premisa no se cumple",depuración (escala dev)
+2026-11-26T10:12:51,dev,4,aportación de dispositivos que solo infieren (prototipos),CP1 no superado: el error de la célula no baja de forma significativa o el de los entrenables sube,depuración (escala dev)
+2026-11-26T10:29:14,dev,3,"corrección local (desplazamiento) frente a no corregir, periodo estable","no mejora al modelo comunitario: -0.03 % [-0.25, +0.19]; se mantiene la más pequeña como soporte del tejido y se vuelve a medir en las ablaciones",depuración (escala dev)
+2026-11-26T10:47:48,dev,6,CoI-FL (coifl_hdbscan) frente a la mejor línea base (fedavg),"CP2 no superado: mejora +0.34 % [-0.31, +1.12] en células no IID",depuración (escala dev)
+2026-11-26T11:01:34,dev,8,control inmunitario frente a agregación robusta,CP3 no superado,depuración (escala dev)
+2026-11-26T15:58:40,minimo,6,CoI-FL (coifl_hdbscan) frente a la mejor línea base (fedavg),"CP2 no superado: mejora -1.16 % [-1.94, -0.50] en células no IID",DESCARTADA: ejecución con comunidades estáticas degeneradas (hora local del portátil)
+2026-11-26T17:16:44,minimo,8,control inmunitario frente a agregación robusta,"CP3 no superado: los fallos inyectados apenas elevan el error de las células sanas con ningún método, no hay propagación que contener",DESCARTADA: ejecución con comunidades estáticas degeneradas (hora local del portátil)
+2026-11-26T18:33:31,minimo,3,"corrección local (desplazamiento) frente a no corregir, periodo estable","no mejora al modelo comunitario: -1.40 % [-1.54, -1.27]; se mantiene la más pequeña como soporte del tejido y se vuelve a medir en las ablaciones",válida: ejecución final en elcano (hora UTC del servidor)
+2026-11-26T18:41:29,minimo,5,premisa del tejido,"las correcciones de células vecinas no muestran autocorrelación espacial significativa en el periodo estable; se sigue midiendo, pero la premisa no se cumple",válida: ejecución final en elcano (hora UTC del servidor)
+2026-11-26T19:12:14,minimo,6,CoI-FL (coifl_stdbscan) frente a la mejor línea base (fedavg),"CP2 no superado: mejora -1.35 % [-2.04, -0.48] en células no IID",válida: ejecución final en elcano (hora UTC del servidor)
+2026-11-27T01:25:21,dev_v2,3,"corrección local (agrupamiento parcial) frente a no corregir, periodo estable","no mejora al modelo comunitario: -0.02 % [-0.07, +0.03]; se mantiene la más pequeña como soporte del tejido y se vuelve a medir en las ablaciones",
+2026-11-27T01:26:10,dev_v2,4,aportación de dispositivos que solo infieren (prototipos),CP1 no superado: el error de la célula no baja de forma significativa o el de los entrenables sube,
+2026-11-27T01:26:21,dev_v2,5,premisa del tejido,"las correcciones de células vecinas no muestran autocorrelación espacial significativa en el periodo estable; se sigue midiendo, pero la premisa no se cumple",
+2026-11-27T01:29:36,dev_v2,6,CoI-FL (coifl_stdbscan) frente a la mejor línea base (fedavg),"CP2 no superado: mejora +0.70 % [-0.05, +1.68] en células no IID",
+2026-11-27T01:32:51,dev_v2,08,control inmunitario frente a agregación robusta,CP3 no superado,
