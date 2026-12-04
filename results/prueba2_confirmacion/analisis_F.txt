@@ -1,0 +1,41 @@
+pred unidad    region   regimen                                 comparacion                   tipo    n     dif   ic_lo   ic_hi      p    valoracion  sensores  mejor_en  p_holm   valoracion_holm
+  P1      F frankfurt congelado              cellia|lineal − fedprox|lineal        no_inferioridad   10  0.0182 -0.1065  0.1825 0.6250   no cumplida       NaN       NaN     NaN       no cumplida
+  P2      F frankfurt congelado  cellia|lineal − cellia_sin_sinapsis|lineal            direccional   10 -0.1813 -0.3369 -0.0376 0.0488      cumplida       NaN       NaN  0.4395 cumplida sin Holm
+  P2      F frankfurt congelado        cellia|mlp − cellia_sin_sinapsis|mlp            direccional   10 -0.1826 -0.2586 -0.1121 0.0020      cumplida       NaN       NaN  0.0234          cumplida
+  P3      F frankfurt congelado               arbol_global − fedprox|lineal        no_inferioridad   10 -0.2448 -0.5437 -0.0286 0.0840      cumplida       NaN       NaN     NaN          cumplida
+  P4      F frankfurt congelado              −(arbol_cellia − arbol_global)            direccional   10  0.0495 -0.0127  0.1273 0.2754 indeterminada       NaN       NaN  1.0000     indeterminada
+  P5      F frankfurt congelado             arbol_global_res − arbol_global        no_inferioridad   10  0.0059 -0.0308  0.0481 0.7500   no cumplida       NaN       NaN     NaN       no cumplida
+  P1      F frankfurt     anual              cellia|lineal − fedprox|lineal        no_inferioridad   10 -0.0484 -0.1028  0.0091 0.1602      cumplida       NaN       NaN     NaN          cumplida
+  P2      F frankfurt     anual  cellia|lineal − cellia_sin_sinapsis|lineal            direccional   10 -0.2319 -0.4098 -0.0644 0.0273      cumplida       NaN       NaN  0.2734 cumplida sin Holm
+  P2      F frankfurt     anual        cellia|mlp − cellia_sin_sinapsis|mlp            direccional   10 -0.1515 -0.2498 -0.0345 0.0488      cumplida       NaN       NaN  0.4395 cumplida sin Holm
+  P3      F frankfurt     anual               arbol_global − fedprox|lineal        no_inferioridad   10 -0.1852 -0.3163 -0.0600 0.0195      cumplida       NaN       NaN     NaN          cumplida
+  P4      F frankfurt     anual              −(arbol_cellia − arbol_global)            direccional   10  0.0234 -0.0371  0.0879 0.6953 indeterminada       NaN       NaN  1.0000     indeterminada
+  P5      F frankfurt     anual             arbol_global_res − arbol_global        no_inferioridad   10 -0.0052 -0.0133  0.0008 0.5000      cumplida       NaN       NaN     NaN          cumplida
+  P6      F frankfurt congelado                 17 − 03 (fallos detectados)            direccional 1010 -0.0386 -0.0649 -0.0132 0.0036      cumplida     196.0       NaN  0.0395          cumplida
+  P7      F frankfurt congelado           19 − 03 (cambios reales marcados)            direccional 1345 -0.1175 -0.1556 -0.0857 0.0000      cumplida     171.0       NaN  0.0000          cumplida
+  P6      F frankfurt     anual                 17 − 03 (fallos detectados)            direccional 1033 -0.0174 -0.0391  0.0039 0.0905 indeterminada     461.0       NaN  0.6335     indeterminada
+  P7      F frankfurt     anual           19 − 03 (cambios reales marcados)            direccional 1390 -0.1158 -0.1438 -0.0892 0.0000      cumplida     486.0       NaN  0.0000          cumplida
+  P8      F frankfurt congelado                                res8 E5 − E2            direccional   50 -0.0231 -0.0525  0.0020 0.5786 indeterminada       NaN       NaN  1.0000     indeterminada
+  P9      F frankfurt congelado                         res8 E7_E6 − E1_idw        no_inferioridad   50 -0.0017 -0.0063  0.0029 0.7449      cumplida       NaN       NaN     NaN          cumplida
+  P8      F frankfurt congelado                                res9 E5 − E2            direccional   55 -0.0401 -0.0901  0.0001 0.5080 indeterminada       NaN       NaN  1.0000     indeterminada
+  P9      F frankfurt congelado                         res9 E7_E6 − E1_idw        no_inferioridad   55  0.0007 -0.0036  0.0054 0.4508   no cumplida       NaN       NaN     NaN       no cumplida
+  P8      F frankfurt     anual                                res8 E5 − E2            direccional   50 -0.0405 -0.0804 -0.0068 0.2151      cumplida       NaN       NaN  1.0000 cumplida sin Holm
+  P9      F frankfurt     anual              res8 E7_E6 − E6_lkc_sin_organo        no_inferioridad   50 -0.0037 -0.0180  0.0111 0.3673   no cumplida       NaN       NaN     NaN       no cumplida
+  P8      F frankfurt     anual                                res9 E5 − E2            direccional   55 -0.0265 -0.0628  0.0049 0.6570 indeterminada       NaN       NaN  1.0000     indeterminada
+  P9      F frankfurt     anual                         res9 E7_E6 − E1_idw        no_inferioridad   55 -0.0013 -0.0048  0.0022 0.2835      cumplida       NaN       NaN     NaN          cumplida
+ P10      F frankfurt      2025                ditto|lineal − cellia|lineal   direccional (5 de 5)    5 -0.0764 -0.1179 -0.0535    NaN      cumplida       NaN       5.0     NaN          cumplida
+ P11      F frankfurt      2025 cellia_rep − cellia (media de lineal y MLP) direccional (≥ 4 de 5)    5 -0.0526 -0.0997 -0.0225    NaN      cumplida       NaN       5.0     NaN          cumplida
+
+Resumen:
+pred  unidad
+P1    F                    no cumplida:1, cumplida:1
+P10   F                                   cumplida:1
+P11   F                                   cumplida:1
+P2    F              cumplida sin Holm:3, cumplida:1
+P3    F                                   cumplida:2
+P4    F                              indeterminada:2
+P5    F                    no cumplida:1, cumplida:1
+P6    F                  cumplida:1, indeterminada:1
+P7    F                                   cumplida:2
+P8    F         indeterminada:3, cumplida sin Holm:1
+P9    F                    cumplida:2, no cumplida:2

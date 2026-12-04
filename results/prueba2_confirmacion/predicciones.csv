@@ -1,0 +1,27 @@
+pred,unidad,region,regimen,comparacion,tipo,n,dif,ic_lo,ic_hi,margen,p,valoracion,sensores,mejor_en,p_holm,valoracion_holm
+P1,F,frankfurt,congelado,cellia|lineal − fedprox|lineal,no_inferioridad,10,0.018205539385477577,-0.10652431716521588,0.1824672946333882,0.05,0.625,no cumplida,,,,no cumplida
+P2,F,frankfurt,congelado,cellia|lineal − cellia_sin_sinapsis|lineal,direccional,10,-0.18130297660827643,-0.3369269941250484,-0.03762275328238822,,0.048828125,cumplida,,,0.439453125,cumplida sin Holm
+P2,F,frankfurt,congelado,cellia|mlp − cellia_sin_sinapsis|mlp,direccional,10,-0.18260292609532683,-0.2585711684823037,-0.11206895341475806,,0.001953125,cumplida,,,0.0234375,cumplida
+P3,F,frankfurt,congelado,arbol_global − fedprox|lineal,no_inferioridad,10,-0.24483484146134388,-0.5436711398348272,-0.028619182984795072,0.05,0.083984375,cumplida,,,,cumplida
+P4,F,frankfurt,congelado,−(arbol_cellia − arbol_global),direccional,10,0.049487819083154284,-0.012729554095051832,0.12728109624023143,,0.275390625,indeterminada,,,1.0,indeterminada
+P5,F,frankfurt,congelado,arbol_global_res − arbol_global,no_inferioridad,10,0.005854316734264575,-0.03084527962418073,0.04807688479754628,0.03,0.75,no cumplida,,,,no cumplida
+P1,F,frankfurt,anual,cellia|lineal − fedprox|lineal,no_inferioridad,10,-0.04840117080344094,-0.10280596120489967,0.009058399030731728,0.05,0.16015625,cumplida,,,,cumplida
+P2,F,frankfurt,anual,cellia|lineal − cellia_sin_sinapsis|lineal,direccional,10,-0.23188897652758497,-0.40981005279554267,-0.06442350164883673,,0.02734375,cumplida,,,0.2734375,cumplida sin Holm
+P2,F,frankfurt,anual,cellia|mlp − cellia_sin_sinapsis|mlp,direccional,10,-0.15149562226401436,-0.24984745945367542,-0.0345370843758186,,0.048828125,cumplida,,,0.439453125,cumplida sin Holm
+P3,F,frankfurt,anual,arbol_global − fedprox|lineal,no_inferioridad,10,-0.18519669800721636,-0.3163070343505048,-0.06003953219300287,0.05,0.01953125,cumplida,,,,cumplida
+P4,F,frankfurt,anual,−(arbol_cellia − arbol_global),direccional,10,0.023448499871226772,-0.037137731608420314,0.08789345779936422,,0.6953125,indeterminada,,,1.0,indeterminada
+P5,F,frankfurt,anual,arbol_global_res − arbol_global,no_inferioridad,10,-0.0051974784956989924,-0.013273953290533524,0.0008191261725463584,0.03,0.5,cumplida,,,,cumplida
+P6,F,frankfurt,congelado,17 − 03 (fallos detectados),direccional,1010,-0.03861386138613861,-0.06489705433592417,-0.01315723019670389,,0.0035871960174832297,cumplida,196.0,,0.03945915619231553,cumplida
+P7,F,frankfurt,congelado,19 − 03 (cambios reales marcados),direccional,1345,-0.11747211895910781,-0.1555733218719737,-0.08571428571428572,,1.576655252649282e-11,cumplida,171.0,,2.0496518284440664e-10,cumplida
+P6,F,frankfurt,anual,17 − 03 (fallos detectados),direccional,1033,-0.017424975798644726,-0.03910215473899733,0.003910259908490609,,0.09049346382840578,indeterminada,461.0,,0.6334542467988404,indeterminada
+P7,F,frankfurt,anual,19 − 03 (cambios reales marcados),direccional,1390,-0.1158273381294964,-0.14377025264865495,-0.08920923138008484,,1.7304742755153418e-15,cumplida,486.0,,2.4226639857214785e-14,cumplida
+P8,F,frankfurt,congelado,res8 E5 − E2,direccional,50,-0.023138789385557176,-0.052460530422627924,0.0019953776672482527,,0.5786292137562761,indeterminada,,,1.0,indeterminada
+P9,F,frankfurt,congelado,res8 E7_E6 − E1_idw,no_inferioridad,50,-0.0016641940639372165,-0.006328153470076837,0.0029453977183894215,0.005,0.7448958960780061,cumplida,,,,cumplida
+P8,F,frankfurt,congelado,res9 E5 − E2,direccional,55,-0.040120278840715236,-0.09014940023422242,7.362357933414668e-05,,0.5080319091242109,indeterminada,,,1.0,indeterminada
+P9,F,frankfurt,congelado,res9 E7_E6 − E1_idw,no_inferioridad,55,0.0006803101764993026,-0.003628681640621902,0.005373711869225262,0.005,0.4508075868857597,no cumplida,,,,no cumplida
+P8,F,frankfurt,anual,res8 E5 − E2,direccional,50,-0.04051501244306564,-0.08040418291091919,-0.006771189860999571,,0.215052456193769,cumplida,,,1.0,cumplida sin Holm
+P9,F,frankfurt,anual,res8 E7_E6 − E6_lkc_sin_organo,no_inferioridad,50,-0.003681540315316566,-0.018006465986558817,0.011109212370773005,0.005,0.3673427625704484,no cumplida,,,,no cumplida
+P8,F,frankfurt,anual,res9 E5 − E2,direccional,55,-0.026535420390692625,-0.06284763171591541,0.004913342608646916,,0.6569969960849641,indeterminada,,,1.0,indeterminada
+P9,F,frankfurt,anual,res9 E7_E6 − E1_idw,no_inferioridad,55,-0.0012970627612097307,-0.004754253761754881,0.00223931213255049,0.005,0.28351608756543767,cumplida,,,,cumplida
+P10,F,frankfurt,2025,ditto|lineal − cellia|lineal,direccional (5 de 5),5,-0.07644592656975698,-0.11786897977193211,-0.053489694330427495,,,cumplida,,5.0,,cumplida
+P11,F,frankfurt,2025,cellia_rep − cellia (media de lineal y MLP),direccional (≥ 4 de 5),5,-0.052639205006379974,-0.09969111283620213,-0.022474222050772985,,,cumplida,,5.0,,cumplida

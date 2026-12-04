@@ -69,3 +69,13 @@ Una segunda prueba, con 4 bloques (A calibración, R celdas vacías, B detecció
 **En una línea:**
 - **Funcionan** la LKC latente (mejor que el kriging en celdas vacías), la corrección local por célula y, débilmente, la organización federada (nunca peor que el FL estándar).
 - **No funcionan** el órgano como contexto ni el sistema inmunitario: este no se generaliza a otra ciudad.
+
+## Confirmación registrada (diciembre de 2026): Fráncfort
+
+Once predicciones derivadas de la prueba 2 se registraron antes de descargar ningún dato nuevo (`docs/registro_confirmacion.md`, huellas en `docs/registro_confirmacion.sha256`) y se evaluaron una sola vez en una tercera región, Fráncfort (2022–2025), con las configuraciones congeladas y sin ajustar nada. La parte del año 2026 queda aplazada hasta que se puedan descargar esos datos.
+
+- Cobertura, publicada antes de evaluar: `docs/cobertura_frankfurt.md`.
+- Resultados: `docs/resultados_confirmacion.md` y §8 de `docs/informe_final_prueba2.md`.
+- Código, salidas de la evaluación y análisis: `results/prueba2_confirmacion/`.
+
+De los 26 contrastes, 12 se cumplen, 4 se cumplen sin la corrección de Holm, 6 quedan indeterminados y 4 no se cumplen.

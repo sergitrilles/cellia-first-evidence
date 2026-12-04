@@ -1,0 +1,148 @@
+organo,conj,modelo,pliegue,mae,region,corte,fin
+kmeans_firma_k16,S1 sensor+IDW,hgb,UBA-DEHE001,1.29914122382979,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S1 sensor+IDW,hgb,UBA-DEHE008,1.0623444713414516,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S1 sensor+IDW,hgb,UBA-DEHE040,1.010837263205843,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S1 sensor+IDW,hgb,UBA-DEHE041,1.6552455101105417,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S1 sensor+IDW,hgb,UBA-DEHE135,1.1667233624384186,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S1 sensor+IDW,hgb,UBA-DERP009,3.179650275610765,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S1 sensor+IDW,hgb,UBA-DERP010,3.979833874138338,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S1 sensor+IDW,et,UBA-DEHE001,1.4298251567541609,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S1 sensor+IDW,et,UBA-DEHE008,1.0922795641306309,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S1 sensor+IDW,et,UBA-DEHE040,1.1210503350345107,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S1 sensor+IDW,et,UBA-DEHE041,2.211487837875512,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S1 sensor+IDW,et,UBA-DEHE135,1.18464888493817,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S1 sensor+IDW,et,UBA-DERP009,2.186495621038324,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S1 sensor+IDW,et,UBA-DERP010,4.068813896092329,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S2 +región,hgb,UBA-DEHE001,1.3225567014772834,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S2 +región,hgb,UBA-DEHE008,1.05328308509676,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S2 +región,hgb,UBA-DEHE040,1.0189602226162322,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S2 +región,hgb,UBA-DEHE041,1.6921053883337465,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S2 +región,hgb,UBA-DEHE135,1.152498465732418,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S2 +región,hgb,UBA-DERP009,2.941257535141733,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S2 +región,hgb,UBA-DERP010,3.9014011125213384,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S2 +región,et,UBA-DEHE001,1.4500335831563427,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S2 +región,et,UBA-DEHE008,1.0896557222036927,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S2 +región,et,UBA-DEHE040,1.0450293852743548,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S2 +región,et,UBA-DEHE041,1.9001887883209843,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S2 +región,et,UBA-DEHE135,1.1653659727587715,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S2 +región,et,UBA-DERP009,2.0198175789087824,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S2 +región,et,UBA-DERP010,4.091501348230995,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S3 +vecinos,hgb,UBA-DEHE001,1.2794844546934772,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S3 +vecinos,hgb,UBA-DEHE008,1.0592440403239758,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S3 +vecinos,hgb,UBA-DEHE040,1.3840938028395384,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S3 +vecinos,hgb,UBA-DEHE041,1.9767990117328038,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S3 +vecinos,hgb,UBA-DEHE135,1.2393150474027317,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S3 +vecinos,hgb,UBA-DERP009,2.5994320132019797,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S3 +vecinos,hgb,UBA-DERP010,4.024106293107437,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S3 +vecinos,et,UBA-DEHE001,1.4514647508682401,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S3 +vecinos,et,UBA-DEHE008,1.1009166265338455,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S3 +vecinos,et,UBA-DEHE040,1.5438694376422988,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S3 +vecinos,et,UBA-DEHE041,3.092874475364858,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S3 +vecinos,et,UBA-DEHE135,1.2852705805974975,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S3 +vecinos,et,UBA-DERP009,1.9959935672004467,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S3 +vecinos,et,UBA-DERP010,4.476813334926099,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S4 +órgano,hgb,UBA-DEHE001,1.3224200153657344,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S4 +órgano,hgb,UBA-DEHE008,1.0677705647894364,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S4 +órgano,hgb,UBA-DEHE040,1.0253976587212938,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S4 +órgano,hgb,UBA-DEHE041,1.6925715759897386,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S4 +órgano,hgb,UBA-DEHE135,1.1443284401629596,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S4 +órgano,hgb,UBA-DERP009,2.875657287702424,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S4 +órgano,hgb,UBA-DERP010,3.8882937387085725,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S4 +órgano,et,UBA-DEHE001,1.4127397804818131,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S4 +órgano,et,UBA-DEHE008,1.0993013337653228,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S4 +órgano,et,UBA-DEHE040,1.0611450872955506,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S4 +órgano,et,UBA-DEHE041,1.974339670692517,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S4 +órgano,et,UBA-DEHE135,1.15882218596362,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S4 +órgano,et,UBA-DERP009,1.9352396645913457,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S4 +órgano,et,UBA-DERP010,4.024748848928584,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,UBA-DEHE001,1.2712818137824602,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,UBA-DEHE008,1.1255266734294436,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,UBA-DEHE040,1.3044836083122147,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,UBA-DEHE041,2.044352947026064,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,UBA-DEHE135,1.2146522636872714,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,UBA-DERP009,2.4006202019685334,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,hgb,UBA-DERP010,4.009985502884904,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,et,UBA-DEHE001,1.3735001291363513,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,et,UBA-DEHE008,1.0939891063280873,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,et,UBA-DEHE040,1.3083617643055938,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,et,UBA-DEHE041,2.7566532090864344,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,et,UBA-DEHE135,1.2871042515325157,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,et,UBA-DERP009,1.9425994211432251,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S5 +vecinos+órgano,et,UBA-DERP010,4.326684726454899,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S6 +vecinos+región,hgb,UBA-DEHE001,1.2681793198074534,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S6 +vecinos+región,hgb,UBA-DEHE008,1.1026420019348402,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S6 +vecinos+región,hgb,UBA-DEHE040,1.3462382694794979,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S6 +vecinos+región,hgb,UBA-DEHE041,1.9274321556057727,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S6 +vecinos+región,hgb,UBA-DEHE135,1.2341135037932531,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S6 +vecinos+región,hgb,UBA-DERP009,2.7573521525721665,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S6 +vecinos+región,hgb,UBA-DERP010,4.053927413801806,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S6 +vecinos+región,et,UBA-DEHE001,1.3918186036002234,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S6 +vecinos+región,et,UBA-DEHE008,1.08416736187936,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S6 +vecinos+región,et,UBA-DEHE040,1.2408417692426703,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S6 +vecinos+región,et,UBA-DEHE041,2.3301211282741137,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S6 +vecinos+región,et,UBA-DEHE135,1.268860732490746,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S6 +vecinos+región,et,UBA-DERP009,1.9113269496780243,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S6 +vecinos+región,et,UBA-DERP010,4.3420730593609,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S7 +vecinos+celda,hgb,UBA-DEHE001,1.256957065576458,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S7 +vecinos+celda,hgb,UBA-DEHE008,1.0762339287834513,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S7 +vecinos+celda,hgb,UBA-DEHE040,1.4534760580650197,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S7 +vecinos+celda,hgb,UBA-DEHE041,1.931888466940623,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S7 +vecinos+celda,hgb,UBA-DEHE135,1.2286242169493555,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S7 +vecinos+celda,hgb,UBA-DERP009,2.4552073181613494,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S7 +vecinos+celda,hgb,UBA-DERP010,4.028926087273237,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S7 +vecinos+celda,et,UBA-DEHE001,1.423984758575867,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S7 +vecinos+celda,et,UBA-DEHE008,1.094579315473023,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S7 +vecinos+celda,et,UBA-DEHE040,1.5724930441813814,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S7 +vecinos+celda,et,UBA-DEHE041,3.099427782578399,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S7 +vecinos+celda,et,UBA-DEHE135,1.2766180700898828,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S7 +vecinos+celda,et,UBA-DERP009,2.0248636417253856,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S7 +vecinos+celda,et,UBA-DERP010,4.409899252012492,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEHE001,1.2334861967227195,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEHE008,1.1228718292056041,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEHE040,1.4465477665347692,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEHE041,2.047993405197616,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,UBA-DEHE135,1.2025456199903197,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,UBA-DERP009,2.642660661485018,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,hgb,UBA-DERP010,4.005975280360482,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,UBA-DEHE001,1.362536087140997,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,UBA-DEHE008,1.0975472887598563,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,UBA-DEHE040,1.299988418975452,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,UBA-DEHE041,2.7739989880557685,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,UBA-DEHE135,1.2658309005778745,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,UBA-DERP009,1.8246989816872217,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S8 +vecinos+órgano+celda,et,UBA-DERP010,4.3701412641312825,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S9 +celda,hgb,UBA-DEHE001,1.2633610288007673,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S9 +celda,hgb,UBA-DEHE008,1.0483669461592686,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S9 +celda,hgb,UBA-DEHE040,1.0841783793232502,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S9 +celda,hgb,UBA-DEHE041,1.7221797301526944,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S9 +celda,hgb,UBA-DEHE135,1.159178525028468,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S9 +celda,hgb,UBA-DERP009,3.009829839690778,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S9 +celda,hgb,UBA-DERP010,3.981772028392269,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S9 +celda,et,UBA-DEHE001,1.3670944952959885,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S9 +celda,et,UBA-DEHE008,1.090210662148843,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S9 +celda,et,UBA-DEHE040,1.085386747809539,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S9 +celda,et,UBA-DEHE041,2.3619943772385805,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S9 +celda,et,UBA-DEHE135,1.1994214118120357,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S9 +celda,et,UBA-DERP009,2.0814903216863647,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S9 +celda,et,UBA-DERP010,4.0303695898063285,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,UBA-DEHE001,1.3211192450459188,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,UBA-DEHE008,1.088162415556379,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,UBA-DEHE040,1.009120876996776,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,UBA-DEHE041,1.572333938721182,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,UBA-DEHE135,1.2120272078140961,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,UBA-DERP009,3.31286847006255,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,hgb,UBA-DERP010,4.132061311162944,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,UBA-DEHE001,1.572504121564384,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,UBA-DEHE008,1.218166748044729,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,UBA-DEHE040,1.2003426141608358,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,UBA-DEHE041,2.2869785818065367,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,UBA-DEHE135,1.2655841121211702,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,UBA-DERP009,2.793085684883161,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,S0 solo IDW+hora+HR,et,UBA-DERP010,4.3841623839220984,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,IDW_referencias,idw,UBA-DEHE001,1.6817273438685976,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,IDW_referencias,idw,UBA-DEHE008,1.1664139488714889,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,IDW_referencias,idw,UBA-DEHE040,1.2823692313959747,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,IDW_referencias,idw,UBA-DEHE041,1.5699690437293023,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,IDW_referencias,idw,UBA-DEHE135,1.259626578778718,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,IDW_referencias,idw,UBA-DERP009,1.7968278686205545,ev_frankfurt,2025-01-01,2026-01-01
+kmeans_firma_k16,IDW_referencias,idw,UBA-DERP010,4.4110910875343405,ev_frankfurt,2025-01-01,2026-01-01

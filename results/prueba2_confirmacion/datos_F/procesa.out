@@ -1,0 +1,2 @@
+/home/coder/CelLIA_Meteo/data_p2/procesa_conf.py:96: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  o = pd.concat(out).dropna(subset=["valor"]); o["valor"] = pd.to_numeric(o.valor, errors="coerce")

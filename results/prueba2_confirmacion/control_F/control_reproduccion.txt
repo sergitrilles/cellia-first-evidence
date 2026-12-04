@@ -1,0 +1,6 @@
+A congelado Berlín: filas 336 336 emparejadas 336 máx |Δ MAE| 4.440892098500626e-16
+B congelado Berlín (familias registradas): 18 en 18 máx |Δ recall_5| 0.0
+B congelado Berlín (familias de E4): 2 en 2 máx |Δ recall_5| 0.0
+B eventos idénticos a la evaluación registrada: True
+R res. 8 congelado Berlín: 17 en 17 máx |Δ MAE pseudo| 5.551115123125783e-17
+CONTROL REPRODUCCIÓN: SUPERADO

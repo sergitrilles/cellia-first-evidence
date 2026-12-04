@@ -1,0 +1,1 @@
+clientes: 54 de 54 con ≥80 % de cobertura

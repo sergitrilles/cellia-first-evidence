@@ -1,0 +1,7 @@
+stuttgart  dwd_horario.parquet        2017–2025 idéntico: True   filas nuevas (2026): 71922   hora frontera añadida (enmienda 4): 0
+stuttgart  uba_horario.parquet        2017–2025 idéntico: True   filas nuevas (2026): 71238   hora frontera añadida (enmienda 4): 11
+stuttgart  auditoria_anual.parquet    2017–2025 idéntico: True   filas nuevas (2026): 0   hora frontera añadida (enmienda 4): 0
+berlin     dwd_horario.parquet        2017–2025 idéntico: True   filas nuevas (2026): 48022   hora frontera añadida (enmienda 4): 0
+berlin     uba_horario.parquet        2017–2025 idéntico: True   filas nuevas (2026): 186077   hora frontera añadida (enmienda 4): 24
+berlin     auditoria_anual.parquet    2017–2025 idéntico: True   filas nuevas (2026): 0   hora frontera añadida (enmienda 4): 0
+CONTROL DATOS: SUPERADO

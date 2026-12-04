@@ -1,0 +1,51 @@
+300m        estaciones                     sensores                        horas                    
+region     berlin frankfurt stuttgart   berlin frankfurt stuttgart   berlin frankfurt stuttgart
+año                                                                                            
+2017          4.0       NaN       NaN      5.0       NaN       NaN  19848.0       NaN       NaN
+2018          3.0       NaN       NaN      6.0       NaN       NaN  27892.0       NaN       NaN
+2019          5.0       3.0       4.0      6.0       5.0       8.0  41833.0   32502.0   55307.0
+2020          5.0       4.0       4.0      9.0       6.0       6.0  59615.0   36963.0   37155.0
+2021          7.0       2.0       2.0     10.0       3.0       4.0  59001.0   22265.0   34537.0
+2022          6.0       2.0       3.0      9.0       3.0       6.0  50546.0   11278.0   45866.0
+2023          6.0       2.0       3.0      8.0       2.0       6.0  42679.0    6275.0   51748.0
+2024          7.0       1.0       3.0      9.0       1.0       5.0  48669.0    6666.0   42538.0
+2025          5.0       1.0       3.0      5.0       1.0       5.0  38015.0    7482.0   37276.0 
+
+1km        estaciones                     sensores                         horas                    
+region     berlin frankfurt stuttgart   berlin frankfurt stuttgart    berlin frankfurt stuttgart
+año                                                                                             
+2017          7.0       2.0       NaN     22.0       5.0       NaN  101565.0   24991.0       NaN
+2018          9.0       2.0       NaN     40.0       6.0       NaN  240568.0   30840.0       NaN
+2019         11.0       5.0       8.0     50.0      27.0      54.0  299887.0  171506.0  344199.0
+2020         13.0       6.0       8.0     60.0      24.0      48.0  379433.0  171513.0  311799.0
+2021         14.0       6.0       8.0     49.0      15.0      41.0  376168.0  118565.0  302267.0
+2022         12.0       7.0       7.0     45.0      14.0      38.0  338374.0   78388.0  255776.0
+2023         14.0       6.0       7.0     48.0      11.0      30.0  318333.0   84911.0  229832.0
+2024         12.0       5.0       7.0     41.0       7.0      23.0  290989.0   74755.0  173438.0
+2025         11.0       5.0       6.0     28.0       8.0      18.0  214029.0   69871.0  134445.0 
+
+3km        estaciones                     sensores                          horas                     
+region     berlin frankfurt stuttgart   berlin frankfurt stuttgart     berlin frankfurt  stuttgart
+año                                                                                               
+2017         10.0       5.0       NaN     58.0      18.0       NaN   355305.0   68347.0        NaN
+2018         13.0       5.0       NaN    122.0      30.0       NaN  1205344.0  204393.0        NaN
+2019         17.0       8.0       8.0    182.0      74.0     221.0  1781875.0  568048.0  2008178.0
+2020         17.0       9.0       8.0    205.0      70.0     196.0  2157758.0  582963.0  1878150.0
+2021         19.0       9.0       8.0    176.0      57.0     163.0  2112920.0  455215.0  1763691.0
+2022         18.0      12.0       8.0    150.0      57.0     140.0  1798304.0  388113.0  1400696.0
+2023         19.0      13.0       8.0    144.0      43.0     109.0  1699855.0  416763.0  1137025.0
+2024         18.0      10.0       8.0    120.0      28.0      85.0  1340735.0  332584.0   870181.0
+2025         19.0      10.0       8.0    100.0      26.0      68.0  1171968.0  231395.0   695461.0 
+
+region     tipo        entorno        
+berlin     background  rural near town     1
+                       suburban area       4
+                       urban area          4
+           traffic     urban area         12
+frankfurt  background  suburban area       1
+                       urban area         10
+           traffic     urban area          4
+stuttgart  background  suburban area       4
+                       urban area          1
+           traffic     urban area          3
+Name: estacion, dtype: int64

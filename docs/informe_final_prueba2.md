@@ -114,3 +114,35 @@ Para ello se usaron cuatro bloques de tareas, dos regiones (Stuttgart, con Berl�
 - **R · LKC combinada con IDW.** En cada región iguala al mejor de los dos componentes y mejora al otro, con intervalos que excluyen el cero en las resoluciones 8 y 9; nunca es peor que la LKC, el IDW o el kriging.
 
 **Balance de E4.** Las mejoras que funcionan son las que **combinan una pieza robusta con una corrección que se apaga cuando no ayuda** (A, R) o que **cambian la referencia del residuo** (B). Ganan en robustez y en la distinción entre fallo y cambio real, no en el error medio frente al mejor rival. Confirmarlas exige una región o un periodo nuevos.
+
+**Escenario exploratorio Rouen (bloque A).** Se registró aparte (`docs/registro_rouen.md`) y los resultados están en `docs/resultados_rouen.md`. Tiene 22 sensores AirSensEUR con OPC-N, referencias BAM, TEOM y FIDAS, y 42 días de datos de 2023. Las configuraciones congeladas se aplicaron sin reajustar.
+- **R2, sinapsis:** se cumple en las 3 estaciones con los dos modelos. Quitarlas empeora en 0,32 µg/m³ con el lineal y en 0,55 µg/m³ con el MLP.
+- **R5, árbol con corrección por órgano:** se cumple, sin efecto apreciable.
+- **R1, CelLIA lineal frente a FedProx lineal:** indeterminada. CelLIA es mejor en JUS y QDP y peor en SUD3.
+- **R3, árbol global frente a FedProx lineal:** no se cumple. El árbol es casi 3 µg/m³ peor en dos de las tres estaciones.
+
+En esta red pequeña, la interpolación de las referencias es casi imbatible; CelLIA lineal la supera en QDP.
+
+## 8. Confirmación preregistrada: unidad F (Fráncfort)
+
+La confirmación se registró en `docs/registro_confirmacion.md`. Los resultados están en `docs/resultados_confirmacion.md`, y la cobertura, publicada antes de evaluar, en `docs/cobertura_frankfurt.md`. Es una región nueva con 16 estaciones UBA y 396 nodos. Las configuraciones y el código están congelados, y solo cambian las copias parcheadas de región y año. Tiene dos regímenes:
+- **congelado:** entrena con 2019–2021 y evalúa 2022–2025;
+- **anual:** cada año de 2022 a 2025.
+
+La unidad T (2026) está aplazada porque el archivo de Sensor.Community bloquea las descargas.
+
+De los 26 contrastes, 12 se cumplen, 4 se cumplen sin Holm (14 contrastes corregidos), 6 quedan indeterminados y 4 no se cumplen.
+
+- **P2, sinapsis:** se confirman en dirección en los cuatro contrastes. Quitarlas empeora entre 0,15 y 0,23 µg/m³, y todos los intervalos excluyen el cero. Con Holm solo sobrevive el MLP congelado.
+- **P3, árbol global frente a FedProx lineal:** se cumple en los dos regímenes; el árbol es mejor en 0,19–0,25 µg/m³.
+- **P7, CUSUM sobre el residuo:** se cumple en los dos regímenes; marca unos 12 puntos menos de cambios reales como fallo, con p < 10⁻⁴.
+- **P10 y P11, personalización a 24 h:** se cumplen en los cinco grupos.
+- **P1 y P5:** se cumplen en el régimen anual, pero no en el congelado.
+- **P6:** se cumple en el congelado (CUSUM detecta más fallos que CelLIA por órgano) y queda indeterminada en el anual.
+- **P4:** indeterminada, y la estimación va en contra de lo previsto. En Fráncfort, CelLIA con árboles es la mejor estrategia del régimen congelado.
+- **P8 y P9 (llegadas reales):** poco concluyentes, con 50–55 llegadas.
+
+En la ejecución hubo tres incidencias técnicas, todas corregidas antes de leer ningún resultado y anotadas en el registro:
+- la hora frontera de la UBA (enmienda 4);
+- la descarga de ICON, sin salida a internet en elcano;
+- un comentario del parcheador que anulaba una línea del bloque C.

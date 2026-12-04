@@ -1,2 +1,82 @@
 a59a3aedc6bcc42c592ba282564840a6e665f65450e79b49e2528a9469e095f4 *registro_confirmacion.md
 Wed Dec  2 17:58:25 UTC 2026
+
+enmienda 1:
+12958e5af52da99d7a22dc05bdaf4c12492721747d276df0b1fd88c20cd8387e *registro_confirmacion.md
+Wed Dec  2 18:21:39 UTC 2026
+
+enmienda 2 (registro y analiza_conf.py):
+5aff6ec7c5046ab2705730b38812ce47e8271b91a52f78b66ccf11328c11c456 *docs/registro_confirmacion.md
+30a6589b1ccf7057f1eb9842398a7d19d905fd49157ca41533ff315207cbd3f2 *results/prueba2_confirmacion/codigo/analiza_conf.py
+Wed Dec  2 18:26:41 UTC 2026
+
+enmienda 3 (unidad F ahora, T aplazada; registro, scripts de F y analiza_conf.py):
+9e74e760c8084d479dc7b2eb53c8ee1831001fcd9abf42ab11a48d9fb0bc55ae *docs/registro_confirmacion.md
+9da59c3acd7457a176bed57a5fe88b802bb9a655a39a7d0da5f0fca538f388bf *results/prueba2_confirmacion/codigo/gen/audita_confF.py
+38927f2ddf6543dcdafd155edb3a88b0153712a8d2fdf53f3ffc42d685fa87ec *results/prueba2_confirmacion/codigo/corre_conf_datosF.sh
+a3541a6ed899668c6a30ce3591a6676991daddabb57cefda7e4478a485c5d85f *results/prueba2_confirmacion/codigo/corre_conf_evalF.sh
+56e667226efb3fed588d7deb8b3637368b339844f528184ac63b2dd0e5fb893e *results/prueba2_confirmacion/codigo/corre_conf_todoF.sh
+7bf752478a3f0216eeade22e36df04ead346ce94b5f3dc4fea841f42dee41238 *results/prueba2_confirmacion/codigo/analiza_conf.py
+Thu Dec  3 15:53:30 UTC 2026
+
+enmienda 4 (control de datos):
+5951145412cb87d9ecbe011092e32f26f1a3d24151190393d12b6be873936921 *docs/registro_confirmacion.md
+3b8e6e7bd0b77982282a85a0385096ca36696d421f53a4d0f2107cd7da89602b *results/prueba2_confirmacion/codigo/control_datos_conf.py
+Thu Dec  3 16:51:20 UTC 2026
+
+corrección técnica de la enmienda 3 (ICON de F):
+ca802e79b24013761f0c8d97e4908e0698d241451340990c87ef11b3d0229a26 *docs/registro_confirmacion.md
+c51d829565e699304161116c9d3b4cab375964e5914f381fb658169c2b285a95 *results/prueba2_confirmacion/codigo/gen/descarga_icon_confF.py
+f33e1530c09bcb1750cb0e30af5b8ad5fc52b1c8312de16480010f0e8ca99f47 *results/prueba2_confirmacion/codigo/corre_conf_datosF.sh
+4520838c53eefba7e3b9abd94b83a89e6294924ce4180c3ac03dd88a301b2965 *results/prueba2_confirmacion/codigo/corre_conf_evalF.sh
+Thu Dec  3 18:05:13 UTC 2026
+
+nota de ejecución (ICON de F descargado desde el portátil; elcano sin salida a internet):
+2bfafaa7c84c0415ff13b968e33a5e668cbac8b841320db143967dd3310b792d *docs/registro_confirmacion.md
+8a8577d110082e8408ba6b1b931f99bec8ba243bbd7e50ae1dccf5f499d67b7f *results/prueba2_confirmacion/codigo/gen/corre_icon_confF_local.py
+Thu Dec  3 19:24:45 UTC 2026
+hora de la nota corregida (19:25 UTC) y descarga completada: 124 puntos, 0 fallos, sumas verificadas en elcano:
+a6cb6704007d6c07be9f231511614d2a7324b0ea5ce3b5f97edc1afe0dc34681 *docs/registro_confirmacion.md
+201d64b6d5e5b20011acfeec80f226a878385d5f24f23529c241c83027a18b98 *data_p2/raw/icon_confF/sumas_portatil.txt
+Thu Dec  3 19:43:33 UTC 2026
+
+cobertura de Fráncfort publicada antes de evaluar:
+e624f8ffa4fd781bb12433666232f0db7c79ab7ac317412c939fdbf663b05602 *docs/cobertura_frankfurt.md
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 *results/prueba2_confirmacion/datos_F/audita.out
+9bc9de5363ceb43b0829b54233d8d0cb463864620dcbc88072dd51152ff6e238 *results/prueba2_confirmacion/datos_F/conj_ev_frankfurt.txt
+0e3061346e57008d93aa3e7fb9fc7ffa7e1277e2d79c10882d6c71a69c7f304a *results/prueba2_confirmacion/datos_F/control_datos.txt
+4a8620336f3e1637f4397a78849325eb62139fd52e82949059027bdb99a12f72 *results/prueba2_confirmacion/datos_F/pares.txt
+c1b84211b46d8e2d94a4e5ce57629b6128e94ab8a933a6cf7e7ca1091a6061ba *results/prueba2_confirmacion/datos_F/procesa.out
+Thu Dec  3 19:52:29 UTC 2026
+hora corregida en la cobertura (19:52 UTC):
+768ab748294416fcc8dcd099a472c306760b62359763f4f1f74311623f47a77a *docs/cobertura_frankfurt.md
+Thu Dec  3 19:52:36 UTC 2026
+
+corrección técnica del bloque C (disp):
+80984c463edfa89808e549d6086b718b75b8ce6ee4e532c2a187224e302d8078 *docs/registro_confirmacion.md
+201de0e115a3381049662fac110b264ff8d21303bd97a6baffd995c543e83d0e *results/prueba2_confirmacion/codigo/parchea_conf.py
+6ee17cd077858f90682fda7fa7bfa7555ac98191b1dffcf831dfc4cf86bb2bf2 *results/prueba2_confirmacion/codigo/gen/fl_C_conf.py
+a9474b02c81fd3426b933d64353517a5d1c19032e50cc5bdc6d86c67271ec9ec *results/prueba2_confirmacion/codigo/gen/fl_C24_conf.py
+0bcf85079a044d056911d1a33f594dc1f0bd4b9ee4c288949628ac9cab059817 *results/prueba2_confirmacion/codigo/gen/fl_C24_mej_conf.py
+de6737e063478fb283fa0945d7cc8e9c179269d3f7941591d10858b1daf4fda4 *results/prueba2_confirmacion/codigo/corre_conf_C_F.sh
+Thu Dec  3 20:51:27 UTC 2026
+
+salidas de la evaluación de F, fijadas antes del análisis (lista completa en results/prueba2_confirmacion/eval_F.sha256):
+24abb02de9218566f7a1238c261437e942a325cc679a91ebfe9b979424990ab8 *results/prueba2_confirmacion/eval_F.sha256
+Thu Dec  3 23:23:49 UTC 2026
+
+análisis de F (CONF_UNIDADES=F, analiza_conf.py registrado):
+ce6d9fd62ecdebf4167301b5d8290f6732f5b2c5a515163a936be1b8d4a8a9bb *results/prueba2_confirmacion/analisis_F.txt
+3273845d22096440063bab205c2d668f93375bc25f8e25a0a1cc28c089a21506 *results/prueba2_confirmacion/predicciones_F.csv
+c18ef8e562efe6d33bcefe8fb7985276b6f77ba78e1031cf739fbfd9c3aab0f3 *results/prueba2_confirmacion/descriptivo_F.csv
+Thu Dec  3 23:24:19 UTC 2026
+
+resultados de F documentados:
+3c3e77fb2d5bd8db2b6f4ce390a429a75975103a60fcbce3194bbde6661b06e3 *docs/resultados_confirmacion.md
+76f06dfdfcaf89034a2d78e6467f1f9a05602be13b062ff737a58863562b30c4 *docs/informe_final_prueba2.md
+Thu Dec  3 23:25:29 UTC 2026
+
+corrección de redacción de P6 en el texto (la tabla y las cifras no cambian):
+bae2545b9fc68caee2e3115479c94e0da0d2502edfe006dbcd7029d1a492f435 *docs/resultados_confirmacion.md
+a1072a0bd63e82b3c7ca836bb39daa9b34c76fc2ab29ef2e8b79fc046941d376 *docs/informe_final_prueba2.md
+Fri Dec  4 07:37:04 UTC 2026
